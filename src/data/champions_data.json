@@ -1,0 +1,1717 @@
+[
+    {
+        "name": "Aatrox",
+        "resource": "Blood Well",
+        "genre": "Fighter",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2013,
+        "region": "runeterra",
+        "lane": "top"
+    },
+    {
+        "name": "Ahri",
+        "resource": "Mana",
+        "genre": "Mage,Assassin",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2011,
+        "region": "ionia",
+        "lane": "mid"
+    },
+    {
+        "name": "Akali",
+        "resource": "Energy",
+        "genre": "Assassin",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "ionia",
+        "lane": "top,mid"
+    },
+    {
+        "name": "Akshan",
+        "resource": "Mana",
+        "genre": "Marksman,Assassin",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2021,
+        "region": "shurima",
+        "lane": "mid"
+    },
+    {
+        "name": "Alistar",
+        "resource": "Mana",
+        "genre": "Tank,Support",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "runeterra",
+        "lane": "support"
+    },
+    {
+        "name": "Ambessa",
+        "resource": "Energy",
+        "genre": "Fighter,Assassin",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2024,
+        "region": "noxus",
+        "lane": "mid"
+    },
+    {
+        "name": "Amumu",
+        "resource": "Mana",
+        "genre": "Tank,Support",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "shurima",
+        "lane": "jungle"
+    },
+    {
+        "name": "Anivia",
+        "resource": "Mana",
+        "genre": "Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "freljord",
+        "lane": "mid"
+    },
+    {
+        "name": "Annie",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "runeterra",
+        "lane": "mid"
+    },
+    {
+        "name": "Aphelios",
+        "resource": "Mana",
+        "genre": "Marksman",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2019,
+        "region": "mount-targon",
+        "lane": "bottom"
+    },
+    {
+        "name": "Ashe",
+        "resource": "Mana",
+        "genre": "Marksman,Support",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "freljord",
+        "lane": "bottom,support"
+    },
+    {
+        "name": "Aurelion Sol",
+        "resource": "Mana",
+        "genre": "Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2016,
+        "region": "mount-targon",
+        "lane": "mid"
+    },
+    {
+        "name": "Aurora",
+        "resource": "Mana",
+        "genre": "Mage,Assassin",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2024,
+        "region": "freljord",
+        "lane": "top,mid"
+    },
+    {
+        "name": "Azir",
+        "resource": "Mana",
+        "genre": "Mage,Marksman",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2014,
+        "region": "shurima",
+        "lane": "mid"
+    },
+    {
+        "name": "Bard",
+        "resource": "Mana",
+        "genre": "Support,Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2015,
+        "region": "runeterra",
+        "lane": "support"
+    },
+    {
+        "name": "Bel'Veth",
+        "resource": "",
+        "genre": "Fighter",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2022,
+        "region": "void",
+        "lane": "jungle"
+    },
+    {
+        "name": "Blitzcrank",
+        "resource": "Mana",
+        "genre": "Tank,Support",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "zaun",
+        "lane": "support"
+    },
+    {
+        "name": "Brand",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2011,
+        "region": "runeterra",
+        "lane": "jungle,support"
+    },
+    {
+        "name": "Braum",
+        "resource": "Mana",
+        "genre": "Tank,Support",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2014,
+        "region": "freljord",
+        "lane": "support"
+    },
+    {
+        "name": "Briar",
+        "resource": "Fury",
+        "genre": "Fighter,Assassin",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2023,
+        "region": "noxus",
+        "lane": "jungle"
+    },
+    {
+        "name": "Caitlyn",
+        "resource": "Mana",
+        "genre": "Marksman",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2011,
+        "region": "piltover",
+        "lane": "bottom"
+    },
+    {
+        "name": "Camille",
+        "resource": "Mana",
+        "genre": "Fighter,Assassin",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2016,
+        "region": "piltover",
+        "lane": "top"
+    },
+    {
+        "name": "Cassiopeia",
+        "resource": "Mana",
+        "genre": "Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2010,
+        "region": "noxus",
+        "lane": "mid"
+    },
+    {
+        "name": "Cho'Gath",
+        "resource": "Mana",
+        "genre": "Tank,Mage",
+        "gender": "divers",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "void",
+        "lane": "top"
+    },
+    {
+        "name": "Corki",
+        "resource": "Mana",
+        "genre": "Marksman,Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "bandle-city",
+        "lane": "mid"
+    },
+    {
+        "name": "Darius",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2012,
+        "region": "noxus",
+        "lane": "top"
+    },
+    {
+        "name": "Diana",
+        "resource": "Mana",
+        "genre": "Fighter,Assassin",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2012,
+        "region": "mount-targon",
+        "lane": "jungle,mid"
+    },
+    {
+        "name": "Draven",
+        "resource": "Mana",
+        "genre": "Marksman",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2012,
+        "region": "noxus",
+        "lane": "bottom"
+    },
+    {
+        "name": "Dr. Mundo",
+        "resource": "None",
+        "genre": "Tank,Fighter",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "zaun",
+        "lane": "top"
+    },
+    {
+        "name": "Ekko",
+        "resource": "Mana",
+        "genre": "Assassin,Mage",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2015,
+        "region": "zaun",
+        "lane": "jungle,mid"
+    },
+    {
+        "name": "Elise",
+        "resource": "Mana",
+        "genre": "Assassin,Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2012,
+        "region": "shadow-isles",
+        "lane": "jungle"
+    },
+    {
+        "name": "Evelynn",
+        "resource": "Mana",
+        "genre": "Assassin,Mage",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "runeterra",
+        "lane": "jungle"
+    },
+    {
+        "name": "Ezreal",
+        "resource": "Mana",
+        "genre": "Marksman,Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2010,
+        "region": "piltover",
+        "lane": "bottom"
+    },
+    {
+        "name": "Fiddlesticks",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "runeterra",
+        "lane": "jungle"
+    },
+    {
+        "name": "Fiora",
+        "resource": "Mana",
+        "genre": "Fighter,Assassin",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2012,
+        "region": "demacia",
+        "lane": "top"
+    },
+    {
+        "name": "Fizz",
+        "resource": "Mana",
+        "genre": "Assassin,Fighter",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "bilgewater",
+        "lane": "mid"
+    },
+    {
+        "name": "Galio",
+        "resource": "Mana",
+        "genre": "Tank,Mage",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "demacia",
+        "lane": "mid"
+    },
+    {
+        "name": "Gangplank",
+        "resource": "Mana",
+        "genre": "Fighter",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "bilgewater",
+        "lane": "top"
+    },
+    {
+        "name": "Garen",
+        "resource": "None",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "demacia",
+        "lane": "top"
+    },
+    {
+        "name": "Gnar",
+        "resource": "Rage",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2014,
+        "region": "freljord",
+        "lane": "top"
+    },
+    {
+        "name": "Gragas",
+        "resource": "Mana",
+        "genre": "Fighter,Mage",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "freljord",
+        "lane": "jungle"
+    },
+    {
+        "name": "Graves",
+        "resource": "Mana",
+        "genre": "Marksman",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "bilgewater",
+        "lane": "jungle"
+    },
+    {
+        "name": "Gwen",
+        "resource": "Mana",
+        "genre": "Fighter",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2021,
+        "region": "shadow-isles",
+        "lane": "top"
+    },
+    {
+        "name": "Hecarim",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2012,
+        "region": "shadow-isles",
+        "lane": "jungle"
+    },
+    {
+        "name": "Heimerdinger",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "piltover",
+        "lane": "support"
+    },
+    {
+        "name": "Hwei",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2023,
+        "region": "ionia",
+        "lane": "mid,support"
+    },
+    {
+        "name": "Illaoi",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2015,
+        "region": "bilgewater",
+        "lane": "top"
+    },
+    {
+        "name": "Irelia",
+        "resource": "Mana",
+        "genre": "Fighter,Assassin",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "ionia",
+        "lane": "top,mid"
+    },
+    {
+        "name": "Ivern",
+        "resource": "Mana",
+        "genre": "Support,Mage",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2016,
+        "region": "ionia",
+        "lane": "jungle"
+    },
+    {
+        "name": "Janna",
+        "resource": "Mana",
+        "genre": "Support,Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "zaun",
+        "lane": "support"
+    },
+    {
+        "name": "Jarvan IV",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "demacia",
+        "lane": "jungle"
+    },
+    {
+        "name": "Jax",
+        "resource": "Mana",
+        "genre": "Fighter",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "runeterra",
+        "lane": "top,jungle"
+    },
+    {
+        "name": "Jayce",
+        "resource": "Mana",
+        "genre": "Fighter,Marksman",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2012,
+        "region": "piltover",
+        "lane": "top"
+    },
+    {
+        "name": "Jhin",
+        "resource": "Mana",
+        "genre": "Marksman,Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2016,
+        "region": "ionia",
+        "lane": "bottom"
+    },
+    {
+        "name": "Jinx",
+        "resource": "Mana",
+        "genre": "Marksman",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2013,
+        "region": "zaun",
+        "lane": "bottom"
+    },
+    {
+        "name": "Kai'Sa",
+        "resource": "Mana",
+        "genre": "Marksman,Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2018,
+        "region": "void",
+        "lane": "bottom"
+    },
+    {
+        "name": "Kalista",
+        "resource": "Mana",
+        "genre": "Marksman",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2014,
+        "region": "shadow-isles",
+        "lane": "bottom"
+    },
+    {
+        "name": "Karma",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2011,
+        "region": "ionia",
+        "lane": "mid,support"
+    },
+    {
+        "name": "Karthus",
+        "resource": "Mana",
+        "genre": "Mage",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "shadow-isles",
+        "lane": "jungle"
+    },
+    {
+        "name": "Kassadin",
+        "resource": "Mana",
+        "genre": "Assassin,Mage",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "void",
+        "lane": "mid"
+    },
+    {
+        "name": "Katarina",
+        "resource": "None",
+        "genre": "Assassin,Mage",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "noxus",
+        "lane": "mid"
+    },
+    {
+        "name": "Kayle",
+        "resource": "Mana",
+        "genre": "Mage,Marksman",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "demacia",
+        "lane": "top"
+    },
+    {
+        "name": "Kayn",
+        "resource": "Mana",
+        "genre": "Fighter,Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2017,
+        "region": "ionia",
+        "lane": "jungle"
+    },
+    {
+        "name": "Kennen",
+        "resource": "Energy",
+        "genre": "Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2010,
+        "region": "ionia",
+        "lane": "top"
+    },
+    {
+        "name": "Kha'Zix",
+        "resource": "Mana",
+        "genre": "Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2012,
+        "region": "void",
+        "lane": "jungle"
+    },
+    {
+        "name": "Kindred",
+        "resource": "Mana",
+        "genre": "Marksman",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2015,
+        "region": "runeterra",
+        "lane": "jungle"
+    },
+    {
+        "name": "Kled",
+        "resource": "Courage",
+        "genre": "Fighter",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2016,
+        "region": "noxus",
+        "lane": "top"
+    },
+    {
+        "name": "Kog'Maw",
+        "resource": "Mana",
+        "genre": "Marksman,Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2010,
+        "region": "void",
+        "lane": "bottom"
+    },
+    {
+        "name": "K'Sante",
+        "resource": "Mana",
+        "genre": "Tank,Fighter",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2022,
+        "region": "shurima",
+        "lane": "top"
+    },
+    {
+        "name": "LeBlanc",
+        "resource": "Mana",
+        "genre": "Assassin,Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2010,
+        "region": "noxus",
+        "lane": "mid"
+    },
+    {
+        "name": "Lee Sin",
+        "resource": "Energy",
+        "genre": "Fighter,Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "ionia",
+        "lane": "jungle"
+    },
+    {
+        "name": "Leona",
+        "resource": "Mana",
+        "genre": "Tank,Support",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "mount-targon",
+        "lane": "support"
+    },
+    {
+        "name": "Lillia",
+        "resource": "Mana",
+        "genre": "Fighter,Mage",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2020,
+        "region": "ionia",
+        "lane": "jungle"
+    },
+    {
+        "name": "Lissandra",
+        "resource": "Mana",
+        "genre": "Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2013,
+        "region": "freljord",
+        "lane": "mid"
+    },
+    {
+        "name": "Lucian",
+        "resource": "Mana",
+        "genre": "Marksman,Assassin",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2013,
+        "region": "demacia",
+        "lane": "bottom"
+    },
+    {
+        "name": "Lulu",
+        "resource": "Mana",
+        "genre": "Support,Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2012,
+        "region": "bandle-city",
+        "lane": "support"
+    },
+    {
+        "name": "Lux",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2010,
+        "region": "demacia",
+        "lane": "mid,support"
+    },
+    {
+        "name": "Malphite",
+        "resource": "Mana",
+        "genre": "Tank,Mage",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "ixtal",
+        "lane": "top"
+    },
+    {
+        "name": "Malzahar",
+        "resource": "Mana",
+        "genre": "Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2010,
+        "region": "void",
+        "lane": "mid"
+    },
+    {
+        "name": "Maokai",
+        "resource": "Mana",
+        "genre": "Tank,Support",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "shadow-isles",
+        "lane": "support"
+    },
+    {
+        "name": "Master Yi",
+        "resource": "Mana",
+        "genre": "Fighter,Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "ionia",
+        "lane": "jungle"
+    },
+    {
+        "name": "Mel",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2025,
+        "region": "noxus",
+        "lane": "mid"
+    },
+    {
+        "name": "Milio",
+        "resource": "Mana",
+        "genre": "Support,Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2023,
+        "region": "ixtal",
+        "lane": "support"
+    },
+    {
+        "name": "Miss Fortune",
+        "resource": "Mana",
+        "genre": "Marksman,Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2010,
+        "region": "bilgewater",
+        "lane": "bottom"
+    },
+    {
+        "name": "Wukong",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "ionia",
+        "lane": "jungle"
+    },
+    {
+        "name": "Mordekaiser",
+        "resource": "Shield",
+        "genre": "Fighter,Mage",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "noxus",
+        "lane": "top"
+    },
+    {
+        "name": "Morgana",
+        "resource": "Mana",
+        "genre": "Support,Mage",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "demacia",
+        "lane": "support"
+    },
+    {
+        "name": "Naafiri",
+        "resource": "Mana",
+        "genre": "Assassin,Fighter",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2023,
+        "region": "shurima",
+        "lane": "mid"
+    },
+    {
+        "name": "Nami",
+        "resource": "Mana",
+        "genre": "Support,Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2012,
+        "region": "runeterra",
+        "lane": "support"
+    },
+    {
+        "name": "Nasus",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "shurima",
+        "lane": "top"
+    },
+    {
+        "name": "Nautilus",
+        "resource": "Mana",
+        "genre": "Tank,Support",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2012,
+        "region": "bilgewater",
+        "lane": "support"
+    },
+    {
+        "name": "Neeko",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2018,
+        "region": "ixtal",
+        "lane": "mid,support"
+    },
+    {
+        "name": "Nidalee",
+        "resource": "Mana",
+        "genre": "Assassin,Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "ixtal",
+        "lane": "jungle"
+    },
+    {
+        "name": "Nilah",
+        "resource": "Mana",
+        "genre": "Fighter,Assassin",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2022,
+        "region": "runeterra",
+        "lane": "bottom"
+    },
+    {
+        "name": "Nocturne",
+        "resource": "Mana",
+        "genre": "Fighter,Assassin",
+        "gender": "divers",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "runeterra",
+        "lane": "jungle"
+    },
+    {
+        "name": "Nunu & Willump",
+        "resource": "Mana",
+        "genre": "Tank,Mage",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "freljord",
+        "lane": "jungle"
+    },
+    {
+        "name": "Olaf",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "freljord",
+        "lane": "top"
+    },
+    {
+        "name": "Orianna",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2011,
+        "region": "piltover",
+        "lane": "mid"
+    },
+    {
+        "name": "Ornn",
+        "resource": "Mana",
+        "genre": "Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2017,
+        "region": "freljord",
+        "lane": "top"
+    },
+    {
+        "name": "Pantheon",
+        "resource": "Mana",
+        "genre": "Fighter,Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "mount-targon",
+        "lane": "top,support"
+    },
+    {
+        "name": "Poppy",
+        "resource": "Mana",
+        "genre": "Tank,Fighter",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "demacia",
+        "lane": "top,jungle"
+    },
+    {
+        "name": "Pyke",
+        "resource": "Mana",
+        "genre": "Support,Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2018,
+        "region": "bilgewater",
+        "lane": "support"
+    },
+    {
+        "name": "Qiyana",
+        "resource": "Mana",
+        "genre": "Assassin",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2019,
+        "region": "ixtal",
+        "lane": "mid"
+    },
+    {
+        "name": "Quinn",
+        "resource": "Mana",
+        "genre": "Marksman,Assassin",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2013,
+        "region": "demacia",
+        "lane": "top"
+    },
+    {
+        "name": "Rakan",
+        "resource": "Mana",
+        "genre": "Support",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2017,
+        "region": "ionia",
+        "lane": "support"
+    },
+    {
+        "name": "Rammus",
+        "resource": "Mana",
+        "genre": "Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "shurima",
+        "lane": "jungle"
+    },
+    {
+        "name": "Rek'Sai",
+        "resource": "Rage",
+        "genre": "Fighter,Tank",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2014,
+        "region": "void",
+        "lane": "jungle"
+    },
+    {
+        "name": "Rell",
+        "resource": "Mana",
+        "genre": "Tank,Support",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2020,
+        "region": "noxus",
+        "lane": "support"
+    },
+    {
+        "name": "Renata Glasc",
+        "resource": "Mana",
+        "genre": "Support,Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2022,
+        "region": "zaun",
+        "lane": "support"
+    },
+    {
+        "name": "Renekton",
+        "resource": "Fury",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "shurima",
+        "lane": "top"
+    },
+    {
+        "name": "Rengar",
+        "resource": "Ferocity",
+        "genre": "Assassin,Fighter",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2012,
+        "region": "ixtal",
+        "lane": "jungle"
+    },
+    {
+        "name": "Riven",
+        "resource": "None",
+        "genre": "Fighter,Assassin",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "noxus",
+        "lane": "top"
+    },
+    {
+        "name": "Rumble",
+        "resource": "Heat",
+        "genre": "Fighter,Mage",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "bandle-city",
+        "lane": "top"
+    },
+    {
+        "name": "Ryze",
+        "resource": "Mana",
+        "genre": "Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "runeterra",
+        "lane": "mid"
+    },
+    {
+        "name": "Samira",
+        "resource": "Mana",
+        "genre": "Marksman,Assassin",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2020,
+        "region": "noxus",
+        "lane": "bottom"
+    },
+    {
+        "name": "Sejuani",
+        "resource": "Mana",
+        "genre": "Tank",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2012,
+        "region": "freljord",
+        "lane": "jungle"
+    },
+    {
+        "name": "Senna",
+        "resource": "Mana",
+        "genre": "Support,Marksman",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2019,
+        "region": "runeterra",
+        "lane": "bottom,support"
+    },
+    {
+        "name": "Seraphine",
+        "resource": "Mana",
+        "genre": "Support,Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2020,
+        "region": "piltover",
+        "lane": "bottom,support"
+    },
+    {
+        "name": "Sett",
+        "resource": "Grit",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2020,
+        "region": "ionia",
+        "lane": "top"
+    },
+    {
+        "name": "Shaco",
+        "resource": "Mana",
+        "genre": "Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "runeterra",
+        "lane": "jungle"
+    },
+    {
+        "name": "Shen",
+        "resource": "Energy",
+        "genre": "Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "ionia",
+        "lane": "top"
+    },
+    {
+        "name": "Shyvana",
+        "resource": "Fury",
+        "genre": "Fighter,Mage",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "demacia",
+        "lane": "jungle"
+    },
+    {
+        "name": "Singed",
+        "resource": "Mana",
+        "genre": "Tank,Mage",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "zaun",
+        "lane": "top"
+    },
+    {
+        "name": "Sion",
+        "resource": "Mana",
+        "genre": "Tank,Fighter",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "noxus",
+        "lane": "top"
+    },
+    {
+        "name": "Sivir",
+        "resource": "Mana",
+        "genre": "Marksman",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "shurima",
+        "lane": "bottom"
+    },
+    {
+        "name": "Skarner",
+        "resource": "Mana",
+        "genre": "Tank,Fighter",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "ixtal",
+        "lane": "top,jungle"
+    },
+    {
+        "name": "Smolder",
+        "resource": "Mana",
+        "genre": "Marksman,Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2024,
+        "region": "runeterra",
+        "lane": "bottom"
+    },
+    {
+        "name": "Sona",
+        "resource": "Mana",
+        "genre": "Support,Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2010,
+        "region": "demacia",
+        "lane": "support"
+    },
+    {
+        "name": "Soraka",
+        "resource": "Mana",
+        "genre": "Support,Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "mount-targon",
+        "lane": "support"
+    },
+    {
+        "name": "Swain",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2010,
+        "region": "noxus",
+        "lane": "support"
+    },
+    {
+        "name": "Sylas",
+        "resource": "Mana",
+        "genre": "Mage,Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2019,
+        "region": "demacia",
+        "lane": "mid"
+    },
+    {
+        "name": "Syndra",
+        "resource": "Mana",
+        "genre": "Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2012,
+        "region": "ionia",
+        "lane": "mid"
+    },
+    {
+        "name": "Tahm Kench",
+        "resource": "Mana",
+        "genre": "Tank,Support",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2015,
+        "region": "bilgewater",
+        "lane": "top"
+    },
+    {
+        "name": "Taliyah",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2016,
+        "region": "shurima",
+        "lane": "jungle"
+    },
+    {
+        "name": "Talon",
+        "resource": "Mana",
+        "genre": "Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "noxus"
+    },
+    {
+        "name": "Taric",
+        "resource": "Mana",
+        "genre": "Support,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "mount-targon",
+        "lane": "support"
+    },
+    {
+        "name": "Teemo",
+        "resource": "Mana",
+        "genre": "Marksman,Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "bandle-city",
+        "lane": "top"
+    },
+    {
+        "name": "Thresh",
+        "resource": "Mana",
+        "genre": "Support,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2013,
+        "region": "shadow-isles",
+        "lane": "support"
+    },
+    {
+        "name": "Tristana",
+        "resource": "Mana",
+        "genre": "Marksman,Assassin",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "bandle-city",
+        "lane": "bottom"
+    },
+    {
+        "name": "Trundle",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "freljord",
+        "lane": "top"
+    },
+    {
+        "name": "Tryndamere",
+        "resource": "Fury",
+        "genre": "Fighter,Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "freljord",
+        "lane": "top"
+    },
+    {
+        "name": "Twisted Fate",
+        "resource": "Mana",
+        "genre": "Mage,Marksman",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "bilgewater",
+        "lane": "mid,bottom"
+    },
+    {
+        "name": "Twitch",
+        "resource": "Mana",
+        "genre": "Marksman,Assassin",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "zaun",
+        "lane": "bottom"
+    },
+    {
+        "name": "Udyr",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "freljord",
+        "lane": "top,jungle"
+    },
+    {
+        "name": "Urgot",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "zaun",
+        "lane": "top"
+    },
+    {
+        "name": "Varus",
+        "resource": "Mana",
+        "genre": "Marksman,Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2012,
+        "region": "ionia",
+        "lane": "bottom"
+    },
+    {
+        "name": "Vayne",
+        "resource": "Mana",
+        "genre": "Marksman,Assassin",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2011,
+        "region": "demacia",
+        "lane": "bottom"
+    },
+    {
+        "name": "Veigar",
+        "resource": "Mana",
+        "genre": "Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "bandle-city",
+        "lane": "mid"
+    },
+    {
+        "name": "Vel'Koz",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2014,
+        "region": "void",
+        "lane": "support"
+    },
+    {
+        "name": "Vex",
+        "resource": "Mana",
+        "genre": "Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2021,
+        "region": "shadow-isles",
+        "lane": "mid"
+    },
+    {
+        "name": "Vi",
+        "resource": "Mana",
+        "genre": "Fighter,Assassin",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2012,
+        "region": "piltover",
+        "lane": "jungle"
+    },
+    {
+        "name": "Viego",
+        "resource": "None",
+        "genre": "Fighter,Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2021,
+        "region": "shadow-isles",
+        "lane": "jungle"
+    },
+    {
+        "name": "Viktor",
+        "resource": "Mana",
+        "genre": "Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2011,
+        "region": "zaun",
+        "lane": "mid"
+    },
+    {
+        "name": "Vladimir",
+        "resource": "Crimson Rush",
+        "genre": "Mage,Fighter",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "noxus",
+        "lane": "mid"
+    },
+    {
+        "name": "Volibear",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "freljord",
+        "lane": "top"
+    },
+    {
+        "name": "Warwick",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2009,
+        "region": "zaun",
+        "lane": "jungle"
+    },
+    {
+        "name": "Xayah",
+        "resource": "Mana",
+        "genre": "Marksman",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2017,
+        "region": "ionia",
+        "lane": "bottom"
+    },
+    {
+        "name": "Xerath",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2011,
+        "region": "shurima",
+        "lane": "mid,support"
+    },
+    {
+        "name": "Xin Zhao",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2010,
+        "region": "demacia",
+        "lane": "jungle"
+    },
+    {
+        "name": "Yasuo",
+        "resource": "Flow",
+        "genre": "Fighter,Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2013,
+        "region": "ionia",
+        "lane": "top,mid,bottom"
+    },
+    {
+        "name": "Yone",
+        "resource": "Flow",
+        "genre": "Fighter,Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2020,
+        "region": "ionia",
+        "lane": "top,mid"
+    },
+    {
+        "name": "Yorick",
+        "resource": "Mana",
+        "genre": "Fighter,Tank",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2011,
+        "region": "shadow-isles",
+        "lane": "top"
+    },
+    {
+        "name": "Yunara",
+        "resource": "Mana",
+        "genre": "Marksman",
+        "gender": "male",
+        "attackType": "range",
+        "region": "ionia"
+    },
+    {
+        "name": "Yuumi",
+        "resource": "Mana",
+        "genre": "Support,Mage",
+        "gender": "female",
+        "attackType": "close",
+        "releaseDate": 2019,
+        "region": "bandle-city",
+        "lane": "support"
+    },
+    {
+        "name": "Zaahen",
+        "resource": "Mana",
+        "genre": "Fighter,Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "region": "runeterra"
+    },
+    {
+        "name": "Zac",
+        "resource": "None",
+        "genre": "Tank,Fighter",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2013,
+        "region": "zaun",
+        "lane": "jungle"
+    },
+    {
+        "name": "Zed",
+        "resource": "Energy",
+        "genre": "Assassin",
+        "gender": "male",
+        "attackType": "close",
+        "releaseDate": 2012,
+        "region": "ionia",
+        "lane": "mid"
+    },
+    {
+        "name": "Zeri",
+        "resource": "Mana",
+        "genre": "Marksman",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2022,
+        "region": "zaun",
+        "lane": "bottom"
+    },
+    {
+        "name": "Ziggs",
+        "resource": "Mana",
+        "genre": "Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2012,
+        "region": "zaun",
+        "lane": "bottom"
+    },
+    {
+        "name": "Zilean",
+        "resource": "Mana",
+        "genre": "Support,Mage",
+        "gender": "male",
+        "attackType": "range",
+        "releaseDate": 2009,
+        "region": "runeterra",
+        "lane": "support"
+    },
+    {
+        "name": "Zoe",
+        "resource": "Mana",
+        "genre": "Mage",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2017,
+        "region": "mount-targon",
+        "lane": "mid"
+    },
+    {
+        "name": "Zyra",
+        "resource": "Mana",
+        "genre": "Mage,Support",
+        "gender": "female",
+        "attackType": "range",
+        "releaseDate": 2012,
+        "region": "ixtal",
+        "lane": "support"
+    }
+]
