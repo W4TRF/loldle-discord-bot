@@ -11,13 +11,13 @@ const client = new Client({
 });
 
 client.once('clientReady', (c) => {
-    console.log(`Connecté en tant que ${c.user.tag}`);
+    console.log(`connecté en tant que ${c.user.tag}`);
 });
 
 client.on('messageCreate', (message) => {
     if (message.author.bot) return;
 
-    if (message.content === '!loldle') ability_guess(message);
+    if (message.content === '!loldle') ability_guess(message, client);
 });
 
 client.login(process.env.DISCORD_TOKEN);
