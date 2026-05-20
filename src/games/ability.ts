@@ -6,10 +6,10 @@ import {
     EmbedBuilder,
     AttachmentBuilder,
     TextChannel,
-    Client,
     ActionRowBuilder,
     ButtonBuilder,
     ButtonStyle,
+    ChatInputCommandInteraction,
 } from "discord.js";
 
 async function getAttachments() {
@@ -64,40 +64,21 @@ function Embed_ability_win(champion_name: string) {
         .setTitle("GG WP !!")
         .setDescription(`You guessed ${champion_name} !:tada:`)
         .addFields(
-            {
-                name: " ",
-                value: "Congratulations for guessing it right!",
-                inline: false,
-            },
-            {
-                name: " ",
-                value: "**Bonus question**: Which spell is it?",
-                inline: false,
-            },
+            { name: " ", value: "Congratulations for guessing it right!", inline: false },
+            { name: " ", value: "**Bonus question**: Which spell is it?", inline: false },
         )
         .setThumbnail("attachment://champion_icon.png")
         .setFooter({ text: "Loldle - Great job!" });
 }
 
-function Embed_ability_win_correct(
-    champion_name: string,
-    random_spell: string,
-) {
+function Embed_ability_win_correct(champion_name: string, random_spell: string) {
     return new EmbedBuilder()
         .setColor(0x57f287)
         .setTitle("GG WP !!")
         .setDescription(`You guessed ${champion_name} !:tada:`)
         .addFields(
-            {
-                name: " ",
-                value: "Congratulations for guessing it right!",
-                inline: false,
-            },
-            {
-                name: " ",
-                value: `**Correct ! It was the spell ${random_spell} !**`,
-                inline: false,
-            },
+            { name: " ", value: "Congratulations for guessing it right!", inline: false },
+            { name: " ", value: `**Correct ! It was the spell ${random_spell} !**`, inline: false },
         )
         .setThumbnail("attachment://champion_icon.png")
         .setFooter({ text: "Loldle - Great job!" });
@@ -109,30 +90,17 @@ function Embed_ability_win_wrong(champion_name: string, random_spell: string) {
         .setTitle("GG WP !!")
         .setDescription(`You guessed ${champion_name} !:tada:`)
         .addFields(
-            {
-                name: " ",
-                value: "Congratulations for guessing it right!",
-                inline: false,
-            },
-            {
-                name: " ",
-                value: `**Wrong ! It was the spell ${random_spell} !**`,
-                inline: false,
-            },
+            { name: " ", value: "Congratulations for guessing it right!", inline: false },
+            { name: " ", value: `**Wrong ! It was the spell ${random_spell} !**`, inline: false },
         )
         .setThumbnail("attachment://champion_icon.png")
         .setFooter({ text: "Loldle - Great job!" });
 }
 
-export default async function ability_guess(
-    message: Message,
-    client: Client<boolean>,
-) {
-    const { spell, champion_name, champion_icon, random_spell } =
-        await getAttachments();
-    const embed_ability = Embed_ability();
+export async function execute(interaction: ChatInputCommandInteraction) {
+    if (!interaction.inGuild()) return;
 
-    const embed_ability_win = Embed_ability_win(champion_name);
+    const { spell, champion_name, champion_icon, random_spell } = await getAttachments();
 
     const surrender_button = new ButtonBuilder()
         .setCustomId("surrender")
@@ -164,9 +132,7 @@ export default async function ability_guess(
         .setLabel("Passive")
         .setStyle(ButtonStyle.Primary);
 
-    const row_surrender = new ActionRowBuilder<ButtonBuilder>().addComponents(
-        surrender_button,
-    );
+    const row_surrender = new ActionRowBuilder<ButtonBuilder>().addComponents(surrender_button);
 
     const row_spells = new ActionRowBuilder<ButtonBuilder>().addComponents(
         spell_button_Passive,
@@ -176,69 +142,51 @@ export default async function ability_guess(
         spell_button_R,
     );
 
-    const replyMessage = await message.reply({
-        embeds: [embed_ability],
+    await interaction.reply({
+        embeds: [Embed_ability()],
         files: [spell],
         components: [row_surrender],
     });
 
-    if (!message.inGuild()) return;
+    const replyMessage = await interaction.fetchReply();
+    const channel = interaction.channel as TextChannel;
 
-    function author_id(m: Message) {
-        return m.author.id === message.author.id;
-    }
-
-    const author_message = message.channel.createMessageCollector({
-        filter: author_id,
+    const author_message = channel.createMessageCollector({
+        filter: (m: Message) => m.author.id === interaction.user.id,
     });
 
     const button_collector = replyMessage.createMessageComponentCollector({
-        filter: (i) =>
-            i.customId === "surrender" && i.user.id === message.author.id,
+        filter: (i) => i.customId === "surrender" && i.user.id === interaction.user.id,
     });
 
     button_collector.on("collect", async (i) => {
         await i.deferUpdate();
-
         if (i.customId === "surrender") {
             await replyMessage.edit({ components: [] });
             author_message.stop();
             button_collector.stop();
-            return;
         }
-
-        button_collector.stop();
     });
 
     let list_champ_name: string[] = [];
-    let id_bot_message: string = replyMessage.id;
-    const channel = message.channel as TextChannel;
 
     author_message.on("collect", async (m: Message) => {
         const m_champ_name: string = m.content.toLowerCase();
-        const old_bot_message = await channel.messages.fetch(id_bot_message);
 
         if (m.content.toLowerCase() === champion_name.toLowerCase()) {
             const win_message = await m.reply({
-                embeds: [embed_ability_win],
+                embeds: [Embed_ability_win(champion_name)],
                 files: [champion_icon],
                 components: [row_spells, row_surrender],
             });
-            await m.delete().catch(() => null);
 
             author_message.stop();
             button_collector.stop();
 
             const spell_collector = win_message.createMessageComponentCollector({
                 filter: (i) =>
-                    [
-                        "spell_Passive",
-                        "spell_Q",
-                        "spell_W",
-                        "spell_E",
-                        "spell_R",
-                        "surrender",
-                    ].includes(i.customId) && i.user.id === message.author.id,
+                    ["spell_Passive", "spell_Q", "spell_W", "spell_E", "spell_R", "surrender"]
+                        .includes(i.customId) && i.user.id === interaction.user.id,
             });
 
             spell_collector.on("collect", async (i) => {
@@ -250,9 +198,7 @@ export default async function ability_guess(
                     return;
                 }
 
-                const correct_spell = `spell_${random_spell}`;
-
-                if (i.customId === correct_spell) {
+                if (i.customId === `spell_${random_spell}`) {
                     await win_message.edit({
                         embeds: [Embed_ability_win_correct(champion_name, random_spell)],
                         components: [],
@@ -266,11 +212,10 @@ export default async function ability_guess(
 
                 spell_collector.stop();
             });
+
         } else {
             if (
-                champions_data.some(
-                    (champ) => champ.name.toLowerCase() === m_champ_name,
-                ) &&
+                champions_data.some((champ) => champ.name.toLowerCase() === m_champ_name) &&
                 !list_champ_name.includes(m_champ_name)
             ) {
                 list_champ_name.push(m_champ_name);
@@ -279,24 +224,15 @@ export default async function ability_guess(
                     .setColor(0x665fd5)
                     .setTitle(":video_game: Loldle of the day")
                     .setDescription("Which champion am i ?")
-                    .addFields({
-                        name: "List of champions cited :",
-                        value: " ",
-                        inline: false,
-                    })
+                    .addFields({ name: "List of champions cited :", value: " ", inline: false })
                     .setThumbnail("attachment://guess_spell.png")
                     .setFooter({ text: "Send the champion's name to guess." });
-                for (let i = 0; i < list_champ_name.length; i++) {
-                    embed_list.addFields({
-                        name: " ",
-                        value: `- ${list_champ_name[i]}`,
-                        inline: false,
-                    });
+
+                for (const name of list_champ_name) {
+                    embed_list.addFields({ name: " ", value: `- ${name}`, inline: false });
                 }
-                await old_bot_message.edit({
-                    embeds: [embed_list],
-                    files: [spell],
-                });
+
+                await replyMessage.edit({ embeds: [embed_list], files: [spell] });
             }
             await m.delete().catch(() => null);
         }

@@ -1,0 +1,138 @@
+import { Client, REST, Routes, Events, Collection, SlashCommandBuilder } from "discord.js";
+import type {
+  ClientOptions,
+  ApplicationCommandDataResolvable,
+  ChatInputCommandInteraction,
+  Interaction
+} from "discord.js";
+import dotenv from "dotenv";
+import fs from "node:fs";
+import path from "node:path";
+
+dotenv.config();
+
+class Bot extends Client {
+  private static readonly _srcPath = "./commands";
+  private commands: Collection<
+    string,
+    { command: SlashCommandBuilder; execute: Function }
+  >;
+  public rest: REST;
+
+  constructor(options: ClientOptions) {
+    super(options);
+
+    this.commands = new Collection();
+
+    this.rest = new REST({ version: "10" }).setToken(process.env.TOKEN || "");
+  }
+
+  public async start() {
+    this.once(Events.ClientReady, this.onReady.bind(this));
+    this.on(Events.InteractionCreate, this.onInteractionCreate.bind(this));
+    this.on(Events.Error, this.onError.bind(this));
+    this.on(Events.ShardError, this.onShardError.bind(this));
+    this.on(Events.Warn, this.onWarn.bind(this));
+
+    await this.login(process.env.TOKEN);
+  }
+
+  private async onReady(client: Client) {
+    if (!client.user) {
+      console.error("User is null, cannot set activity");
+      return;
+    }
+
+    console.log(`Ready! Logged in as ${client.user.tag}`);
+
+    this.loadCommands();
+    await this.uploadCommands();
+  }
+
+  private async onInteractionCreate(interaction: Interaction): Promise<void> {
+    if (!interaction.isChatInputCommand()) return;
+
+    const client = interaction.client as Bot;
+    const command = client.commands.get(interaction.commandName);
+
+    if (!command) {
+      console.error(
+        `No command matching ${interaction.commandName} was found.`
+      );
+      return;
+    }
+
+    try {
+      await command.execute(interaction as ChatInputCommandInteraction);
+    } catch (error) {
+      console.error(error);
+      if (
+        (interaction as ChatInputCommandInteraction).replied ||
+        (interaction as ChatInputCommandInteraction).deferred
+      ) {
+        await (interaction as ChatInputCommandInteraction).followUp({
+          content: "There was an error while executing this command!",
+          ephemeral: true,
+        });
+      } else {
+        await (interaction as ChatInputCommandInteraction).reply({
+          content: "There was an error while executing this command!",
+          ephemeral: true,
+        });
+      }
+    }
+  }
+
+  private onError(error: Error): void {
+    console.error("The client encountered an error:", error);
+  }
+
+  private onShardError(error: Error): void {
+    console.error("A websocket connection encountered an error:", error);
+  }
+
+  private onWarn(info: string): void {
+    console.warn("Warning:", info);
+  }
+
+  private loadCommands(): void {
+    const commandsPath = path.join(__dirname, Bot._srcPath);
+
+    const commands = fs
+      .readdirSync(commandsPath, { withFileTypes: true })
+      .filter((filent) => filent.isFile())
+      .map((filent) => filent.name);
+
+    for (const command of commands) {
+      const data = require(`${commandsPath}/${command}`);
+      this.commands.set(data.command.name, data);
+    }
+  }
+
+  private async uploadCommands(): Promise<void> {
+    const commands: ApplicationCommandDataResolvable[] = [];
+    this.commands.map((command) => {
+      commands.push(command.command.toJSON());
+    });
+
+    try {
+      if (process.env.ENVIRONNEMENT === "dev")
+        await this.rest.put(
+          Routes.applicationGuildCommands(
+            process.env.APPLICATION_ID || "",
+            process.env.GUILD_ID || ""
+          ),
+          { body: commands }
+        );
+      else
+        await this.rest.put(
+          Routes.applicationCommands(process.env.APPLICATION_ID || ""),
+          { body: commands }
+        );
+    } catch (error) {
+      console.error(error);
+    }
+  }
+}
+
+export default Bot;
