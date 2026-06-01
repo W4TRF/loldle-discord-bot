@@ -1,9 +1,16 @@
-import { Client, REST, Routes, Events, Collection, SlashCommandBuilder } from "discord.js";
+import {
+  Client,
+  REST,
+  Routes,
+  Events,
+  Collection,
+  SlashCommandBuilder,
+} from "discord.js";
 import type {
   ClientOptions,
   ApplicationCommandDataResolvable,
   ChatInputCommandInteraction,
-  Interaction
+  Interaction,
 } from "discord.js";
 import dotenv from "dotenv";
 import fs from "node:fs";
@@ -57,7 +64,7 @@ class Bot extends Client {
 
     if (!command) {
       console.error(
-        `No command matching ${interaction.commandName} was found.`
+        `No command matching ${interaction.commandName} was found.`,
       );
       return;
     }
@@ -120,14 +127,14 @@ class Bot extends Client {
         await this.rest.put(
           Routes.applicationGuildCommands(
             process.env.APPLICATION_ID || "",
-            process.env.GUILD_ID || ""
+            process.env.GUILD_ID || "",
           ),
-          { body: commands }
+          { body: commands },
         );
       else
         await this.rest.put(
           Routes.applicationCommands(process.env.APPLICATION_ID || ""),
-          { body: commands }
+          { body: commands },
         );
     } catch (error) {
       console.error(error);
