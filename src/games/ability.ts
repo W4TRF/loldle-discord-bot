@@ -1,7 +1,7 @@
 import path from "path";
 import sharp from "sharp";
 import champions_data from "../data/champions_data.json";
-import { execute as splash_execute } from "./splash";
+import { execute as emojis_execute } from "./emojis";
 import {
   Message,
   EmbedBuilder,
@@ -128,7 +128,7 @@ export async function execute(interaction: ChatInputCommandInteraction) {
       await replyMessage.edit({ components: [] });
       author_message.stop();
       button_collector.stop();
-      await splash_execute(interaction);
+      await emojis_execute(interaction);
     }
   });
 
@@ -186,7 +186,7 @@ export async function execute(interaction: ChatInputCommandInteraction) {
         if (i.customId === "surrender") {
           await win_message.edit({ components: [] });
           spell_collector.stop();
-          await splash_execute(interaction);
+          await emojis_execute(interaction);
           return;
         }
 
@@ -202,7 +202,7 @@ export async function execute(interaction: ChatInputCommandInteraction) {
           });
         }
         spell_collector.stop();
-        await splash_execute(interaction);
+        await emojis_execute(interaction);
       });
     } else {
       if (
