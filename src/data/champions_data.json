@@ -1,3093 +1,2061 @@
 [
-    {
-        "name": "Aatrox",
-        "resource": "Blood Well",
-        "genre": "Fighter",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2013,
-        "region": "runeterra",
-        "lane": "top",
-        "emojis": [
-            "⚔️",
-            "🩸",
-            "😈",
-            "🌑",
-            "🪽",
-            "💀"
-        ]
-    },
-    {
-        "name": "Ahri",
-        "resource": "Mana",
-        "genre": "Mage,Assassin",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2011,
-        "region": "ionia",
-        "lane": "mid",
-        "emojis": [
-            "🦊",
-            "✨",
-            "💜",
-            "🌸",
-            "💋",
-            "🔮"
-        ]
-    },
-    {
-        "name": "Akali",
-        "resource": "Energy",
-        "genre": "Assassin",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "ionia",
-        "lane": "top,mid",
-        "emojis": [
-            "🥷",
-            "🌿",
-            "💚",
-            "🔪",
-            "🎭",
-            "🌀"
-        ]
-    },
-    {
-        "name": "Akshan",
-        "resource": "Mana",
-        "genre": "Marksman,Assassin",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2021,
-        "region": "shurima",
-        "lane": "mid",
-        "emojis": [
-            "🪝",
-            "🔫",
-            "🌟",
-            "😏",
-            "🏹",
-            "🦸"
-        ]
-    },
-    {
-        "name": "Alistar",
-        "resource": "Mana",
-        "genre": "Tank,Support",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "support",
-        "emojis": [
-            "🐂",
-            "💪",
-            "🛡️",
-            "😤",
-            "🌿",
-            "🏟️"
-        ]
-    },
-    {
-        "name": "Ambessa",
-        "resource": "Energy",
-        "genre": "Fighter,Assassin",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2024,
-        "region": "noxus",
-        "lane": "mid",
-        "emojis": [
-            "🐆",
-            "⚡",
-            "👊",
-            "🗡️",
-            "💃",
-            "🔥"
-        ]
-    },
-    {
-        "name": "Amumu",
-        "resource": "Mana",
-        "genre": "Tank,Support",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "shurima",
-        "lane": "jungle",
-        "emojis": [
-            "🧟",
-            "😢",
-            "🙁",
-            "⛓️",
-            "🏺",
-            "🎃"
-        ]
-    },
-    {
-        "name": "Anivia",
-        "resource": "Mana",
-        "genre": "Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "freljord",
-        "lane": "mid",
-        "emojis": [
-            "🐦‍❄️",
-            "❄️",
-            "🔵",
-            "🌨️",
-            "💎",
-            "🪄"
-        ]
-    },
-    {
-        "name": "Annie",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "mid",
-        "emojis": [
-            "🔥",
-            "🧸",
-            "👧",
-            "🐻‍❄️",
-            "🌋",
-            "🎀"
-        ]
-    },
-    {
-        "name": "Aphelios",
-        "resource": "Mana",
-        "genre": "Marksman",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2019,
-        "region": "mount-targon",
-        "lane": "bottom",
-        "emojis": [
-            "🌙",
-            "🔫",
-            "👁️",
-            "💙",
-            "🔕",
-            "🌿"
-        ]
-    },
-    {
-        "name": "Ashe",
-        "resource": "Mana",
-        "genre": "Marksman,Support",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "freljord",
-        "lane": "bottom,support",
-        "emojis": [
-            "🏹",
-            "❄️",
-            "👑",
-            "🐦",
-            "🌨️",
-            "💙"
-        ]
-    },
-    {
-        "name": "Aurelion Sol",
-        "resource": "Mana",
-        "genre": "Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2016,
-        "region": "mount-targon",
-        "lane": "mid",
-        "emojis": [
-            "🐉",
-            "🌟",
-            "✨",
-            "🌌",
-            "💫",
-            "🔮"
-        ]
-    },
-    {
-        "name": "Aurora",
-        "resource": "Mana",
-        "genre": "Mage,Assassin",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2024,
-        "region": "freljord",
-        "lane": "top,mid",
-        "emojis": [
-            "🐇",
-            "❄️",
-            "🌌",
-            "🌠",
-            "🧊",
-            "🔮"
-        ]
-    },
-    {
-        "name": "Azir",
-        "resource": "Mana",
-        "genre": "Mage,Marksman",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2014,
-        "region": "shurima",
-        "lane": "mid",
-        "emojis": [
-            "🦅",
-            "🏺",
-            "⚔️",
-            "👑",
-            "🌊",
-            "🌞"
-        ]
-    },
-    {
-        "name": "Bard",
-        "resource": "Mana",
-        "genre": "Support,Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2015,
-        "region": "runeterra",
-        "lane": "support",
-        "emojis": [
-            "🎵",
-            "🌀",
-            "⭐",
-            "🎶",
-            "🧙",
-            "🔔"
-        ]
-    },
-    {
-        "name": "Bel'Veth",
-        "resource": "",
-        "genre": "Fighter",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2022,
-        "region": "void",
-        "lane": "jungle",
-        "emojis": [
-            "🦋",
-            "👁️",
-            "💜",
-            "🌀",
-            "😈",
-            "🕷️"
-        ]
-    },
-    {
-        "name": "Blitzcrank",
-        "resource": "Mana",
-        "genre": "Tank,Support",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "zaun",
-        "lane": "support",
-        "emojis": [
-            "🤖",
-            "⚡",
-            "✊",
-            "🔧",
-            "💛",
-            "🏭"
-        ]
-    },
-    {
-        "name": "Brand",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2011,
-        "region": "runeterra",
-        "lane": "jungle,support",
-        "emojis": [
-            "🔥",
-            "💀",
-            "👁️",
-            "🌋",
-            "😈",
-            "⚡"
-        ]
-    },
-    {
-        "name": "Braum",
-        "resource": "Mana",
-        "genre": "Tank,Support",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2014,
-        "region": "freljord",
-        "lane": "support",
-        "emojis": [
-            "🧊",
-            "💪",
-            "🛡️",
-            "❤️",
-            "🥛",
-            "🐴"
-        ]
-    },
-    {
-        "name": "Briar",
-        "resource": "Fury",
-        "genre": "Fighter,Assassin",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2023,
-        "region": "noxus",
-        "lane": "jungle",
-        "emojis": [
-            "🧛",
-            "🩸",
-            "😤",
-            "⛓️",
-            "🌹",
-            "🔴"
-        ]
-    },
-    {
-        "name": "Caitlyn",
-        "resource": "Mana",
-        "genre": "Marksman",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2011,
-        "region": "piltover",
-        "lane": "bottom",
-        "emojis": [
-            "🎩",
-            "🔫",
-            "👩‍⚖️",
-            "🔵",
-            "⚙️",
-            "🕵️"
-        ]
-    },
-    {
-        "name": "Camille",
-        "resource": "Mana",
-        "genre": "Fighter,Assassin",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2016,
-        "region": "piltover",
-        "lane": "top",
-        "emojis": [
-            "🕷️",
-            "⚙️",
-            "🗡️",
-            "👑",
-            "🩶",
-            "🔪"
-        ]
-    },
-    {
-        "name": "Cassiopeia",
-        "resource": "Mana",
-        "genre": "Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2010,
-        "region": "noxus",
-        "lane": "mid",
-        "emojis": [
-            "🐍",
-            "💜",
-            "😈",
-            "⚗️",
-            "☠️",
-            "🌿"
-        ]
-    },
-    {
-        "name": "Cho'Gath",
-        "resource": "Mana",
-        "genre": "Tank,Mage",
-        "gender": "divers",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "void",
-        "lane": "top",
-        "emojis": [
-            "👾",
-            "🦷",
-            "💜",
-            "😱",
-            "🌀",
-            "🔊"
-        ]
-    },
-    {
-        "name": "Corki",
-        "resource": "Mana",
-        "genre": "Marksman,Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "bandle-city",
-        "lane": "mid",
-        "emojis": [
-            "✈️",
-            "💥",
-            "🔥",
-            "🧡",
-            "🪄",
-            "💣"
-        ]
-    },
-    {
-        "name": "Darius",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2012,
-        "region": "noxus",
-        "lane": "top",
-        "emojis": [
-            "⚔️",
-            "🩸",
-            "💪",
-            "💀",
-            "🔴",
-            "🪓"
-        ]
-    },
-    {
-        "name": "Diana",
-        "resource": "Mana",
-        "genre": "Fighter,Assassin",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2012,
-        "region": "mount-targon",
-        "lane": "jungle,mid",
-        "emojis": [
-            "🌙",
-            "🗡️",
-            "🔵",
-            "💙",
-            "🌌",
-            "🌑"
-        ]
-    },
-    {
-        "name": "Draven",
-        "resource": "Mana",
-        "genre": "Marksman",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2012,
-        "region": "noxus",
-        "lane": "bottom",
-        "emojis": [
-            "🪓",
-            "💃",
-            "😎",
-            "🩸",
-            "❤️",
-            "🎪"
-        ]
-    },
-    {
-        "name": "Dr. Mundo",
-        "resource": "None",
-        "genre": "Tank,Fighter",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "zaun",
-        "lane": "top",
-        "emojis": [
-            "🔪",
-            "💜",
-            "😂",
-            "🧪",
-            "🏋️",
-            "🩸"
-        ]
-    },
-    {
-        "name": "Ekko",
-        "resource": "Mana",
-        "genre": "Assassin,Mage",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2015,
-        "region": "zaun",
-        "lane": "jungle,mid",
-        "emojis": [
-            "⏰",
-            "💚",
-            "🕐",
-            "🏃",
-            "🔮",
-            "🎮"
-        ]
-    },
-    {
-        "name": "Elise",
-        "resource": "Mana",
-        "genre": "Assassin,Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2012,
-        "region": "shadow-isles",
-        "lane": "jungle",
-        "emojis": [
-            "🕷️",
-            "🩸",
-            "💜",
-            "🕸️",
-            "👄",
-            "🌹"
-        ]
-    },
-    {
-        "name": "Evelynn",
-        "resource": "Mana",
-        "genre": "Assassin,Mage",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "jungle",
-        "emojis": [
-            "😈",
-            "💜",
-            "👄",
-            "🌹",
-            "🔮",
-            "🕶️"
-        ]
-    },
-    {
-        "name": "Ezreal",
-        "resource": "Mana",
-        "genre": "Marksman,Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2010,
-        "region": "piltover",
-        "lane": "bottom",
-        "emojis": [
-            "🔮",
-            "💛",
-            "🏹",
-            "🗺️",
-            "😏",
-            "⚡"
-        ]
-    },
-    {
-        "name": "Fiddlesticks",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "jungle",
-        "emojis": [
-            "🎃",
-            "🌾",
-            "😱",
-            "🪶",
-            "💀",
-            "⚡"
-        ]
-    },
-    {
-        "name": "Fiora",
-        "resource": "Mana",
-        "genre": "Fighter,Assassin",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2012,
-        "region": "demacia",
-        "lane": "top",
-        "emojis": [
-            "🤺",
-            "⚔️",
-            "🌹",
-            "👑",
-            "🎭",
-            "💪"
-        ]
-    },
-    {
-        "name": "Fizz",
-        "resource": "Mana",
-        "genre": "Assassin,Fighter",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "bilgewater",
-        "lane": "mid",
-        "emojis": [
-            "🐟",
-            "🌊",
-            "🔱",
-            "🐙",
-            "😈",
-            "💦"
-        ]
-    },
-    {
-        "name": "Galio",
-        "resource": "Mana",
-        "genre": "Tank,Mage",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "demacia",
-        "lane": "mid",
-        "emojis": [
-            "🗿",
-            "🛡️",
-            "💙",
-            "🌀",
-            "🏛️",
-            "⚡"
-        ]
-    },
-    {
-        "name": "Gangplank",
-        "resource": "Mana",
-        "genre": "Fighter",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "bilgewater",
-        "lane": "top",
-        "emojis": [
-            "🏴‍☠️",
-            "🍊",
-            "💣",
-            "⚓",
-            "🪙",
-            "🔫"
-        ]
-    },
-    {
-        "name": "Garen",
-        "resource": "None",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "demacia",
-        "lane": "top",
-        "emojis": [
-            "⚔️",
-            "🛡️",
-            "🌀",
-            "💙",
-            "👑",
-            "🌪️"
-        ]
-    },
-    {
-        "name": "Gnar",
-        "resource": "Rage",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2014,
-        "region": "freljord",
-        "lane": "top",
-        "emojis": [
-            "🦖",
-            "😡",
-            "🪨",
-            "❄️",
-            "😊",
-            "🐾"
-        ]
-    },
-    {
-        "name": "Gragas",
-        "resource": "Mana",
-        "genre": "Fighter,Mage",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "freljord",
-        "lane": "jungle",
-        "emojis": [
-            "🍺",
-            "🔥",
-            "💢",
-            "🪨",
-            "😄",
-            "🧊"
-        ]
-    },
-    {
-        "name": "Graves",
-        "resource": "Mana",
-        "genre": "Marksman",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "bilgewater",
-        "lane": "jungle",
-        "emojis": [
-            "🔫",
-            "🚬",
-            "💪",
-            "🏴‍☠️",
-            "💨",
-            "🤠"
-        ]
-    },
-    {
-        "name": "Gwen",
-        "resource": "Mana",
-        "genre": "Fighter",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2021,
-        "region": "shadow-isles",
-        "lane": "top",
-        "emojis": [
-            "✂️",
-            "🧵",
-            "🌸",
-            "💜",
-            "👗",
-            "🧶"
-        ]
-    },
-    {
-        "name": "Hecarim",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2012,
-        "region": "shadow-isles",
-        "lane": "jungle",
-        "emojis": [
-            "🐎",
-            "💀",
-            "🌑",
-            "⚔️",
-            "🌀",
-            "☠️"
-        ]
-    },
-    {
-        "name": "Heimerdinger",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "piltover",
-        "lane": "support",
-        "emojis": [
-            "🔬",
-            "🤖",
-            "💡",
-            "🧪",
-            "⚙️",
-            "🧠"
-        ]
-    },
-    {
-        "name": "Hwei",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2023,
-        "region": "ionia",
-        "lane": "mid,support",
-        "emojis": [
-            "🎨",
-            "🖌️",
-            "🌺",
-            "😔",
-            "💙",
-            "🌊"
-        ]
-    },
-    {
-        "name": "Illaoi",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2015,
-        "region": "bilgewater",
-        "lane": "top",
-        "emojis": [
-            "🐙",
-            "🌊",
-            "💪",
-            "⚓",
-            "🦑",
-            "🏺"
-        ]
-    },
-    {
-        "name": "Irelia",
-        "resource": "Mana",
-        "genre": "Fighter,Assassin",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "ionia",
-        "lane": "top,mid",
-        "emojis": [
-            "🗡️",
-            "🌸",
-            "🔵",
-            "⚡",
-            "💃",
-            "🏯"
-        ]
-    },
-    {
-        "name": "Ivern",
-        "resource": "Mana",
-        "genre": "Support,Mage",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2016,
-        "region": "ionia",
-        "lane": "jungle",
-        "emojis": [
-            "🌿",
-            "🌳",
-            "🐾",
-            "🍄",
-            "💚",
-            "🌲"
-        ]
-    },
-    {
-        "name": "Janna",
-        "resource": "Mana",
-        "genre": "Support,Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "zaun",
-        "lane": "support",
-        "emojis": [
-            "🌬️",
-            "💨",
-            "🌀",
-            "💙",
-            "⚡",
-            "🌩️"
-        ]
-    },
-    {
-        "name": "Jarvan IV",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "demacia",
-        "lane": "jungle",
-        "emojis": [
-            "🛡️",
-            "👑",
-            "⚔️",
-            "💙",
-            "🏰",
-            "🦅"
-        ]
-    },
-    {
-        "name": "Jax",
-        "resource": "Mana",
-        "genre": "Fighter",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "top,jungle",
-        "emojis": [
-            "🪣",
-            "💪",
-            "😤",
-            "🔴",
-            "🏆",
-            "🌟"
-        ]
-    },
-    {
-        "name": "Jayce",
-        "resource": "Mana",
-        "genre": "Fighter,Marksman",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2012,
-        "region": "piltover",
-        "lane": "top",
-        "emojis": [
-            "⚙️",
-            "⚡",
-            "🔨",
-            "🔫",
-            "💡",
-            "🔬"
-        ]
-    },
-    {
-        "name": "Jhin",
-        "resource": "Mana",
-        "genre": "Marksman,Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2016,
-        "region": "ionia",
-        "lane": "bottom",
-        "emojis": [
-            "🎭",
-            "🌺",
-            "🔫",
-            "💀",
-            "🎨",
-            "🌸"
-        ]
-    },
-    {
-        "name": "Jinx",
-        "resource": "Mana",
-        "genre": "Marksman",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2013,
-        "region": "zaun",
-        "lane": "bottom",
-        "emojis": [
-            "💥",
-            "🔫",
-            "😜",
-            "💙",
-            "🚀",
-            "🌀"
-        ]
-    },
-    {
-        "name": "Kai'Sa",
-        "resource": "Mana",
-        "genre": "Marksman,Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2018,
-        "region": "void",
-        "lane": "bottom",
-        "emojis": [
-            "🦋",
-            "💜",
-            "👾",
-            "⚡",
-            "🌀",
-            "🕶️"
-        ]
-    },
-    {
-        "name": "Kalista",
-        "resource": "Mana",
-        "genre": "Marksman",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2014,
-        "region": "shadow-isles",
-        "lane": "bottom",
-        "emojis": [
-            "👻",
-            "💀",
-            "🔱",
-            "😤",
-            "🌑",
-            "⚡"
-        ]
-    },
-    {
-        "name": "Karma",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2011,
-        "region": "ionia",
-        "lane": "mid,support",
-        "emojis": [
-            "☯️",
-            "🌸",
-            "🌀",
-            "💖",
-            "🏮",
-            "🦋"
-        ]
-    },
-    {
-        "name": "Karthus",
-        "resource": "Mana",
-        "genre": "Mage",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "shadow-isles",
-        "lane": "jungle",
-        "emojis": [
-            "💀",
-            "🎵",
-            "🌑",
-            "☠️",
-            "🎶",
-            "🕯️"
-        ]
-    },
-    {
-        "name": "Kassadin",
-        "resource": "Mana",
-        "genre": "Assassin,Mage",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "void",
-        "lane": "mid",
-        "emojis": [
-            "👁️",
-            "🔮",
-            "💜",
-            "🌀",
-            "⚔️",
-            "🌌"
-        ]
-    },
-    {
-        "name": "Katarina",
-        "resource": "None",
-        "genre": "Assassin,Mage",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "noxus",
-        "lane": "mid",
-        "emojis": [
-            "🗡️",
-            "🔴",
-            "💃",
-            "🌹",
-            "💨",
-            "💋"
-        ]
-    },
-    {
-        "name": "Kayle",
-        "resource": "Mana",
-        "genre": "Mage,Marksman",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "demacia",
-        "lane": "top",
-        "emojis": [
-            "⚔️",
-            "👼",
-            "🌟",
-            "🌊",
-            "🔥",
-            "🛡️"
-        ]
-    },
-    {
-        "name": "Kayn",
-        "resource": "Mana",
-        "genre": "Fighter,Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2017,
-        "region": "ionia",
-        "lane": "jungle",
-        "emojis": [
-            "🗡️",
-            "🌑",
-            "😈",
-            "🔴",
-            "💜",
-            "👁️"
-        ]
-    },
-    {
-        "name": "Kennen",
-        "resource": "Energy",
-        "genre": "Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2010,
-        "region": "ionia",
-        "lane": "top",
-        "emojis": [
-            "⚡",
-            "🦔",
-            "💛",
-            "🌩️",
-            "🥷",
-            "🌀"
-        ]
-    },
-    {
-        "name": "Kha'Zix",
-        "resource": "Mana",
-        "genre": "Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2012,
-        "region": "void",
-        "lane": "jungle",
-        "emojis": [
-            "🦗",
-            "👁️",
-            "💜",
-            "🌿",
-            "🌀",
-            "🔪"
-        ]
-    },
-    {
-        "name": "Kindred",
-        "resource": "Mana",
-        "genre": "Marksman",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2015,
-        "region": "runeterra",
-        "lane": "jungle",
-        "emojis": [
-            "🐺",
-            "🐑",
-            "💀",
-            "🏹",
-            "🌑",
-            "🎯"
-        ]
-    },
-    {
-        "name": "Kled",
-        "resource": "Courage",
-        "genre": "Fighter",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2016,
-        "region": "noxus",
-        "lane": "top",
-        "emojis": [
-            "🦎",
-            "🎉",
-            "🔫",
-            "😡",
-            "🪓",
-            "💢"
-        ]
-    },
-    {
-        "name": "Kog'Maw",
-        "resource": "Mana",
-        "genre": "Marksman,Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2010,
-        "region": "void",
-        "lane": "bottom",
-        "emojis": [
-            "👅",
-            "🌀",
-            "💜",
-            "🟢",
-            "☠️",
-            "💧"
-        ]
-    },
-    {
-        "name": "K'Sante",
-        "resource": "Mana",
-        "genre": "Tank,Fighter",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2022,
-        "region": "shurima",
-        "lane": "top",
-        "emojis": [
-            "🛡️",
-            "🌊",
-            "💪",
-            "🦁",
-            "🏺",
-            "⚔️"
-        ]
-    },
-    {
-        "name": "LeBlanc",
-        "resource": "Mana",
-        "genre": "Assassin,Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2010,
-        "region": "noxus",
-        "lane": "mid",
-        "emojis": [
-            "🪄",
-            "😈",
-            "✨",
-            "💜",
-            "🎭",
-            "🔮"
-        ]
-    },
-    {
-        "name": "Lee Sin",
-        "resource": "Energy",
-        "genre": "Fighter,Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "ionia",
-        "lane": "jungle",
-        "emojis": [
-            "🥋",
-            "👁️",
-            "🐉",
-            "🔥",
-            "🦵",
-            "🌸"
-        ]
-    },
-    {
-        "name": "Leona",
-        "resource": "Mana",
-        "genre": "Tank,Support",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "mount-targon",
-        "lane": "support",
-        "emojis": [
-            "☀️",
-            "🛡️",
-            "⚔️",
-            "🌟",
-            "💛",
-            "🏛️"
-        ]
-    },
-    {
-        "name": "Lillia",
-        "resource": "Mana",
-        "genre": "Fighter,Mage",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2020,
-        "region": "ionia",
-        "lane": "jungle",
-        "emojis": [
-            "🦌",
-            "🌸",
-            "💤",
-            "💜",
-            "🌺",
-            "🍄"
-        ]
-    },
-    {
-        "name": "Lissandra",
-        "resource": "Mana",
-        "genre": "Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2013,
-        "region": "freljord",
-        "lane": "mid",
-        "emojis": [
-            "❄️",
-            "👁️",
-            "💙",
-            "🌑",
-            "🔮",
-            "🧊"
-        ]
-    },
-    {
-        "name": "Lucian",
-        "resource": "Mana",
-        "genre": "Marksman,Assassin",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2013,
-        "region": "demacia",
-        "lane": "bottom",
-        "emojis": [
-            "🔫",
-            "💀",
-            "🌟",
-            "⚔️",
-            "🕯️",
-            "❤️"
-        ]
-    },
-    {
-        "name": "Lulu",
-        "resource": "Mana",
-        "genre": "Support,Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2012,
-        "region": "bandle-city",
-        "lane": "support",
-        "emojis": [
-            "🌈",
-            "🐦",
-            "🌸",
-            "🧚",
-            "🪄",
-            "💜"
-        ]
-    },
-    {
-        "name": "Lux",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2010,
-        "region": "demacia",
-        "lane": "mid,support",
-        "emojis": [
-            "✨",
-            "💛",
-            "🌟",
-            "🔵",
-            "🛡️",
-            "🌠"
-        ]
-    },
-    {
-        "name": "Malphite",
-        "resource": "Mana",
-        "genre": "Tank,Mage",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "ixtal",
-        "lane": "top",
-        "emojis": [
-            "🪨",
-            "💪",
-            "🌍",
-            "🛡️",
-            "💥",
-            "🌊"
-        ]
-    },
-    {
-        "name": "Malzahar",
-        "resource": "Mana",
-        "genre": "Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2010,
-        "region": "void",
-        "lane": "mid",
-        "emojis": [
-            "👁️",
-            "💜",
-            "🌀",
-            "🐛",
-            "😈",
-            "🌌"
-        ]
-    },
-    {
-        "name": "Maokai",
-        "resource": "Mana",
-        "genre": "Tank,Support",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "shadow-isles",
-        "lane": "support",
-        "emojis": [
-            "🌳",
-            "🌿",
-            "💙",
-            "🌑",
-            "🍃",
-            "⚡"
-        ]
-    },
-    {
-        "name": "Master Yi",
-        "resource": "Mana",
-        "genre": "Fighter,Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "ionia",
-        "lane": "jungle",
-        "emojis": [
-            "⚔️",
-            "👁️",
-            "🧘",
-            "🔵",
-            "😤",
-            "💨"
-        ]
-    },
-    {
-        "name": "Mel",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2025,
-        "region": "noxus",
-        "lane": "mid",
-        "emojis": [
-            "✨",
-            "💛",
-            "👑",
-            "🛡️",
-            "💎",
-            "🌟"
-        ]
-    },
-    {
-        "name": "Milio",
-        "resource": "Mana",
-        "genre": "Support,Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2023,
-        "region": "ixtal",
-        "lane": "support",
-        "emojis": [
-            "🔥",
-            "🌿",
-            "🧒",
-            "💚",
-            "🌺",
-            "⚗️"
-        ]
-    },
-    {
-        "name": "Miss Fortune",
-        "resource": "Mana",
-        "genre": "Marksman,Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2010,
-        "region": "bilgewater",
-        "lane": "bottom",
-        "emojis": [
-            "🔫",
-            "💋",
-            "❤️",
-            "🏴‍☠️",
-            "💃",
-            "🍷"
-        ]
-    },
-    {
-        "name": "Wukong",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "ionia",
-        "lane": "jungle",
-        "emojis": [
-            "🐒",
-            "👊",
-            "🌿",
-            "⚡",
-            "🏯",
-            "🪄"
-        ]
-    },
-    {
-        "name": "Mordekaiser",
-        "resource": "Shield",
-        "genre": "Fighter,Mage",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "noxus",
-        "lane": "top",
-        "emojis": [
-            "💀",
-            "⚔️",
-            "🎸",
-            "🌑",
-            "😈",
-            "🛡️"
-        ]
-    },
-    {
-        "name": "Morgana",
-        "resource": "Mana",
-        "genre": "Support,Mage",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "demacia",
-        "lane": "support",
-        "emojis": [
-            "🦋",
-            "💜",
-            "😔",
-            "🌑",
-            "🔗",
-            "🖤"
-        ]
-    },
-    {
-        "name": "Naafiri",
-        "resource": "Mana",
-        "genre": "Assassin,Fighter",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2023,
-        "region": "shurima",
-        "lane": "mid",
-        "emojis": [
-            "🐕",
-            "🌵",
-            "🔪",
-            "🏺",
-            "💀",
-            "🐾"
-        ]
-    },
-    {
-        "name": "Nami",
-        "resource": "Mana",
-        "genre": "Support,Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2012,
-        "region": "runeterra",
-        "lane": "support",
-        "emojis": [
-            "🧜",
-            "🌊",
-            "🐟",
-            "✨",
-            "💙",
-            "🌀"
-        ]
-    },
-    {
-        "name": "Nasus",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "shurima",
-        "lane": "top",
-        "emojis": [
-            "🐺",
-            "🌀",
-            "🏺",
-            "💀",
-            "⏳",
-            "☠️"
-        ]
-    },
-    {
-        "name": "Nautilus",
-        "resource": "Mana",
-        "genre": "Tank,Support",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2012,
-        "region": "bilgewater",
-        "lane": "support",
-        "emojis": [
-            "⚓",
-            "🌊",
-            "🔱",
-            "🤿",
-            "💙",
-            "🦑"
-        ]
-    },
-    {
-        "name": "Neeko",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2018,
-        "region": "ixtal",
-        "lane": "mid,support",
-        "emojis": [
-            "🦎",
-            "🌈",
-            "💚",
-            "🌀",
-            "🌿",
-            "🐍"
-        ]
-    },
-    {
-        "name": "Nidalee",
-        "resource": "Mana",
-        "genre": "Assassin,Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "ixtal",
-        "lane": "jungle",
-        "emojis": [
-            "🐆",
-            "🌿",
-            "🏹",
-            "💪",
-            "🌴",
-            "🦁"
-        ]
-    },
-    {
-        "name": "Nilah",
-        "resource": "Mana",
-        "genre": "Fighter,Assassin",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2022,
-        "region": "runeterra",
-        "lane": "bottom",
-        "emojis": [
-            "🌊",
-            "😊",
-            "⚔️",
-            "💙",
-            "🌀",
-            "🎉"
-        ]
-    },
-    {
-        "name": "Nocturne",
-        "resource": "Mana",
-        "genre": "Fighter,Assassin",
-        "gender": "divers",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "runeterra",
-        "lane": "jungle",
-        "emojis": [
-            "🌑",
-            "😱",
-            "🔪",
-            "🦇",
-            "⚡",
-            "💀"
-        ]
-    },
-    {
-        "name": "Nunu & Willump",
-        "resource": "Mana",
-        "genre": "Tank,Mage",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "freljord",
-        "lane": "jungle",
-        "emojis": [
-            "🐻",
-            "❄️",
-            "🌨️",
-            "💙",
-            "🧒",
-            "⛄"
-        ]
-    },
-    {
-        "name": "Olaf",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "freljord",
-        "lane": "top",
-        "emojis": [
-            "🪓",
-            "💪",
-            "⚡",
-            "❄️",
-            "😤",
-            "🍺"
-        ]
-    },
-    {
-        "name": "Orianna",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2011,
-        "region": "piltover",
-        "lane": "mid",
-        "emojis": [
-            "⚙️",
-            "⚽",
-            "🌀",
-            "🔵",
-            "💙",
-            "🤖"
-        ]
-    },
-    {
-        "name": "Ornn",
-        "resource": "Mana",
-        "genre": "Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2017,
-        "region": "freljord",
-        "lane": "top",
-        "emojis": [
-            "🦬",
-            "🔥",
-            "⚙️",
-            "❄️",
-            "💪",
-            "🔨"
-        ]
-    },
-    {
-        "name": "Pantheon",
-        "resource": "Mana",
-        "genre": "Fighter,Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "mount-targon",
-        "lane": "top,support",
-        "emojis": [
-            "🛡️",
-            "⚔️",
-            "🌟",
-            "⛰️",
-            "💪",
-            "🏛️"
-        ]
-    },
-    {
-        "name": "Poppy",
-        "resource": "Mana",
-        "genre": "Tank,Fighter",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "demacia",
-        "lane": "top,jungle",
-        "emojis": [
-            "🔨",
-            "🛡️",
-            "💙",
-            "👛",
-            "🌸",
-            "💪"
-        ]
-    },
-    {
-        "name": "Pyke",
-        "resource": "Mana",
-        "genre": "Support,Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2018,
-        "region": "bilgewater",
-        "lane": "support",
-        "emojis": [
-            "🔱",
-            "🌊",
-            "👻",
-            "💀",
-            "⚓",
-            "🗡️"
-        ]
-    },
-    {
-        "name": "Qiyana",
-        "resource": "Mana",
-        "genre": "Assassin",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2019,
-        "region": "ixtal",
-        "lane": "mid",
-        "emojis": [
-            "🌿",
-            "💎",
-            "🔪",
-            "👑",
-            "🏔️",
-            "🌊"
-        ]
-    },
-    {
-        "name": "Quinn",
-        "resource": "Mana",
-        "genre": "Marksman,Assassin",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2013,
-        "region": "demacia",
-        "lane": "top",
-        "emojis": [
-            "🦅",
-            "🏹",
-            "💙",
-            "🌿",
-            "⚔️",
-            "🌟"
-        ]
-    },
-    {
-        "name": "Rakan",
-        "resource": "Mana",
-        "genre": "Support",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2017,
-        "region": "ionia",
-        "lane": "support",
-        "emojis": [
-            "🦚",
-            "💃",
-            "🌸",
-            "💖",
-            "❤️",
-            "🕊️"
-        ]
-    },
-    {
-        "name": "Rammus",
-        "resource": "Mana",
-        "genre": "Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "shurima",
-        "lane": "jungle",
-        "emojis": [
-            "🦔",
-            "🌀",
-            "💚",
-            "👍",
-            "🏜️",
-            "🛡️"
-        ]
-    },
-    {
-        "name": "Rek'Sai",
-        "resource": "Rage",
-        "genre": "Fighter,Tank",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2014,
-        "region": "void",
-        "lane": "jungle",
-        "emojis": [
-            "🌊",
-            "🦷",
-            "💜",
-            "🐛",
-            "🌀",
-            "🔪"
-        ]
-    },
-    {
-        "name": "Rell",
-        "resource": "Mana",
-        "genre": "Tank,Support",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2020,
-        "region": "noxus",
-        "lane": "support",
-        "emojis": [
-            "🐴",
-            "⚙️",
-            "🛡️",
-            "⚔️",
-            "🔴",
-            "💥"
-        ]
-    },
-    {
-        "name": "Renata Glasc",
-        "resource": "Mana",
-        "genre": "Support,Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2022,
-        "region": "zaun",
-        "lane": "support",
-        "emojis": [
-            "💊",
-            "💼",
-            "🧪",
-            "💜",
-            "😈",
-            "🏭"
-        ]
-    },
-    {
-        "name": "Renekton",
-        "resource": "Fury",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "shurima",
-        "lane": "top",
-        "emojis": [
-            "🐊",
-            "⚔️",
-            "😡",
-            "🏺",
-            "🩸",
-            "💢"
-        ]
-    },
-    {
-        "name": "Rengar",
-        "resource": "Ferocity",
-        "genre": "Assassin,Fighter",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2012,
-        "region": "ixtal",
-        "lane": "jungle",
-        "emojis": [
-            "🦁",
-            "🔪",
-            "🌿",
-            "😈",
-            "🏆",
-            "👁️"
-        ]
-    },
-    {
-        "name": "Riven",
-        "resource": "None",
-        "genre": "Fighter,Assassin",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "noxus",
-        "lane": "top",
-        "emojis": [
-            "⚔️",
-            "💚",
-            "🌿",
-            "😔",
-            "✨",
-            "🌸"
-        ]
-    },
-    {
-        "name": "Rumble",
-        "resource": "Heat",
-        "genre": "Fighter,Mage",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "bandle-city",
-        "lane": "top",
-        "emojis": [
-            "🤖",
-            "🔥",
-            "⚙️",
-            "🧡",
-            "🌪️",
-            "🪄"
-        ]
-    },
-    {
-        "name": "Ryze",
-        "resource": "Mana",
-        "genre": "Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "mid",
-        "emojis": [
-            "📜",
-            "⚡",
-            "💙",
-            "🔮",
-            "🌀",
-            "🧙"
-        ]
-    },
-    {
-        "name": "Samira",
-        "resource": "Mana",
-        "genre": "Marksman,Assassin",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2020,
-        "region": "noxus",
-        "lane": "bottom",
-        "emojis": [
-            "💃",
-            "🔫",
-            "🌹",
-            "🏎️",
-            "😎",
-            "🎭"
-        ]
-    },
-    {
-        "name": "Sejuani",
-        "resource": "Mana",
-        "genre": "Tank",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2012,
-        "region": "freljord",
-        "lane": "jungle",
-        "emojis": [
-            "🐗",
-            "❄️",
-            "💙",
-            "🌨️",
-            "⚔️",
-            "🛡️"
-        ]
-    },
-    {
-        "name": "Senna",
-        "resource": "Mana",
-        "genre": "Support,Marksman",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2019,
-        "region": "runeterra",
-        "lane": "bottom,support",
-        "emojis": [
-            "🔫",
-            "💀",
-            "⛓️",
-            "🌟",
-            "🌑",
-            "❤️"
-        ]
-    },
-    {
-        "name": "Seraphine",
-        "resource": "Mana",
-        "genre": "Support,Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2020,
-        "region": "piltover",
-        "lane": "bottom,support",
-        "emojis": [
-            "🎵",
-            "🌸",
-            "💜",
-            "🎤",
-            "✨",
-            "🎶"
-        ]
-    },
-    {
-        "name": "Sett",
-        "resource": "Grit",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2020,
-        "region": "ionia",
-        "lane": "top",
-        "emojis": [
-            "👊",
-            "💪",
-            "😤",
-            "🏮",
-            "🔴",
-            "🎰"
-        ]
-    },
-    {
-        "name": "Shaco",
-        "resource": "Mana",
-        "genre": "Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "jungle",
-        "emojis": [
-            "🃏",
-            "😈",
-            "🔪",
-            "🎭",
-            "💀",
-            "🤡"
-        ]
-    },
-    {
-        "name": "Shen",
-        "resource": "Energy",
-        "genre": "Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "ionia",
-        "lane": "top",
-        "emojis": [
-            "⚖️",
-            "🗡️",
-            "🌀",
-            "🌸",
-            "🥷",
-            "🛡️"
-        ]
-    },
-    {
-        "name": "Shyvana",
-        "resource": "Fury",
-        "genre": "Fighter,Mage",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "demacia",
-        "lane": "jungle",
-        "emojis": [
-            "🐉",
-            "🔥",
-            "💪",
-            "🌗",
-            "⚡",
-            "👑"
-        ]
-    },
-    {
-        "name": "Singed",
-        "resource": "Mana",
-        "genre": "Tank,Mage",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "zaun",
-        "lane": "top",
-        "emojis": [
-            "☠️",
-            "🧪",
-            "💚",
-            "🏃",
-            "🌀",
-            "🤢"
-        ]
-    },
-    {
-        "name": "Sion",
-        "resource": "Mana",
-        "genre": "Tank,Fighter",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "noxus",
-        "lane": "top",
-        "emojis": [
-            "💀",
-            "🪓",
-            "🌑",
-            "⚔️",
-            "😱",
-            "🧟"
-        ]
-    },
-    {
-        "name": "Sivir",
-        "resource": "Mana",
-        "genre": "Marksman",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "shurima",
-        "lane": "bottom",
-        "emojis": [
-            "🪃",
-            "🌟",
-            "🏜️",
-            "💛",
-            "⚡",
-            "💥"
-        ]
-    },
-    {
-        "name": "Skarner",
-        "resource": "Mana",
-        "genre": "Tank,Fighter",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "ixtal",
-        "lane": "top,jungle",
-        "emojis": [
-            "🦂",
-            "🔮",
-            "💜",
-            "⛏️",
-            "⚡",
-            "🌀"
-        ]
-    },
-    {
-        "name": "Smolder",
-        "resource": "Mana",
-        "genre": "Marksman,Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2024,
-        "region": "runeterra",
-        "lane": "bottom",
-        "emojis": [
-            "🐉",
-            "🔥",
-            "😊",
-            "✨",
-            "🌟",
-            "💛"
-        ]
-    },
-    {
-        "name": "Sona",
-        "resource": "Mana",
-        "genre": "Support,Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2010,
-        "region": "demacia",
-        "lane": "support",
-        "emojis": [
-            "🎵",
-            "🎹",
-            "✨",
-            "💙",
-            "💖",
-            "🎶"
-        ]
-    },
-    {
-        "name": "Soraka",
-        "resource": "Mana",
-        "genre": "Support,Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "mount-targon",
-        "lane": "support",
-        "emojis": [
-            "⭐",
-            "🌟",
-            "💛",
-            "✨",
-            "🌙",
-            "🌿"
-        ]
-    },
-    {
-        "name": "Swain",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2010,
-        "region": "noxus",
-        "lane": "support",
-        "emojis": [
-            "🦅",
-            "😈",
-            "💀",
-            "🔴",
-            "🐦‍⬛",
-            "🔮"
-        ]
-    },
-    {
-        "name": "Sylas",
-        "resource": "Mana",
-        "genre": "Mage,Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2019,
-        "region": "demacia",
-        "lane": "mid",
-        "emojis": [
-            "⛓️",
-            "💜",
-            "🔓",
-            "😡",
-            "🔮",
-            "🌟"
-        ]
-    },
-    {
-        "name": "Syndra",
-        "resource": "Mana",
-        "genre": "Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2012,
-        "region": "ionia",
-        "lane": "mid",
-        "emojis": [
-            "🔮",
-            "💜",
-            "😈",
-            "🌀",
-            "⚫",
-            "🧠"
-        ]
-    },
-    {
-        "name": "Tahm Kench",
-        "resource": "Mana",
-        "genre": "Tank,Support",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2015,
-        "region": "bilgewater",
-        "lane": "top",
-        "emojis": [
-            "🐸",
-            "🎩",
-            "😈",
-            "💛",
-            "🎲",
-            "🌊"
-        ]
-    },
-    {
-        "name": "Taliyah",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2016,
-        "region": "shurima",
-        "lane": "jungle",
-        "emojis": [
-            "🪨",
-            "🌊",
-            "🏜️",
-            "💛",
-            "🌍",
-            "⛏️"
-        ]
-    },
-    {
-        "name": "Talon",
-        "resource": "Mana",
-        "genre": "Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "noxus",
-        "emojis": [
-            "🗡️",
-            "🌃",
-            "🌙",
-            "💨",
-            "😈",
-            "🔪"
-        ]
-    },
-    {
-        "name": "Taric",
-        "resource": "Mana",
-        "genre": "Support,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "mount-targon",
-        "lane": "support",
-        "emojis": [
-            "💎",
-            "🌈",
-            "🛡️",
-            "⚔️",
-            "🔵",
-            "✨"
-        ]
-    },
-    {
-        "name": "Teemo",
-        "resource": "Mana",
-        "genre": "Marksman,Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "bandle-city",
-        "lane": "top",
-        "emojis": [
-            "🍄",
-            "🐿️",
-            "💀",
-            "😊",
-            "🌿",
-            "🏹"
-        ]
-    },
-    {
-        "name": "Thresh",
-        "resource": "Mana",
-        "genre": "Support,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2013,
-        "region": "shadow-isles",
-        "lane": "support",
-        "emojis": [
-            "⛓️",
-            "🔮",
-            "💀",
-            "👁️",
-            "🌑",
-            "🏮"
-        ]
-    },
-    {
-        "name": "Tristana",
-        "resource": "Mana",
-        "genre": "Marksman,Assassin",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "bandle-city",
-        "lane": "bottom",
-        "emojis": [
-            "💣",
-            "🔫",
-            "🌟",
-            "😄",
-            "🐾",
-            "💥"
-        ]
-    },
-    {
-        "name": "Trundle",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "freljord",
-        "lane": "top",
-        "emojis": [
-            "🪄",
-            "❄️",
-            "🧟",
-            "🏒",
-            "🥶",
-            "👹"
-        ]
-    },
-    {
-        "name": "Tryndamere",
-        "resource": "Fury",
-        "genre": "Fighter,Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "freljord",
-        "lane": "top",
-        "emojis": [
-            "⚔️",
-            "😡",
-            "❄️",
-            "💪",
-            "🔥",
-            "🌪️"
-        ]
-    },
-    {
-        "name": "Twisted Fate",
-        "resource": "Mana",
-        "genre": "Mage,Marksman",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "bilgewater",
-        "lane": "mid,bottom",
-        "emojis": [
-            "🃏",
-            "🎲",
-            "⚡",
-            "💛",
-            "🌀",
-            "🎭"
-        ]
-    },
-    {
-        "name": "Twitch",
-        "resource": "Mana",
-        "genre": "Marksman,Assassin",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "zaun",
-        "lane": "bottom",
-        "emojis": [
-            "🐀",
-            "☠️",
-            "🧪",
-            "💚",
-            "🏹",
-            "🌿"
-        ]
-    },
-    {
-        "name": "Udyr",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "freljord",
-        "lane": "top,jungle",
-        "emojis": [
-            "🐻",
-            "🐯",
-            "🔥",
-            "❄️",
-            "🌿",
-            "💪"
-        ]
-    },
-    {
-        "name": "Urgot",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "zaun",
-        "lane": "top",
-        "emojis": [
-            "🦿",
-            "💀",
-            "⚙️",
-            "😈",
-            "🔫",
-            "💢"
-        ]
-    },
-    {
-        "name": "Varus",
-        "resource": "Mana",
-        "genre": "Marksman,Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2012,
-        "region": "ionia",
-        "lane": "bottom",
-        "emojis": [
-            "🏹",
-            "💀",
-            "👁️",
-            "🌀",
-            "💜",
-            "🖤"
-        ]
-    },
-    {
-        "name": "Vayne",
-        "resource": "Mana",
-        "genre": "Marksman,Assassin",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2011,
-        "region": "demacia",
-        "lane": "bottom",
-        "emojis": [
-            "🔩",
-            "🌙",
-            "💜",
-            "🏹",
-            "👁️",
-            "🕶️"
-        ]
-    },
-    {
-        "name": "Veigar",
-        "resource": "Mana",
-        "genre": "Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "bandle-city",
-        "lane": "mid",
-        "emojis": [
-            "💀",
-            "🔮",
-            "🟣",
-            "😈",
-            "⚡",
-            "🎩"
-        ]
-    },
-    {
-        "name": "Vel'Koz",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2014,
-        "region": "void",
-        "lane": "support",
-        "emojis": [
-            "👁️",
-            "💜",
-            "🌀",
-            "🔬",
-            "⚡",
-            "🌌"
-        ]
-    },
-    {
-        "name": "Vex",
-        "resource": "Mana",
-        "genre": "Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2021,
-        "region": "shadow-isles",
-        "lane": "mid",
-        "emojis": [
-            "😒",
-            "🌑",
-            "💜",
-            "😤",
-            "🌀",
-            "🖤"
-        ]
-    },
-    {
-        "name": "Vi",
-        "resource": "Mana",
-        "genre": "Fighter,Assassin",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2012,
-        "region": "piltover",
-        "lane": "jungle",
-        "emojis": [
-            "🥊",
-            "💪",
-            "⚙️",
-            "👊",
-            "🔵",
-            "💥"
-        ]
-    },
-    {
-        "name": "Viego",
-        "resource": "None",
-        "genre": "Fighter,Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2021,
-        "region": "shadow-isles",
-        "lane": "jungle",
-        "emojis": [
-            "🌹",
-            "💀",
-            "👑",
-            "🌑",
-            "😈",
-            "🗡️"
-        ]
-    },
-    {
-        "name": "Viktor",
-        "resource": "Mana",
-        "genre": "Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2011,
-        "region": "zaun",
-        "lane": "mid",
-        "emojis": [
-            "⚙️",
-            "🦾",
-            "🤖",
-            "🔧",
-            "💙",
-            "🌟"
-        ]
-    },
-    {
-        "name": "Vladimir",
-        "resource": "Crimson Rush",
-        "genre": "Mage,Fighter",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "noxus",
-        "lane": "mid",
-        "emojis": [
-            "🩸",
-            "💀",
-            "🌹",
-            "😈",
-            "🌀",
-            "🦇"
-        ]
-    },
-    {
-        "name": "Volibear",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "freljord",
-        "lane": "top",
-        "emojis": [
-            "⚡",
-            "🐻",
-            "❄️",
-            "💙",
-            "🌩️",
-            "🔥"
-        ]
-    },
-    {
-        "name": "Warwick",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2009,
-        "region": "zaun",
-        "lane": "jungle",
-        "emojis": [
-            "🐺",
-            "🩸",
-            "😤",
-            "⚙️",
-            "🔴",
-            "💉"
-        ]
-    },
-    {
-        "name": "Xayah",
-        "resource": "Mana",
-        "genre": "Marksman",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2017,
-        "region": "ionia",
-        "lane": "bottom",
-        "emojis": [
-            "🪶",
-            "❤️",
-            "💃",
-            "🌸",
-            "🌀",
-            "🗡️"
-        ]
-    },
-    {
-        "name": "Xerath",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2011,
-        "region": "shurima",
-        "lane": "mid,support",
-        "emojis": [
-            "⚡",
-            "🌞",
-            "🏺",
-            "💀",
-            "🔷",
-            "🌩️"
-        ]
-    },
-    {
-        "name": "Xin Zhao",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2010,
-        "region": "demacia",
-        "lane": "jungle",
-        "emojis": [
-            "🏆",
-            "🗡️",
-            "💛",
-            "🐉",
-            "💪",
-            "🌟"
-        ]
-    },
-    {
-        "name": "Yasuo",
-        "resource": "Flow",
-        "genre": "Fighter,Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2013,
-        "region": "ionia",
-        "lane": "top,mid,bottom",
-        "emojis": [
-            "🌬️",
-            "⚔️",
-            "🌀",
-            "😤",
-            "🌸",
-            "💨"
-        ]
-    },
-    {
-        "name": "Yone",
-        "resource": "Flow",
-        "genre": "Fighter,Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2020,
-        "region": "ionia",
-        "lane": "top,mid",
-        "emojis": [
-            "👺",
-            "⚔️",
-            "🌑",
-            "😔",
-            "🌀",
-            "🖤"
-        ]
-    },
-    {
-        "name": "Yorick",
-        "resource": "Mana",
-        "genre": "Fighter,Tank",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2011,
-        "region": "shadow-isles",
-        "lane": "top",
-        "emojis": [
-            "⚰️",
-            "💀",
-            "🪦",
-            "👻",
-            "⛏️",
-            "🌑"
-        ]
-    },
-    {
-        "name": "Yunara",
-        "resource": "Mana",
-        "genre": "Marksman",
-        "gender": "male",
-        "attackType": "range",
-        "region": "ionia",
-        "emojis": [
-            "🌸",
-            "🏹",
-            "💨",
-            "✨",
-            "🌺",
-            "🎯"
-        ]
-    },
-    {
-        "name": "Yuumi",
-        "resource": "Mana",
-        "genre": "Support,Mage",
-        "gender": "female",
-        "attackType": "close",
-        "releaseDate": 2019,
-        "region": "bandle-city",
-        "lane": "support",
-        "emojis": [
-            "🐱",
-            "📚",
-            "✨",
-            "💛",
-            "🌀",
-            "🎀"
-        ]
-    },
-    {
-        "name": "Zaahen",
-        "resource": "Mana",
-        "genre": "Fighter,Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "region": "runeterra",
-        "emojis": [
-            "⚔️",
-            "🌑",
-            "🌀",
-            "💢",
-            "😤",
-            "🔥"
-        ]
-    },
-    {
-        "name": "Zac",
-        "resource": "None",
-        "genre": "Tank,Fighter",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2013,
-        "region": "zaun",
-        "lane": "jungle",
-        "emojis": [
-            "🟢",
-            "💚",
-            "😊",
-            "⚗️",
-            "🧪",
-            "💦"
-        ]
-    },
-    {
-        "name": "Zed",
-        "resource": "Energy",
-        "genre": "Assassin",
-        "gender": "male",
-        "attackType": "close",
-        "releaseDate": 2012,
-        "region": "ionia",
-        "lane": "mid",
-        "emojis": [
-            "🌑",
-            "🗡️",
-            "💀",
-            "🌙",
-            "😈",
-            "🐍"
-        ]
-    },
-    {
-        "name": "Zeri",
-        "resource": "Mana",
-        "genre": "Marksman",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2022,
-        "region": "zaun",
-        "lane": "bottom",
-        "emojis": [
-            "⚡",
-            "🔫",
-            "💛",
-            "🌀",
-            "💥",
-            "🏃"
-        ]
-    },
-    {
-        "name": "Ziggs",
-        "resource": "Mana",
-        "genre": "Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2012,
-        "region": "zaun",
-        "lane": "bottom",
-        "emojis": [
-            "💣",
-            "💥",
-            "🧨",
-            "🧪",
-            "😜",
-            "🏗️"
-        ]
-    },
-    {
-        "name": "Zilean",
-        "resource": "Mana",
-        "genre": "Support,Mage",
-        "gender": "male",
-        "attackType": "range",
-        "releaseDate": 2009,
-        "region": "runeterra",
-        "lane": "support",
-        "emojis": [
-            "⏰",
-            "🌀",
-            "💙",
-            "👴",
-            "🔮",
-            "🕰️"
-        ]
-    },
-    {
-        "name": "Zoe",
-        "resource": "Mana",
-        "genre": "Mage",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2017,
-        "region": "mount-targon",
-        "lane": "mid",
-        "emojis": [
-            "⭐",
-            "🌈",
-            "😄",
-            "💙",
-            "🌀",
-            "🪄"
-        ]
-    },
-    {
-        "name": "Zyra",
-        "resource": "Mana",
-        "genre": "Mage,Support",
-        "gender": "female",
-        "attackType": "range",
-        "releaseDate": 2012,
-        "region": "ixtal",
-        "lane": "support",
-        "emojis": [
-            "🌺",
-            "🌿",
-            "🌹",
-            "💀",
-            "🌱",
-            "🔮"
-        ]
-    }
+  {
+    "name": "Aatrox",
+    "resource": "Blood Well",
+    "genre": "Fighter",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2013,
+    "region": "runeterra",
+    "lane": "top",
+    "emojis": ["⚔️", "🩸", "😈", "🌑", "🪽", "💀"],
+    "imageCount": 13
+  },
+  {
+    "name": "Ahri",
+    "resource": "Mana",
+    "genre": "Mage,Assassin",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2011,
+    "region": "ionia",
+    "lane": "mid",
+    "emojis": ["🦊", "✨", "💜", "🌸", "💋", "🔮"],
+    "imageCount": 22
+  },
+  {
+    "name": "Akali",
+    "resource": "Energy",
+    "genre": "Assassin",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "ionia",
+    "lane": "top,mid",
+    "emojis": ["🥷", "🌿", "💚", "🔪", "🎭", "🌀"],
+    "imageCount": 22
+  },
+  {
+    "name": "Akshan",
+    "resource": "Mana",
+    "genre": "Marksman,Assassin",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2021,
+    "region": "shurima",
+    "lane": "mid",
+    "emojis": ["🪝", "🔫", "🌟", "😏", "🏹", "🦸"],
+    "imageCount": 4
+  },
+  {
+    "name": "Alistar",
+    "resource": "Mana",
+    "genre": "Tank,Support",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "runeterra",
+    "lane": "support",
+    "emojis": ["🐂", "💪", "🛡️", "😤", "🌿", "🏟️"],
+    "imageCount": 16
+  },
+  {
+    "name": "Ambessa",
+    "resource": "Energy",
+    "genre": "Fighter,Assassin",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2024,
+    "region": "noxus",
+    "lane": "mid",
+    "emojis": ["🐆", "⚡", "👊", "🗡️", "💃", "🔥"],
+    "imageCount": 2
+  },
+  {
+    "name": "Amumu",
+    "resource": "Mana",
+    "genre": "Tank,Support",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "shurima",
+    "lane": "jungle",
+    "emojis": ["🧟", "😢", "🙁", "⛓️", "🏺", "🎃"],
+    "imageCount": 15
+  },
+  {
+    "name": "Anivia",
+    "resource": "Mana",
+    "genre": "Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "freljord",
+    "lane": "mid",
+    "emojis": ["🐦‍❄️", "❄️", "🔵", "🌨️", "💎", "🪄"],
+    "imageCount": 13
+  },
+  {
+    "name": "Annie",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "runeterra",
+    "lane": "mid",
+    "emojis": ["🔥", "🧸", "👧", "🐻‍❄️", "🌋", "🎀"],
+    "imageCount": 19
+  },
+  {
+    "name": "Aphelios",
+    "resource": "Mana",
+    "genre": "Marksman",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2019,
+    "region": "mount-targon",
+    "lane": "bottom",
+    "emojis": ["🌙", "🔫", "👁️", "💙", "🔕", "🌿"],
+    "imageCount": 7
+  },
+  {
+    "name": "Ashe",
+    "resource": "Mana",
+    "genre": "Marksman,Support",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "freljord",
+    "lane": "bottom,support",
+    "emojis": ["🏹", "❄️", "👑", "🐦", "🌨️", "💙"],
+    "imageCount": 21
+  },
+  {
+    "name": "Aurelion Sol",
+    "resource": "Mana",
+    "genre": "Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2016,
+    "region": "mount-targon",
+    "lane": "mid",
+    "emojis": ["🐉", "🌟", "✨", "🌌", "💫", "🔮"],
+    "imageCount": 7
+  },
+  {
+    "name": "Aurora",
+    "resource": "Mana",
+    "genre": "Mage,Assassin",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2024,
+    "region": "freljord",
+    "lane": "top,mid",
+    "emojis": ["🐇", "❄️", "🌌", "🌠", "🧊", "🔮"],
+    "imageCount": 3
+  },
+  {
+    "name": "Azir",
+    "resource": "Mana",
+    "genre": "Mage,Marksman",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2014,
+    "region": "shurima",
+    "lane": "mid",
+    "emojis": ["🦅", "🏺", "⚔️", "👑", "🌊", "🌞"],
+    "imageCount": 8
+  },
+  {
+    "name": "Bard",
+    "resource": "Mana",
+    "genre": "Support,Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2015,
+    "region": "runeterra",
+    "lane": "support",
+    "emojis": ["🎵", "🌀", "⭐", "🎶", "🧙", "🔔"],
+    "imageCount": 9
+  },
+  {
+    "name": "Bel'Veth",
+    "resource": "",
+    "genre": "Fighter",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2022,
+    "region": "void",
+    "lane": "jungle",
+    "emojis": ["🦋", "👁️", "💜", "🌀", "😈", "🕷️"],
+    "imageCount": 4
+  },
+  {
+    "name": "Blitzcrank",
+    "resource": "Mana",
+    "genre": "Tank,Support",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "zaun",
+    "lane": "support",
+    "emojis": ["🤖", "⚡", "✊", "🔧", "💛", "🏭"],
+    "imageCount": 17
+  },
+  {
+    "name": "Brand",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2011,
+    "region": "runeterra",
+    "lane": "jungle,support",
+    "emojis": ["🔥", "💀", "👁️", "🌋", "😈", "⚡"],
+    "imageCount": 13
+  },
+  {
+    "name": "Braum",
+    "resource": "Mana",
+    "genre": "Tank,Support",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2014,
+    "region": "freljord",
+    "lane": "support",
+    "emojis": ["🧊", "💪", "🛡️", "❤️", "🥛", "🐴"],
+    "imageCount": 10
+  },
+  {
+    "name": "Briar",
+    "resource": "Fury",
+    "genre": "Fighter,Assassin",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2023,
+    "region": "noxus",
+    "lane": "jungle",
+    "emojis": ["🧛", "🩸", "😤", "⛓️", "🌹", "🔴"],
+    "imageCount": 4
+  },
+  {
+    "name": "Caitlyn",
+    "resource": "Mana",
+    "genre": "Marksman",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2011,
+    "region": "piltover",
+    "lane": "bottom",
+    "emojis": ["🎩", "🔫", "👩‍⚖️", "🔵", "⚙️", "🕵️"],
+    "imageCount": 21
+  },
+  {
+    "name": "Camille",
+    "resource": "Mana",
+    "genre": "Fighter,Assassin",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2016,
+    "region": "piltover",
+    "lane": "top",
+    "emojis": ["🕷️", "⚙️", "🗡️", "👑", "🩶", "🔪"],
+    "imageCount": 9
+  },
+  {
+    "name": "Cassiopeia",
+    "resource": "Mana",
+    "genre": "Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2010,
+    "region": "noxus",
+    "lane": "mid",
+    "emojis": ["🐍", "💜", "😈", "⚗️", "☠️", "🌿"],
+    "imageCount": 10
+  },
+  {
+    "name": "Cho'Gath",
+    "resource": "Mana",
+    "genre": "Tank,Mage",
+    "gender": "divers",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "void",
+    "lane": "top",
+    "emojis": ["👾", "🦷", "💜", "😱", "🌀", "🔊"],
+    "imageCount": 12
+  },
+  {
+    "name": "Corki",
+    "resource": "Mana",
+    "genre": "Marksman,Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "bandle-city",
+    "lane": "mid",
+    "emojis": ["✈️", "💥", "🔥", "🧡", "🪄", "💣"],
+    "imageCount": 12
+  },
+  {
+    "name": "Darius",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2012,
+    "region": "noxus",
+    "lane": "top",
+    "emojis": ["⚔️", "🩸", "💪", "💀", "🔴", "🪓"],
+    "imageCount": 16
+  },
+  {
+    "name": "Diana",
+    "resource": "Mana",
+    "genre": "Fighter,Assassin",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2012,
+    "region": "mount-targon",
+    "lane": "jungle,mid",
+    "emojis": ["🌙", "🗡️", "🔵", "💙", "🌌", "🌑"],
+    "imageCount": 16
+  },
+  {
+    "name": "Draven",
+    "resource": "Mana",
+    "genre": "Marksman",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2012,
+    "region": "noxus",
+    "lane": "bottom",
+    "emojis": ["🪓", "💃", "😎", "🩸", "❤️", "🎪"],
+    "imageCount": 15
+  },
+  {
+    "name": "Dr. Mundo",
+    "resource": "None",
+    "genre": "Tank,Fighter",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "zaun",
+    "lane": "top",
+    "emojis": ["🔪", "💜", "😂", "🧪", "🏋️", "🩸"],
+    "imageCount": 12
+  },
+  {
+    "name": "Ekko",
+    "resource": "Mana",
+    "genre": "Assassin,Mage",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2015,
+    "region": "zaun",
+    "lane": "jungle,mid",
+    "emojis": ["⏰", "💚", "🕐", "🏃", "🔮", "🎮"],
+    "imageCount": 13
+  },
+  {
+    "name": "Elise",
+    "resource": "Mana",
+    "genre": "Assassin,Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2012,
+    "region": "shadow-isles",
+    "lane": "jungle",
+    "emojis": ["🕷️", "🩸", "💜", "🕸️", "👄", "🌹"],
+    "imageCount": 10
+  },
+  {
+    "name": "Evelynn",
+    "resource": "Mana",
+    "genre": "Assassin,Mage",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "runeterra",
+    "lane": "jungle",
+    "emojis": ["😈", "💜", "👄", "🌹", "🔮", "🕶️"],
+    "imageCount": 17
+  },
+  {
+    "name": "Ezreal",
+    "resource": "Mana",
+    "genre": "Marksman,Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2010,
+    "region": "piltover",
+    "lane": "bottom",
+    "emojis": ["🔮", "💛", "🏹", "🗺️", "😏", "⚡"],
+    "imageCount": 22
+  },
+  {
+    "name": "Fiddlesticks",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "runeterra",
+    "lane": "jungle",
+    "emojis": ["🎃", "🌾", "😱", "🪶", "💀", "⚡"],
+    "imageCount": 13
+  },
+  {
+    "name": "Fiora",
+    "resource": "Mana",
+    "genre": "Fighter,Assassin",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2012,
+    "region": "demacia",
+    "lane": "top",
+    "emojis": ["🤺", "⚔️", "🌹", "👑", "🎭", "💪"],
+    "imageCount": 17
+  },
+  {
+    "name": "Fizz",
+    "resource": "Mana",
+    "genre": "Assassin,Fighter",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "bilgewater",
+    "lane": "mid",
+    "emojis": ["🐟", "🌊", "🔱", "🐙", "😈", "💦"],
+    "imageCount": 14
+  },
+  {
+    "name": "Galio",
+    "resource": "Mana",
+    "genre": "Tank,Mage",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "demacia",
+    "lane": "mid",
+    "emojis": ["🗿", "🛡️", "💙", "🌀", "🏛️", "⚡"],
+    "imageCount": 11
+  },
+  {
+    "name": "Gangplank",
+    "resource": "Mana",
+    "genre": "Fighter",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "bilgewater",
+    "lane": "top",
+    "emojis": ["🏴‍☠️", "🍊", "💣", "⚓", "🪙", "🔫"],
+    "imageCount": 13
+  },
+  {
+    "name": "Garen",
+    "resource": "None",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "demacia",
+    "lane": "top",
+    "emojis": ["⚔️", "🛡️", "🌀", "💙", "👑", "🌪️"],
+    "imageCount": 17
+  },
+  {
+    "name": "Gnar",
+    "resource": "Rage",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2014,
+    "region": "freljord",
+    "lane": "top",
+    "emojis": ["🦖", "😡", "🪨", "❄️", "😊", "🐾"],
+    "imageCount": 11
+  },
+  {
+    "name": "Gragas",
+    "resource": "Mana",
+    "genre": "Fighter,Mage",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "freljord",
+    "lane": "jungle",
+    "emojis": ["🍺", "🔥", "💢", "🪨", "😄", "🧊"],
+    "imageCount": 15
+  },
+  {
+    "name": "Graves",
+    "resource": "Mana",
+    "genre": "Marksman",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "bilgewater",
+    "lane": "jungle",
+    "emojis": ["🔫", "🚬", "💪", "🏴‍☠️", "💨", "🤠"],
+    "imageCount": 14
+  },
+  {
+    "name": "Gwen",
+    "resource": "Mana",
+    "genre": "Fighter",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2021,
+    "region": "shadow-isles",
+    "lane": "top",
+    "emojis": ["✂️", "🧵", "🌸", "💜", "👗", "🧶"],
+    "imageCount": 6
+  },
+  {
+    "name": "Hecarim",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2012,
+    "region": "shadow-isles",
+    "lane": "jungle",
+    "emojis": ["🐎", "💀", "🌑", "⚔️", "🌀", "☠️"],
+    "imageCount": 13
+  },
+  {
+    "name": "Heimerdinger",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "piltover",
+    "lane": "support",
+    "emojis": ["🔬", "🤖", "💡", "🧪", "⚙️", "🧠"],
+    "imageCount": 10
+  },
+  {
+    "name": "Hwei",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2023,
+    "region": "ionia",
+    "lane": "mid,support",
+    "emojis": ["🎨", "🖌️", "🌺", "😔", "💙", "🌊"],
+    "imageCount": 3
+  },
+  {
+    "name": "Illaoi",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2015,
+    "region": "bilgewater",
+    "lane": "top",
+    "emojis": ["🐙", "🌊", "💪", "⚓", "🦑", "🏺"],
+    "imageCount": 7
+  },
+  {
+    "name": "Irelia",
+    "resource": "Mana",
+    "genre": "Fighter,Assassin",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "ionia",
+    "lane": "top,mid",
+    "emojis": ["🗡️", "🌸", "🔵", "⚡", "💃", "🏯"],
+    "imageCount": 17
+  },
+  {
+    "name": "Ivern",
+    "resource": "Mana",
+    "genre": "Support,Mage",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2016,
+    "region": "ionia",
+    "lane": "jungle",
+    "emojis": ["🌿", "🌳", "🐾", "🍄", "💚", "🌲"],
+    "imageCount": 7
+  },
+  {
+    "name": "Janna",
+    "resource": "Mana",
+    "genre": "Support,Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "zaun",
+    "lane": "support",
+    "emojis": ["🌬️", "💨", "🌀", "💙", "⚡", "🌩️"],
+    "imageCount": 17
+  },
+  {
+    "name": "Jarvan IV",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "demacia",
+    "lane": "jungle",
+    "emojis": ["🛡️", "👑", "⚔️", "💙", "🏰", "🦅"],
+    "imageCount": 16
+  },
+  {
+    "name": "Jax",
+    "resource": "Mana",
+    "genre": "Fighter",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "runeterra",
+    "lane": "top,jungle",
+    "emojis": ["🪣", "💪", "😤", "🔴", "🏆", "🌟"],
+    "imageCount": 17
+  },
+  {
+    "name": "Jayce",
+    "resource": "Mana",
+    "genre": "Fighter,Marksman",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2012,
+    "region": "piltover",
+    "lane": "top",
+    "emojis": ["⚙️", "⚡", "🔨", "🔫", "💡", "🔬"],
+    "imageCount": 13
+  },
+  {
+    "name": "Jhin",
+    "resource": "Mana",
+    "genre": "Marksman,Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2016,
+    "region": "ionia",
+    "lane": "bottom",
+    "emojis": ["🎭", "🌺", "🔫", "💀", "🎨", "🌸"],
+    "imageCount": 13
+  },
+  {
+    "name": "Jinx",
+    "resource": "Mana",
+    "genre": "Marksman",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2013,
+    "region": "zaun",
+    "lane": "bottom",
+    "emojis": ["💥", "🔫", "😜", "💙", "🚀", "🌀"],
+    "imageCount": 15
+  },
+  {
+    "name": "Kai'Sa",
+    "resource": "Mana",
+    "genre": "Marksman,Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2018,
+    "region": "void",
+    "lane": "bottom",
+    "emojis": ["🦋", "💜", "👾", "⚡", "🌀", "🕶️"],
+    "imageCount": 16
+  },
+  {
+    "name": "Kalista",
+    "resource": "Mana",
+    "genre": "Marksman",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2014,
+    "region": "shadow-isles",
+    "lane": "bottom",
+    "emojis": ["👻", "💀", "🔱", "😤", "🌑", "⚡"],
+    "imageCount": 7
+  },
+  {
+    "name": "Karma",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2011,
+    "region": "ionia",
+    "lane": "mid,support",
+    "emojis": ["☯️", "🌸", "🌀", "💖", "🏮", "🦋"],
+    "imageCount": 16
+  },
+  {
+    "name": "Karthus",
+    "resource": "Mana",
+    "genre": "Mage",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "shadow-isles",
+    "lane": "jungle",
+    "emojis": ["💀", "🎵", "🌑", "☠️", "🎶", "🕯️"],
+    "imageCount": 11
+  },
+  {
+    "name": "Kassadin",
+    "resource": "Mana",
+    "genre": "Assassin,Mage",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "void",
+    "lane": "mid",
+    "emojis": ["👁️", "🔮", "💜", "🌀", "⚔️", "🌌"],
+    "imageCount": 10
+  },
+  {
+    "name": "Katarina",
+    "resource": "None",
+    "genre": "Assassin,Mage",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "noxus",
+    "lane": "mid",
+    "emojis": ["🗡️", "🔴", "💃", "🌹", "💨", "💋"],
+    "imageCount": 20
+  },
+  {
+    "name": "Kayle",
+    "resource": "Mana",
+    "genre": "Mage,Marksman",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "demacia",
+    "lane": "top",
+    "emojis": ["⚔️", "👼", "🌟", "🌊", "🔥", "🛡️"],
+    "imageCount": 18
+  },
+  {
+    "name": "Kayn",
+    "resource": "Mana",
+    "genre": "Fighter,Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2017,
+    "region": "ionia",
+    "lane": "jungle",
+    "emojis": ["🗡️", "🌑", "😈", "🔴", "💜", "👁️"],
+    "imageCount": 8
+  },
+  {
+    "name": "Kennen",
+    "resource": "Energy",
+    "genre": "Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2010,
+    "region": "ionia",
+    "lane": "top",
+    "emojis": ["⚡", "🦔", "💛", "🌩️", "🥷", "🌀"],
+    "imageCount": 11
+  },
+  {
+    "name": "Kha'Zix",
+    "resource": "Mana",
+    "genre": "Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2012,
+    "region": "void",
+    "lane": "jungle",
+    "emojis": ["🦗", "👁️", "💜", "🌿", "🌀", "🔪"],
+    "imageCount": 9
+  },
+  {
+    "name": "Kindred",
+    "resource": "Mana",
+    "genre": "Marksman",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2015,
+    "region": "runeterra",
+    "lane": "jungle",
+    "emojis": ["🐺", "🐑", "💀", "🏹", "🌑", "🎯"],
+    "imageCount": 10
+  },
+  {
+    "name": "Kled",
+    "resource": "Courage",
+    "genre": "Fighter",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2016,
+    "region": "noxus",
+    "lane": "top",
+    "emojis": ["🦎", "🎉", "🔫", "😡", "🪓", "💢"],
+    "imageCount": 5
+  },
+  {
+    "name": "Kog'Maw",
+    "resource": "Mana",
+    "genre": "Marksman,Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2010,
+    "region": "void",
+    "lane": "bottom",
+    "emojis": ["👅", "🌀", "💜", "🟢", "☠️", "💧"],
+    "imageCount": 16
+  },
+  {
+    "name": "K'Sante",
+    "resource": "Mana",
+    "genre": "Tank,Fighter",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2022,
+    "region": "shurima",
+    "lane": "top",
+    "emojis": ["🛡️", "🌊", "💪", "🦁", "🏺", "⚔️"],
+    "imageCount": 4
+  },
+  {
+    "name": "LeBlanc",
+    "resource": "Mana",
+    "genre": "Assassin,Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2010,
+    "region": "noxus",
+    "lane": "mid",
+    "emojis": ["🪄", "😈", "✨", "💜", "🎭", "🔮"],
+    "imageCount": 14
+  },
+  {
+    "name": "Lee Sin",
+    "resource": "Energy",
+    "genre": "Fighter,Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "ionia",
+    "lane": "jungle",
+    "emojis": ["🥋", "👁️", "🐉", "🔥", "🦵", "🌸"],
+    "imageCount": 20
+  },
+  {
+    "name": "Leona",
+    "resource": "Mana",
+    "genre": "Tank,Support",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "mount-targon",
+    "lane": "support",
+    "emojis": ["☀️", "🛡️", "⚔️", "🌟", "💛", "🏛️"],
+    "imageCount": 19
+  },
+  {
+    "name": "Lillia",
+    "resource": "Mana",
+    "genre": "Fighter,Mage",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2020,
+    "region": "ionia",
+    "lane": "jungle",
+    "emojis": ["🦌", "🌸", "💤", "💜", "🌺", "🍄"],
+    "imageCount": 7
+  },
+  {
+    "name": "Lissandra",
+    "resource": "Mana",
+    "genre": "Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2013,
+    "region": "freljord",
+    "lane": "mid",
+    "emojis": ["❄️", "👁️", "💙", "🌑", "🔮", "🧊"],
+    "imageCount": 10
+  },
+  {
+    "name": "Lucian",
+    "resource": "Mana",
+    "genre": "Marksman,Assassin",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2013,
+    "region": "demacia",
+    "lane": "bottom",
+    "emojis": ["🔫", "💀", "🌟", "⚔️", "🕯️", "❤️"],
+    "imageCount": 15
+  },
+  {
+    "name": "Lulu",
+    "resource": "Mana",
+    "genre": "Support,Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2012,
+    "region": "bandle-city",
+    "lane": "support",
+    "emojis": ["🌈", "🐦", "🌸", "🧚", "🪄", "💜"],
+    "imageCount": 14
+  },
+  {
+    "name": "Lux",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2010,
+    "region": "demacia",
+    "lane": "mid,support",
+    "emojis": ["✨", "💛", "🌟", "🔵", "🛡️", "🌠"],
+    "imageCount": 23
+  },
+  {
+    "name": "Malphite",
+    "resource": "Mana",
+    "genre": "Tank,Mage",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "ixtal",
+    "lane": "top",
+    "emojis": ["🪨", "💪", "🌍", "🛡️", "💥", "🌊"],
+    "imageCount": 15
+  },
+  {
+    "name": "Malzahar",
+    "resource": "Mana",
+    "genre": "Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2010,
+    "region": "void",
+    "lane": "mid",
+    "emojis": ["👁️", "💜", "🌀", "🐛", "😈", "🌌"],
+    "imageCount": 14
+  },
+  {
+    "name": "Maokai",
+    "resource": "Mana",
+    "genre": "Tank,Support",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "shadow-isles",
+    "lane": "support",
+    "emojis": ["🌳", "🌿", "💙", "🌑", "🍃", "⚡"],
+    "imageCount": 12
+  },
+  {
+    "name": "Master Yi",
+    "resource": "Mana",
+    "genre": "Fighter,Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "ionia",
+    "lane": "jungle",
+    "emojis": ["⚔️", "👁️", "🧘", "🔵", "😤", "💨"],
+    "imageCount": 19
+  },
+  {
+    "name": "Mel",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2025,
+    "region": "noxus",
+    "lane": "mid",
+    "emojis": ["✨", "💛", "👑", "🛡️", "💎", "🌟"],
+    "imageCount": 3
+  },
+  {
+    "name": "Milio",
+    "resource": "Mana",
+    "genre": "Support,Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2023,
+    "region": "ixtal",
+    "lane": "support",
+    "emojis": ["🔥", "🌿", "🧒", "💚", "🌺", "⚗️"],
+    "imageCount": 4
+  },
+  {
+    "name": "Miss Fortune",
+    "resource": "Mana",
+    "genre": "Marksman,Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2010,
+    "region": "bilgewater",
+    "lane": "bottom",
+    "emojis": ["🔫", "💋", "❤️", "🏴‍☠️", "💃", "🍷"],
+    "imageCount": 23
+  },
+  {
+    "name": "Wukong",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "ionia",
+    "lane": "jungle",
+    "emojis": ["🐒", "👊", "🌿", "⚡", "🏯", "🪄"],
+    "imageCount": 10
+  },
+  {
+    "name": "Mordekaiser",
+    "resource": "Shield",
+    "genre": "Fighter,Mage",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "noxus",
+    "lane": "top",
+    "emojis": ["💀", "⚔️", "🎸", "🌑", "😈", "🛡️"],
+    "imageCount": 14
+  },
+  {
+    "name": "Morgana",
+    "resource": "Mana",
+    "genre": "Support,Mage",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "demacia",
+    "lane": "support",
+    "emojis": ["🦋", "💜", "😔", "🌑", "🔗", "🖤"],
+    "imageCount": 18
+  },
+  {
+    "name": "Naafiri",
+    "resource": "Mana",
+    "genre": "Assassin,Fighter",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2023,
+    "region": "shurima",
+    "lane": "mid",
+    "emojis": ["🐕", "🌵", "🔪", "🏺", "💀", "🐾"],
+    "imageCount": 5
+  },
+  {
+    "name": "Nami",
+    "resource": "Mana",
+    "genre": "Support,Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2012,
+    "region": "runeterra",
+    "lane": "support",
+    "emojis": ["🧜", "🌊", "🐟", "✨", "💙", "🌀"],
+    "imageCount": 15
+  },
+  {
+    "name": "Nasus",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "shurima",
+    "lane": "top",
+    "emojis": ["🐺", "🌀", "🏺", "💀", "⏳", "☠️"],
+    "imageCount": 14
+  },
+  {
+    "name": "Nautilus",
+    "resource": "Mana",
+    "genre": "Tank,Support",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2012,
+    "region": "bilgewater",
+    "lane": "support",
+    "emojis": ["⚓", "🌊", "🔱", "🤿", "💙", "🦑"],
+    "imageCount": 12
+  },
+  {
+    "name": "Neeko",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2018,
+    "region": "ixtal",
+    "lane": "mid,support",
+    "emojis": ["🦎", "🌈", "💚", "🌀", "🌿", "🐍"],
+    "imageCount": 10
+  },
+  {
+    "name": "Nidalee",
+    "resource": "Mana",
+    "genre": "Assassin,Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "ixtal",
+    "lane": "jungle",
+    "emojis": ["🐆", "🌿", "🏹", "💪", "🌴", "🦁"],
+    "imageCount": 17
+  },
+  {
+    "name": "Nilah",
+    "resource": "Mana",
+    "genre": "Fighter,Assassin",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2022,
+    "region": "runeterra",
+    "lane": "bottom",
+    "emojis": ["🌊", "😊", "⚔️", "💙", "🌀", "🎉"],
+    "imageCount": 4
+  },
+  {
+    "name": "Nocturne",
+    "resource": "Mana",
+    "genre": "Fighter,Assassin",
+    "gender": "divers",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "runeterra",
+    "lane": "jungle",
+    "emojis": ["🌑", "😱", "🔪", "🦇", "⚡", "💀"],
+    "imageCount": 11
+  },
+  {
+    "name": "Nunu & Willump",
+    "resource": "Mana",
+    "genre": "Tank,Mage",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "freljord",
+    "lane": "jungle",
+    "emojis": ["🐻", "❄️", "🌨️", "💙", "🧒", "⛄"],
+    "imageCount": 0
+  },
+  {
+    "name": "Olaf",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "freljord",
+    "lane": "top",
+    "emojis": ["🪓", "💪", "⚡", "❄️", "😤", "🍺"],
+    "imageCount": 12
+  },
+  {
+    "name": "Orianna",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2011,
+    "region": "piltover",
+    "lane": "mid",
+    "emojis": ["⚙️", "⚽", "🌀", "🔵", "💙", "🤖"],
+    "imageCount": 13
+  },
+  {
+    "name": "Ornn",
+    "resource": "Mana",
+    "genre": "Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2017,
+    "region": "freljord",
+    "lane": "top",
+    "emojis": ["🦬", "🔥", "⚙️", "❄️", "💪", "🔨"],
+    "imageCount": 6
+  },
+  {
+    "name": "Pantheon",
+    "resource": "Mana",
+    "genre": "Fighter,Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "mount-targon",
+    "lane": "top,support",
+    "emojis": ["🛡️", "⚔️", "🌟", "⛰️", "💪", "🏛️"],
+    "imageCount": 14
+  },
+  {
+    "name": "Poppy",
+    "resource": "Mana",
+    "genre": "Tank,Fighter",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "demacia",
+    "lane": "top,jungle",
+    "emojis": ["🔨", "🛡️", "💙", "👛", "🌸", "💪"],
+    "imageCount": 14
+  },
+  {
+    "name": "Pyke",
+    "resource": "Mana",
+    "genre": "Support,Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2018,
+    "region": "bilgewater",
+    "lane": "support",
+    "emojis": ["🔱", "🌊", "👻", "💀", "⚓", "🗡️"],
+    "imageCount": 13
+  },
+  {
+    "name": "Qiyana",
+    "resource": "Mana",
+    "genre": "Assassin",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2019,
+    "region": "ixtal",
+    "lane": "mid",
+    "emojis": ["🌿", "💎", "🔪", "👑", "🏔️", "🌊"],
+    "imageCount": 10
+  },
+  {
+    "name": "Quinn",
+    "resource": "Mana",
+    "genre": "Marksman,Assassin",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2013,
+    "region": "demacia",
+    "lane": "top",
+    "emojis": ["🦅", "🏹", "💙", "🌿", "⚔️", "🌟"],
+    "imageCount": 8
+  },
+  {
+    "name": "Rakan",
+    "resource": "Mana",
+    "genre": "Support",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2017,
+    "region": "ionia",
+    "lane": "support",
+    "emojis": ["🦚", "💃", "🌸", "💖", "❤️", "🕊️"],
+    "imageCount": 13
+  },
+  {
+    "name": "Rammus",
+    "resource": "Mana",
+    "genre": "Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "shurima",
+    "lane": "jungle",
+    "emojis": ["🦔", "🌀", "💚", "👍", "🏜️", "🛡️"],
+    "imageCount": 12
+  },
+  {
+    "name": "Rek'Sai",
+    "resource": "Rage",
+    "genre": "Fighter,Tank",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2014,
+    "region": "void",
+    "lane": "jungle",
+    "emojis": ["🌊", "🦷", "💜", "🐛", "🌀", "🔪"],
+    "imageCount": 6
+  },
+  {
+    "name": "Rell",
+    "resource": "Mana",
+    "genre": "Tank,Support",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2020,
+    "region": "noxus",
+    "lane": "support",
+    "emojis": ["🐴", "⚙️", "🛡️", "⚔️", "🔴", "💥"],
+    "imageCount": 5
+  },
+  {
+    "name": "Renata Glasc",
+    "resource": "Mana",
+    "genre": "Support,Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2022,
+    "region": "zaun",
+    "lane": "support",
+    "emojis": ["💊", "💼", "🧪", "💜", "😈", "🏭"],
+    "imageCount": 6
+  },
+  {
+    "name": "Renekton",
+    "resource": "Fury",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "shurima",
+    "lane": "top",
+    "emojis": ["🐊", "⚔️", "😡", "🏺", "🩸", "💢"],
+    "imageCount": 16
+  },
+  {
+    "name": "Rengar",
+    "resource": "Ferocity",
+    "genre": "Assassin,Fighter",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2012,
+    "region": "ixtal",
+    "lane": "jungle",
+    "emojis": ["🦁", "🔪", "🌿", "😈", "🏆", "👁️"],
+    "imageCount": 9
+  },
+  {
+    "name": "Riven",
+    "resource": "None",
+    "genre": "Fighter,Assassin",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "noxus",
+    "lane": "top",
+    "emojis": ["⚔️", "💚", "🌿", "😔", "✨", "🌸"],
+    "imageCount": 18
+  },
+  {
+    "name": "Rumble",
+    "resource": "Heat",
+    "genre": "Fighter,Mage",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "bandle-city",
+    "lane": "top",
+    "emojis": ["🤖", "🔥", "⚙️", "🧡", "🌪️", "🪄"],
+    "imageCount": 7
+  },
+  {
+    "name": "Ryze",
+    "resource": "Mana",
+    "genre": "Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "runeterra",
+    "lane": "mid",
+    "emojis": ["📜", "⚡", "💙", "🔮", "🌀", "🧙"],
+    "imageCount": 15
+  },
+  {
+    "name": "Samira",
+    "resource": "Mana",
+    "genre": "Marksman,Assassin",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2020,
+    "region": "noxus",
+    "lane": "bottom",
+    "emojis": ["💃", "🔫", "🌹", "🏎️", "😎", "🎭"],
+    "imageCount": 7
+  },
+  {
+    "name": "Sejuani",
+    "resource": "Mana",
+    "genre": "Tank",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2012,
+    "region": "freljord",
+    "lane": "jungle",
+    "emojis": ["🐗", "❄️", "💙", "🌨️", "⚔️", "🛡️"],
+    "imageCount": 14
+  },
+  {
+    "name": "Senna",
+    "resource": "Mana",
+    "genre": "Support,Marksman",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2019,
+    "region": "runeterra",
+    "lane": "bottom,support",
+    "emojis": ["🔫", "💀", "⛓️", "🌟", "🌑", "❤️"],
+    "imageCount": 12
+  },
+  {
+    "name": "Seraphine",
+    "resource": "Mana",
+    "genre": "Support,Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2020,
+    "region": "piltover",
+    "lane": "bottom,support",
+    "emojis": ["🎵", "🌸", "💜", "🎤", "✨", "🎶"],
+    "imageCount": 12
+  },
+  {
+    "name": "Sett",
+    "resource": "Grit",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2020,
+    "region": "ionia",
+    "lane": "top",
+    "emojis": ["👊", "💪", "😤", "🏮", "🔴", "🎰"],
+    "imageCount": 11
+  },
+  {
+    "name": "Shaco",
+    "resource": "Mana",
+    "genre": "Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "runeterra",
+    "lane": "jungle",
+    "emojis": ["🃏", "😈", "🔪", "🎭", "💀", "🤡"],
+    "imageCount": 17
+  },
+  {
+    "name": "Shen",
+    "resource": "Energy",
+    "genre": "Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "ionia",
+    "lane": "top",
+    "emojis": ["⚖️", "🗡️", "🌀", "🌸", "🥷", "🛡️"],
+    "imageCount": 13
+  },
+  {
+    "name": "Shyvana",
+    "resource": "Fury",
+    "genre": "Fighter,Mage",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "demacia",
+    "lane": "jungle",
+    "emojis": ["🐉", "🔥", "💪", "🌗", "⚡", "👑"],
+    "imageCount": 9
+  },
+  {
+    "name": "Singed",
+    "resource": "Mana",
+    "genre": "Tank,Mage",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "zaun",
+    "lane": "top",
+    "emojis": ["☠️", "🧪", "💚", "🏃", "🌀", "🤢"],
+    "imageCount": 13
+  },
+  {
+    "name": "Sion",
+    "resource": "Mana",
+    "genre": "Tank,Fighter",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "noxus",
+    "lane": "top",
+    "emojis": ["💀", "🪓", "🌑", "⚔️", "😱", "🧟"],
+    "imageCount": 12
+  },
+  {
+    "name": "Sivir",
+    "resource": "Mana",
+    "genre": "Marksman",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "shurima",
+    "lane": "bottom",
+    "emojis": ["🪃", "🌟", "🏜️", "💛", "⚡", "💥"],
+    "imageCount": 20
+  },
+  {
+    "name": "Skarner",
+    "resource": "Mana",
+    "genre": "Tank,Fighter",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "ixtal",
+    "lane": "top,jungle",
+    "emojis": ["🦂", "🔮", "💜", "⛏️", "⚡", "🌀"],
+    "imageCount": 7
+  },
+  {
+    "name": "Smolder",
+    "resource": "Mana",
+    "genre": "Marksman,Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2024,
+    "region": "runeterra",
+    "lane": "bottom",
+    "emojis": ["🐉", "🔥", "😊", "✨", "🌟", "💛"],
+    "imageCount": 3
+  },
+  {
+    "name": "Sona",
+    "resource": "Mana",
+    "genre": "Support,Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2010,
+    "region": "demacia",
+    "lane": "support",
+    "emojis": ["🎵", "🎹", "✨", "💙", "💖", "🎶"],
+    "imageCount": 17
+  },
+  {
+    "name": "Soraka",
+    "resource": "Mana",
+    "genre": "Support,Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "mount-targon",
+    "lane": "support",
+    "emojis": ["⭐", "🌟", "💛", "✨", "🌙", "🌿"],
+    "imageCount": 18
+  },
+  {
+    "name": "Swain",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2010,
+    "region": "noxus",
+    "lane": "support",
+    "emojis": ["🦅", "😈", "💀", "🔴", "🐦‍⬛", "🔮"],
+    "imageCount": 11
+  },
+  {
+    "name": "Sylas",
+    "resource": "Mana",
+    "genre": "Mage,Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2019,
+    "region": "demacia",
+    "lane": "mid",
+    "emojis": ["⛓️", "💜", "🔓", "😡", "🔮", "🌟"],
+    "imageCount": 10
+  },
+  {
+    "name": "Syndra",
+    "resource": "Mana",
+    "genre": "Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2012,
+    "region": "ionia",
+    "lane": "mid",
+    "emojis": ["🔮", "💜", "😈", "🌀", "⚫", "🧠"],
+    "imageCount": 14
+  },
+  {
+    "name": "Tahm Kench",
+    "resource": "Mana",
+    "genre": "Tank,Support",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2015,
+    "region": "bilgewater",
+    "lane": "top",
+    "emojis": ["🐸", "🎩", "😈", "💛", "🎲", "🌊"],
+    "imageCount": 8
+  },
+  {
+    "name": "Taliyah",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2016,
+    "region": "shurima",
+    "lane": "jungle",
+    "emojis": ["🪨", "🌊", "🏜️", "💛", "🌍", "⛏️"],
+    "imageCount": 7
+  },
+  {
+    "name": "Talon",
+    "resource": "Mana",
+    "genre": "Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "noxus",
+    "emojis": ["🗡️", "🌃", "🌙", "💨", "😈", "🔪"],
+    "imageCount": 13
+  },
+  {
+    "name": "Taric",
+    "resource": "Mana",
+    "genre": "Support,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "mount-targon",
+    "lane": "support",
+    "emojis": ["💎", "🌈", "🛡️", "⚔️", "🔵", "✨"],
+    "imageCount": 8
+  },
+  {
+    "name": "Teemo",
+    "resource": "Mana",
+    "genre": "Marksman,Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "bandle-city",
+    "lane": "top",
+    "emojis": ["🍄", "🐿️", "💀", "😊", "🌿", "🏹"],
+    "imageCount": 16
+  },
+  {
+    "name": "Thresh",
+    "resource": "Mana",
+    "genre": "Support,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2013,
+    "region": "shadow-isles",
+    "lane": "support",
+    "emojis": ["⛓️", "🔮", "💀", "👁️", "🌑", "🏮"],
+    "imageCount": 17
+  },
+  {
+    "name": "Tristana",
+    "resource": "Mana",
+    "genre": "Marksman,Assassin",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "bandle-city",
+    "lane": "bottom",
+    "emojis": ["💣", "🔫", "🌟", "😄", "🐾", "💥"],
+    "imageCount": 17
+  },
+  {
+    "name": "Trundle",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "freljord",
+    "lane": "top",
+    "emojis": ["🪄", "❄️", "🧟", "🏒", "🥶", "👹"],
+    "imageCount": 9
+  },
+  {
+    "name": "Tryndamere",
+    "resource": "Fury",
+    "genre": "Fighter,Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "freljord",
+    "lane": "top",
+    "emojis": ["⚔️", "😡", "❄️", "💪", "🔥", "🌪️"],
+    "imageCount": 14
+  },
+  {
+    "name": "Twisted Fate",
+    "resource": "Mana",
+    "genre": "Mage,Marksman",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "bilgewater",
+    "lane": "mid,bottom",
+    "emojis": ["🃏", "🎲", "⚡", "💛", "🌀", "🎭"],
+    "imageCount": 17
+  },
+  {
+    "name": "Twitch",
+    "resource": "Mana",
+    "genre": "Marksman,Assassin",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "zaun",
+    "lane": "bottom",
+    "emojis": ["🐀", "☠️", "🧪", "💚", "🏹", "🌿"],
+    "imageCount": 15
+  },
+  {
+    "name": "Udyr",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "freljord",
+    "lane": "top,jungle",
+    "emojis": ["🐻", "🐯", "🔥", "❄️", "🌿", "💪"],
+    "imageCount": 7
+  },
+  {
+    "name": "Urgot",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "zaun",
+    "lane": "top",
+    "emojis": ["🦿", "💀", "⚙️", "😈", "🔫", "💢"],
+    "imageCount": 8
+  },
+  {
+    "name": "Varus",
+    "resource": "Mana",
+    "genre": "Marksman,Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2012,
+    "region": "ionia",
+    "lane": "bottom",
+    "emojis": ["🏹", "💀", "👁️", "🌀", "💜", "🖤"],
+    "imageCount": 16
+  },
+  {
+    "name": "Vayne",
+    "resource": "Mana",
+    "genre": "Marksman,Assassin",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2011,
+    "region": "demacia",
+    "lane": "bottom",
+    "emojis": ["🔩", "🌙", "💜", "🏹", "👁️", "🕶️"],
+    "imageCount": 20
+  },
+  {
+    "name": "Veigar",
+    "resource": "Mana",
+    "genre": "Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "bandle-city",
+    "lane": "mid",
+    "emojis": ["💀", "🔮", "🟣", "😈", "⚡", "🎩"],
+    "imageCount": 16
+  },
+  {
+    "name": "Vel'Koz",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2014,
+    "region": "void",
+    "lane": "support",
+    "emojis": ["👁️", "💜", "🌀", "🔬", "⚡", "🌌"],
+    "imageCount": 8
+  },
+  {
+    "name": "Vex",
+    "resource": "Mana",
+    "genre": "Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2021,
+    "region": "shadow-isles",
+    "lane": "mid",
+    "emojis": ["😒", "🌑", "💜", "😤", "🌀", "🖤"],
+    "imageCount": 5
+  },
+  {
+    "name": "Vi",
+    "resource": "Mana",
+    "genre": "Fighter,Assassin",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2012,
+    "region": "piltover",
+    "lane": "jungle",
+    "emojis": ["🥊", "💪", "⚙️", "👊", "🔵", "💥"],
+    "imageCount": 14
+  },
+  {
+    "name": "Viego",
+    "resource": "None",
+    "genre": "Fighter,Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2021,
+    "region": "shadow-isles",
+    "lane": "jungle",
+    "emojis": ["🌹", "💀", "👑", "🌑", "😈", "🗡️"],
+    "imageCount": 8
+  },
+  {
+    "name": "Viktor",
+    "resource": "Mana",
+    "genre": "Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2011,
+    "region": "zaun",
+    "lane": "mid",
+    "emojis": ["⚙️", "🦾", "🤖", "🔧", "💙", "🌟"],
+    "imageCount": 9
+  },
+  {
+    "name": "Vladimir",
+    "resource": "Crimson Rush",
+    "genre": "Mage,Fighter",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "noxus",
+    "lane": "mid",
+    "emojis": ["🩸", "💀", "🌹", "😈", "🌀", "🦇"],
+    "imageCount": 15
+  },
+  {
+    "name": "Volibear",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "freljord",
+    "lane": "top",
+    "emojis": ["⚡", "🐻", "❄️", "💙", "🌩️", "🔥"],
+    "imageCount": 11
+  },
+  {
+    "name": "Warwick",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2009,
+    "region": "zaun",
+    "lane": "jungle",
+    "emojis": ["🐺", "🩸", "😤", "⚙️", "🔴", "💉"],
+    "imageCount": 17
+  },
+  {
+    "name": "Xayah",
+    "resource": "Mana",
+    "genre": "Marksman",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2017,
+    "region": "ionia",
+    "lane": "bottom",
+    "emojis": ["🪶", "❤️", "💃", "🌸", "🌀", "🗡️"],
+    "imageCount": 13
+  },
+  {
+    "name": "Xerath",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2011,
+    "region": "shurima",
+    "lane": "mid,support",
+    "emojis": ["⚡", "🌞", "🏺", "💀", "🔷", "🌩️"],
+    "imageCount": 10
+  },
+  {
+    "name": "Xin Zhao",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2010,
+    "region": "demacia",
+    "lane": "jungle",
+    "emojis": ["🏆", "🗡️", "💛", "🐉", "💪", "🌟"],
+    "imageCount": 12
+  },
+  {
+    "name": "Yasuo",
+    "resource": "Flow",
+    "genre": "Fighter,Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2013,
+    "region": "ionia",
+    "lane": "top,mid,bottom",
+    "emojis": ["🌬️", "⚔️", "🌀", "😤", "🌸", "💨"],
+    "imageCount": 19
+  },
+  {
+    "name": "Yone",
+    "resource": "Flow",
+    "genre": "Fighter,Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2020,
+    "region": "ionia",
+    "lane": "top,mid",
+    "emojis": ["👺", "⚔️", "🌑", "😔", "🌀", "🖤"],
+    "imageCount": 12
+  },
+  {
+    "name": "Yorick",
+    "resource": "Mana",
+    "genre": "Fighter,Tank",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2011,
+    "region": "shadow-isles",
+    "lane": "top",
+    "emojis": ["⚰️", "💀", "🪦", "👻", "⛏️", "🌑"],
+    "imageCount": 10
+  },
+  {
+    "name": "Yunara",
+    "resource": "Mana",
+    "genre": "Marksman",
+    "gender": "male",
+    "attackType": "range",
+    "region": "ionia",
+    "emojis": ["🌸", "🏹", "💨", "✨", "🌺", "🎯"],
+    "imageCount": 2
+  },
+  {
+    "name": "Yuumi",
+    "resource": "Mana",
+    "genre": "Support,Mage",
+    "gender": "female",
+    "attackType": "close",
+    "releaseDate": 2019,
+    "region": "bandle-city",
+    "lane": "support",
+    "emojis": ["🐱", "📚", "✨", "💛", "🌀", "🎀"],
+    "imageCount": 11
+  },
+  {
+    "name": "Zaahen",
+    "resource": "Mana",
+    "genre": "Fighter,Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "region": "runeterra",
+    "emojis": ["⚔️", "🌑", "🌀", "💢", "😤", "🔥"],
+    "imageCount": 2
+  },
+  {
+    "name": "Zac",
+    "resource": "None",
+    "genre": "Tank,Fighter",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2013,
+    "region": "zaun",
+    "lane": "jungle",
+    "emojis": ["🟢", "💚", "😊", "⚗️", "🧪", "💦"],
+    "imageCount": 8
+  },
+  {
+    "name": "Zed",
+    "resource": "Energy",
+    "genre": "Assassin",
+    "gender": "male",
+    "attackType": "close",
+    "releaseDate": 2012,
+    "region": "ionia",
+    "lane": "mid",
+    "emojis": ["🌑", "🗡️", "💀", "🌙", "😈", "🐍"],
+    "imageCount": 15
+  },
+  {
+    "name": "Zeri",
+    "resource": "Mana",
+    "genre": "Marksman",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2022,
+    "region": "zaun",
+    "lane": "bottom",
+    "emojis": ["⚡", "🔫", "💛", "🌀", "💥", "🏃"],
+    "imageCount": 7
+  },
+  {
+    "name": "Ziggs",
+    "resource": "Mana",
+    "genre": "Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2012,
+    "region": "zaun",
+    "lane": "bottom",
+    "emojis": ["💣", "💥", "🧨", "🧪", "😜", "🏗️"],
+    "imageCount": 13
+  },
+  {
+    "name": "Zilean",
+    "resource": "Mana",
+    "genre": "Support,Mage",
+    "gender": "male",
+    "attackType": "range",
+    "releaseDate": 2009,
+    "region": "runeterra",
+    "lane": "support",
+    "emojis": ["⏰", "🌀", "💙", "👴", "🔮", "🕰️"],
+    "imageCount": 9
+  },
+  {
+    "name": "Zoe",
+    "resource": "Mana",
+    "genre": "Mage",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2017,
+    "region": "mount-targon",
+    "lane": "mid",
+    "emojis": ["⭐", "🌈", "😄", "💙", "🌀", "🪄"],
+    "imageCount": 10
+  },
+  {
+    "name": "Zyra",
+    "resource": "Mana",
+    "genre": "Mage,Support",
+    "gender": "female",
+    "attackType": "range",
+    "releaseDate": 2012,
+    "region": "ixtal",
+    "lane": "support",
+    "emojis": ["🌺", "🌿", "🌹", "💀", "🌱", "🔮"],
+    "imageCount": 13
+  }
 ]

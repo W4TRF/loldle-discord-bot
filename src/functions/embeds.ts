@@ -1,5 +1,33 @@
 import { EmbedBuilder } from "discord.js";
 
+export function Embed_classic_win(champion_name: string) {
+  return new EmbedBuilder()
+    .setColor(0x57f287)
+    .setTitle("GG WP !!")
+    .setDescription(`You guessed ${champion_name} !:tada:`)
+    .addFields({
+      name: " ",
+      value: "Congratulations for guessing it right!",
+      inline: false,
+    })
+    .setThumbnail("attachment://champion_icon.png")
+    .setFooter({ text: "Loldle - Great job!" });
+}
+
+export function Embed_splash_win(champion_name: string) {
+  return new EmbedBuilder()
+    .setColor(0x57f287)
+    .setTitle("GG WP !!")
+    .setDescription(`You guessed ${champion_name} !:tada:`)
+    .addFields({
+      name: " ",
+      value: "Congratulations for guessing it right!",
+      inline: false,
+    })
+    .setThumbnail("attachment://champion_icon.png")
+    .setFooter({ text: "Loldle - Great job!" });
+}
+
 export function Embed_emojis(champions_emojis: string[]) {
   return new EmbedBuilder()
     .setColor(0x665fd5)
@@ -15,7 +43,7 @@ export function Embed_emojis(champions_emojis: string[]) {
 
 export function Embed_emojis_win(champion_name: string) {
   return new EmbedBuilder()
-    .setColor(0x665fd5)
+    .setColor(0x57f287)
     .setTitle("GG WP !!")
     .setDescription(`You guessed ${champion_name} !:tada:`)
     .addFields({
@@ -37,7 +65,7 @@ export function Embed_quote() {
 
 export function Embed_quote_win(champion_name: string) {
   return new EmbedBuilder()
-    .setColor(0x665fd5)
+    .setColor(0x57f287)
     .setTitle("GG WP !!")
     .setDescription(`You guessed ${champion_name} !:tada:`)
     .addFields({

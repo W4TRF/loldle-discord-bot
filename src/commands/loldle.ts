@@ -1,5 +1,5 @@
 import { SlashCommandBuilder, ChatInputCommandInteraction } from "discord.js";
-import { execute as quote_guess } from "../games/quote";
+import { execute as quote_guess } from "../games/classic";
 
 export const command = new SlashCommandBuilder()
   .setName("loldle")

@@ -2,64 +2,203 @@ import {
   SlashCommandBuilder,
   ChatInputCommandInteraction,
   EmbedBuilder,
+  ActionRowBuilder,
+  ButtonBuilder,
+  ButtonStyle,
   MessageFlags,
+  ComponentType,
+  Message,
 } from "discord.js";
+
+const SUPPORT_URL = "https://loldlebot.com/support";
+const WEBSITE_URL = "https://loldlebot.com";
+
+type HelpPage = "home" | "commands" | "how_to_play" | "statistics" | "support";
+
+const pageOrder: HelpPage[] = [
+  "home",
+  "commands",
+  "how_to_play",
+  "statistics",
+  "support",
+];
+
+const pageLabels: Record<HelpPage, string> = {
+  home: "Home",
+  commands: "Commands",
+  how_to_play: "How to Play",
+  statistics: "Statistics",
+  support: "Support",
+};
+
+function buildNavRow(activePage: HelpPage) {
+  const navButtons = pageOrder.map((page) =>
+    new ButtonBuilder()
+      .setCustomId(`help_${page}`)
+      .setLabel(pageLabels[page])
+      .setStyle(ButtonStyle.Secondary)
+      .setDisabled(page === activePage),
+  );
+
+  return new ActionRowBuilder<ButtonBuilder>().addComponents(navButtons);
+}
+
+function buildSupportRow() {
+  return new ActionRowBuilder<ButtonBuilder>().addComponents(
+    new ButtonBuilder()
+      .setLabel("Support")
+      .setStyle(ButtonStyle.Link)
+      .setURL(SUPPORT_URL),
+    new ButtonBuilder()
+      .setLabel("Website")
+      .setStyle(ButtonStyle.Link)
+      .setURL(WEBSITE_URL),
+  );
+}
+
+function buildEmbed(page: HelpPage, avatarUrl?: string) {
+  const builder = new EmbedBuilder()
+    .setColor(0x5865f2)
+    .setThumbnail(avatarUrl || "");
+
+  switch (page) {
+    case "home":
+      return builder
+        .setTitle("LoLdle Bot")
+        .setDescription(
+          "Champion guessing in Discord. Navigate the sections below for commands, gameplay, stats, and support.",
+        )
+        .setFooter({ text: "Page 1 of 5" });
+
+    case "commands":
+      return builder
+        .setTitle("Commands")
+        .setDescription("Gameplay commands for running and guessing rounds.")
+        .addFields({
+          name: "Gameplay",
+          value:
+            "/loldle • Start a new game\n" +
+            "/guess • Submit a champion guess\n" +
+            "/surrender • End the current game",
+          inline: false,
+        })
+        .setFooter({ text: "Page 2 of 5" });
+
+    case "how_to_play":
+      return builder
+        .setTitle("How to Play")
+        .setDescription(
+          "Start a game, guess champion names, and use surrender if needed.",
+        )
+        .addFields(
+          {
+            name: "1. Begin",
+            value: "Use /loldle to start a new round.",
+            inline: true,
+          },
+          {
+            name: "2. Guess",
+            value: "Type the champion name exactly.",
+            inline: true,
+          },
+          {
+            name: "3. Skip",
+            value: "Use /surrender to end the current game.",
+            inline: true,
+          },
+        )
+        .setFooter({ text: "Page 3 of 5" });
+
+    case "statistics":
+      return builder
+        .setTitle("Statistics")
+        .setDescription("View server and player stats with a few commands.")
+        .addFields(
+          {
+            name: "/leaderboard",
+            value: "See the top players in this server.",
+            inline: true,
+          },
+          {
+            name: "/player_statistic",
+            value: "Check an individual player's record.",
+            inline: true,
+          },
+        )
+        .setFooter({ text: "Page 4 of 5" });
+
+    case "support":
+      return builder
+        .setTitle("Support")
+        .setDescription("Use the buttons below for support and website access.")
+        .setFooter({ text: "Page 5 of 5" });
+
+    default:
+      return builder.setTitle("LoLdle Bot").setFooter({ text: "Page 1 of 5" });
+  }
+}
 
 export const command = new SlashCommandBuilder()
   .setName("help")
-  .setDescription("Command to get information about the bot and its commands.");
+  .setDescription("Open the interactive help menu.");
 
 export async function execute(interaction: ChatInputCommandInteraction) {
-  const embed = new EmbedBuilder()
-    .setColor(0x5865f2)
-    .setTitle(" LoLdle Bot — Help")
-    .setDescription(
-      "A League of Legends guessing game directly in your Discord server.\n" +
-        "Each round, guess the champion from a different clue.",
-    )
-    .addFields(
-      {
-        name: "\u200B",
-        value: "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬",
-        inline: false,
-      },
-      {
-        name: ":floppy_disk:  Commands",
-        value:
-          "• `/loldle` — Start a new game\n" +
-          "• `/leaderboard` — View the server leaderboard\n" +
-          "• `/player_statistic` — View a player's statistics\n" +
-          "• `/help` — Show this menu",
-        inline: false,
-      },
-      {
-        name: "\u200B",
-        value: "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬",
-        inline: false,
-      },
-      {
-        name: "📋  How to play",
-        value:
-          "• Each game consists of multiple rounds\n" +
-          "• Each round gives you a different clue about a champion\n" +
-          "• Type the champion's name in the chat to guess\n" +
-          "• Press `/ff` to surrender the current round\n" +
-          "• Complete all rounds to get the best score",
-        inline: false,
-      },
-      {
-        name: "\u200B",
-        value: "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬",
-        inline: false,
-      },
-      {
-        name: "🔧  Support",
-        value:
-          "Having an issue or a suggestion?\n• [Contact support](https://help.mee6.xyz/en/)",
-        inline: false,
-      },
-    )
-    .setFooter({ text: "LoLdle Bot • Good luck, summoner!" });
+  const botAvatar = interaction.client.user?.displayAvatarURL({ size: 128 });
 
-  await interaction.reply({ embeds: [embed], flags: MessageFlags.Ephemeral });
+  const activePage: HelpPage = "home";
+  const embed = buildEmbed(activePage, botAvatar);
+  const navRow = buildNavRow(activePage);
+  const supportRow = buildSupportRow();
+
+  await interaction.reply({
+    embeds: [embed],
+    components: [navRow],
+    flags: MessageFlags.Ephemeral,
+  });
+
+  const reply = (await interaction.fetchReply()) as Message<boolean>;
+
+  const collector = reply.createMessageComponentCollector({
+    filter: (buttonInteraction) =>
+      buttonInteraction.isButton() &&
+      buttonInteraction.user.id === interaction.user.id &&
+      buttonInteraction.customId.startsWith("help_"),
+    componentType: ComponentType.Button,
+    time: 120000,
+  });
+
+  collector.on("collect", async (buttonInteraction) => {
+    const nextPage = buttonInteraction.customId.replace(
+      "help_",
+      "",
+    ) as HelpPage;
+    const nextEmbed = buildEmbed(nextPage, botAvatar);
+    const nextNavRow = buildNavRow(nextPage);
+    const nextComponents = [nextNavRow];
+
+    if (nextPage === "support") {
+      nextComponents.push(supportRow);
+    }
+
+    await buttonInteraction.update({
+      embeds: [nextEmbed],
+      components: nextComponents,
+    });
+  });
+
+  collector.on("end", async () => {
+    const disabledNav = pageOrder.map((page) =>
+      new ButtonBuilder()
+        .setCustomId(`help_${page}`)
+        .setLabel(pageLabels[page])
+        .setStyle(ButtonStyle.Secondary)
+        .setDisabled(true),
+    );
+
+    await interaction.editReply({
+      components: [
+        new ActionRowBuilder<ButtonBuilder>().addComponents(disabledNav),
+      ],
+    });
+  });
 }

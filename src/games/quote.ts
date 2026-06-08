@@ -59,13 +59,12 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     surrender_button,
   );
 
-  await interaction.reply({
+  const replyMessage = await interaction.followUp({
     embeds: [Embed_quote()],
     files: [quote],
     components: [row_surrender],
   });
 
-  const replyMessage = await interaction.fetchReply();
   const channel = interaction.channel as TextChannel;
 
   const author_message = channel.createMessageCollector({

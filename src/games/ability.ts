@@ -32,6 +32,7 @@ async function getAttachments() {
   const spells = ["E", "Q", "W", "R", "Passive"];
   const randomIndex_spell = Math.floor(Math.random() * spells.length);
   const random_spell = spells[randomIndex_spell];
+  console.log(`${random_spell}`);
 
   const rotate_degree = [0, 90, 180, 270];
   const randomIndex_rotate = Math.floor(Math.random() * rotate_degree.length);
