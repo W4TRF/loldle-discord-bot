@@ -19,51 +19,43 @@ import { Embed_classic_win } from "../functions/embeds";
 
 type ChampionData = {
   name: string;
-  resource: string;
-  genre: string;
   gender: string;
-  attackType: string;
-  releaseDate: number;
-  region: string;
-  lane: string;
+  lane: string[];
+  species: string[];
+  resource: string;
+  attackType: string[];
+  releaseDate: string;
+  region: string[];
 };
 
-const COLUMNS = [
-  "gender",
-  "lane",
-  "genre",
-  "resource",
-  "attackType",
-  "region",
-  "releaseDate",
-];
+function extractYear(dateStr: string): number {
+  return new Date(dateStr).getFullYear();
+}
 
-function compareField(guess: string, answer: string): CellStatus {
-  const guess_values = guess
-    .toLowerCase()
-    .split(",")
-    .map((value) => value.trim());
-  const answer_values = answer
-    .toLowerCase()
-    .split(",")
-    .map((value) => value.trim());
-  if (
-    guess_values.every((value) => answer_values.includes(value)) &&
-    answer_values.every((value) => guess_values.includes(value))
-  )
+function compareArrayField(guess: string[], answer: string[]): CellStatus {
+  const g = guess.map((v) => v.toLowerCase());
+  const a = answer.map((v) => v.toLowerCase());
+  if (g.every((v) => a.includes(v)) && a.every((v) => g.includes(v)))
     return "correct";
-  if (guess_values.some((value) => answer_values.includes(value)))
-    return "partial";
+  if (g.some((v) => a.includes(v))) return "partial";
   return "wrong";
 }
 
-function compareYear(guess: number, answer: number): CellStatus {
+function compareStringField(guess: string, answer: string): CellStatus {
+  return guess.toLowerCase() === answer.toLowerCase() ? "correct" : "wrong";
+}
+
+function compareYear(guessDate: string, answerDate: string): CellStatus {
+  const guess = extractYear(guessDate);
+  const answer = extractYear(answerDate);
   if (guess === answer) return "correct";
   if (Math.abs(guess - answer) <= 3) return "partial";
   return "wrong";
 }
 
-function yearArrow(guess: number, answer: number): string {
+function yearArrow(guessDate: string, answerDate: string): string {
+  const guess = extractYear(guessDate);
+  const answer = extractYear(answerDate);
   if (guess === answer) return "";
   return guess > answer ? " ↓" : " ↑";
 }
@@ -154,32 +146,26 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     }
 
     const results: CellStatus[] = [
-      compareField(guessed_champion.gender, target_champion.gender),
-      compareField(guessed_champion.lane, target_champion.lane),
-      compareField(guessed_champion.genre, target_champion.genre),
-      compareField(guessed_champion.resource, target_champion.resource),
-      compareField(guessed_champion.attackType, target_champion.attackType),
-      compareField(guessed_champion.region, target_champion.region),
+      compareStringField(guessed_champion.gender, target_champion.gender),
+      compareArrayField(guessed_champion.lane, target_champion.lane),
+      compareArrayField(guessed_champion.species, target_champion.species),
+      compareStringField(guessed_champion.resource, target_champion.resource),
+      compareArrayField(
+        guessed_champion.attackType,
+        target_champion.attackType,
+      ),
+      compareArrayField(guessed_champion.region, target_champion.region),
       compareYear(guessed_champion.releaseDate, target_champion.releaseDate),
     ];
 
     const values = [
       guessed_champion.gender,
-      guessed_champion.lane
-        .split(",")
-        .map((value) => value.trim())
-        .join(", "),
-      guessed_champion.genre
-        .split(",")
-        .map((value) => value.trim())
-        .join(", "),
+      guessed_champion.lane.join(", "),
+      guessed_champion.species.join(", "),
       guessed_champion.resource,
-      guessed_champion.attackType,
-      guessed_champion.region
-        .split(",")
-        .map((value) => value.trim())
-        .join(", "),
-      String(guessed_champion.releaseDate) +
+      guessed_champion.attackType.join(", "),
+      guessed_champion.region.join(", "),
+      String(extractYear(guessed_champion.releaseDate)) +
         yearArrow(guessed_champion.releaseDate, target_champion.releaseDate),
     ];
 
