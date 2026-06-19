@@ -3,22 +3,20 @@ import sharp from "sharp";
 import champions_data from "../data/champions_data.json";
 import { execute as emojis_execute } from "./emojis";
 import {
-  Message,
   EmbedBuilder,
   AttachmentBuilder,
-  TextChannel,
   ActionRowBuilder,
   ButtonBuilder,
   ButtonStyle,
   ChatInputCommandInteraction,
 } from "discord.js";
-
 import {
   Embed_ability,
   Embed_ability_win,
   Embed_ability_win_correct,
   Embed_ability_win_wrong,
 } from "../functions/embeds";
+import { startGuessCollector } from "../functions/guess_collector";
 
 async function getAttachments() {
   const randomIndex_champ = Math.floor(Math.random() * champions_data.length);
@@ -29,14 +27,13 @@ async function getAttachments() {
 
   const file_name = champion_name.replace(/'/g, "").replace(/\s+/g, "");
 
-  const spells = ["E", "Q", "W", "R", "Passive"];
-  const randomIndex_spell = Math.floor(Math.random() * spells.length);
-  const random_spell = spells[randomIndex_spell];
-  console.log(`${random_spell}`);
+  const spells = ["E", "Q", "W", "R", "Passive"] as const;
+  const random_spell = spells[Math.floor(Math.random() * spells.length)];
+  console.log(`Spell : ${random_spell}`);
 
-  const rotate_degree = [0, 90, 180, 270];
-  const randomIndex_rotate = Math.floor(Math.random() * rotate_degree.length);
-  const random_rotate = rotate_degree[randomIndex_rotate];
+  const rotate_degree = [0, 90, 180, 270] as const;
+  const random_rotate =
+    rotate_degree[Math.floor(Math.random() * rotate_degree.length)];
 
   const champion_icon = new AttachmentBuilder(
     path.join(__dirname, `../data/champion_icon/${file_name}.png`),
@@ -69,9 +66,9 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     .setLabel("/ff")
     .setStyle(ButtonStyle.Danger);
 
-  const spell_button_E = new ButtonBuilder()
-    .setCustomId("spell_E")
-    .setLabel("E")
+  const spell_button_Passive = new ButtonBuilder()
+    .setCustomId("spell_Passive")
+    .setLabel("Passive")
     .setStyle(ButtonStyle.Primary);
 
   const spell_button_Q = new ButtonBuilder()
@@ -84,14 +81,14 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     .setLabel("W")
     .setStyle(ButtonStyle.Primary);
 
+  const spell_button_E = new ButtonBuilder()
+    .setCustomId("spell_E")
+    .setLabel("E")
+    .setStyle(ButtonStyle.Primary);
+
   const spell_button_R = new ButtonBuilder()
     .setCustomId("spell_R")
     .setLabel("R")
-    .setStyle(ButtonStyle.Primary);
-
-  const spell_button_Passive = new ButtonBuilder()
-    .setCustomId("spell_Passive")
-    .setLabel("Passive")
     .setStyle(ButtonStyle.Primary);
 
   const row_surrender = new ActionRowBuilder<ButtonBuilder>().addComponents(
@@ -112,62 +109,64 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     components: [row_surrender],
   });
 
-  const channel = interaction.channel as TextChannel;
+  const citedChampionNames = new Set<string>();
 
-  const author_message = channel.createMessageCollector({
-    filter: (m: Message) => m.author.id === interaction.user.id,
-  });
+  function buildListEmbed(): EmbedBuilder {
+    const embed = new EmbedBuilder()
+      .setColor(0x665fd5)
+      .setTitle(":video_game: Loldle of the day")
+      .setDescription("Which champion am I ?")
+      .setThumbnail("attachment://guess_spell.png")
+      .setFooter({ text: "Use /guess to submit." });
 
-  const button_collector = replyMessage.createMessageComponentCollector({
-    filter: (i) =>
-      i.customId === "surrender" && i.user.id === interaction.user.id,
-  });
-
-  button_collector.on("collect", async (i) => {
-    await i.deferUpdate();
-    if (i.customId === "surrender") {
-      await replyMessage.edit({ components: [] });
-      author_message.stop();
-      button_collector.stop();
-      await emojis_execute(interaction);
+    if (citedChampionNames.size > 0) {
+      embed.addFields({
+        name: "Champions cited :",
+        value: [...citedChampionNames].map((n) => `- ${n}`).join("\n"),
+        inline: false,
+      });
     }
-  });
 
-  let list_champ_name: string[] = [];
+    return embed;
+  }
 
-  author_message.on("collect", async (m: Message) => {
-    const m_champ_name: string = m.content.toLowerCase();
+  const stopGuessCollector = startGuessCollector(
+    interaction.client,
+    interaction.user.id,
+    interaction.channelId,
+    async (championName: string) => {
+      const input = championName.toLowerCase();
 
-    if (m.content.toLowerCase() === champion_name.toLowerCase()) {
-      list_champ_name.push(m_champ_name);
+      const isValidChamp = champions_data.some(
+        (champ) => champ.name.toLowerCase() === input,
+      );
 
-      const embed_list = new EmbedBuilder()
-        .setColor(0x665fd5)
-        .setTitle(":video_game: Loldle of the day")
-        .setDescription("Which champion am i ?")
-        .addFields({
-          name: "List of champions cited :",
-          value: " ",
-          inline: false,
-        })
-        .setThumbnail("attachment://guess_spell.png")
-        .setFooter({ text: "Send the champion's name to guess." });
+      if (!isValidChamp || citedChampionNames.has(input)) return;
 
-      for (const name of list_champ_name) {
-        embed_list.addFields({ name: " ", value: `- ${name}`, inline: false });
+      citedChampionNames.add(input);
+
+      if (input !== champion_name.toLowerCase()) {
+        await replyMessage.edit({
+          embeds: [buildListEmbed()],
+          files: [spell],
+          attachments: [],
+        });
+        return;
       }
 
-      await replyMessage.edit({ embeds: [embed_list], files: [spell] });
+      await replyMessage.edit({
+        embeds: [buildListEmbed()],
+        files: [spell],
+        attachments: [],
+      });
 
-      const win_message = await m.reply({
+      stopAll();
+
+      const win_message = await interaction.followUp({
         embeds: [Embed_ability_win(champion_name)],
         files: [champion_icon],
         components: [row_spells, row_surrender],
       });
-      await m.delete().catch(() => null);
-
-      author_message.stop();
-      button_collector.stop();
 
       const spell_collector = win_message.createMessageComponentCollector({
         filter: (i) =>
@@ -202,41 +201,29 @@ export async function execute(interaction: ChatInputCommandInteraction) {
             components: [],
           });
         }
+
         spell_collector.stop();
         await emojis_execute(interaction);
       });
-    } else {
-      if (
-        champions_data.some(
-          (champ) => champ.name.toLowerCase() === m_champ_name,
-        ) &&
-        !list_champ_name.includes(m_champ_name)
-      ) {
-        list_champ_name.push(m_champ_name);
+    },
+  );
 
-        const embed_list = new EmbedBuilder()
-          .setColor(0x665fd5)
-          .setTitle(":video_game: Loldle of the day")
-          .setDescription("Which champion am i ?")
-          .addFields({
-            name: "List of champions cited :",
-            value: " ",
-            inline: false,
-          })
-          .setThumbnail("attachment://guess_spell.png")
-          .setFooter({ text: "Send the champion's name to guess." });
+  const button_collector = replyMessage.createMessageComponentCollector({
+    filter: (i) =>
+      i.customId === "surrender" && i.user.id === interaction.user.id,
+  });
 
-        for (const name of list_champ_name) {
-          embed_list.addFields({
-            name: " ",
-            value: `- ${name}`,
-            inline: false,
-          });
-        }
+  function stopAll(): void {
+    stopGuessCollector();
+    button_collector.stop();
+  }
 
-        await replyMessage.edit({ embeds: [embed_list], files: [spell] });
-      }
-      await m.delete().catch(() => null);
+  button_collector.on("collect", async (i) => {
+    await i.deferUpdate();
+    if (i.customId === "surrender") {
+      await replyMessage.edit({ components: [] });
+      stopAll();
+      await emojis_execute(interaction);
     }
   });
 }

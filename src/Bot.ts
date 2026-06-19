@@ -10,31 +10,35 @@ import type {
   ClientOptions,
   ApplicationCommandDataResolvable,
   ChatInputCommandInteraction,
+  AutocompleteInteraction,
   Interaction,
 } from "discord.js";
 import dotenv from "dotenv";
 import fs from "node:fs";
 import path from "node:path";
+import { has_active_game } from "./functions/active_game_registry";
 
 dotenv.config();
 
+type CommandModule = {
+  command: SlashCommandBuilder;
+  execute: (interaction: ChatInputCommandInteraction) => Promise<void>;
+  autocomplete?: (interaction: AutocompleteInteraction) => Promise<void>;
+};
+
 class Bot extends Client {
   private static readonly _srcPath = "./commands";
-  private commands: Collection<
-    string,
-    { command: SlashCommandBuilder; execute: Function }
-  >;
+  private commands: Collection<string, CommandModule>;
   public rest: REST;
 
   constructor(options: ClientOptions) {
     super(options);
 
     this.commands = new Collection();
-
     this.rest = new REST({ version: "10" }).setToken(process.env.TOKEN || "");
   }
 
-  public async start() {
+  public async start(): Promise<void> {
     this.once(Events.ClientReady, this.onReady.bind(this));
     this.on(Events.InteractionCreate, this.onInteractionCreate.bind(this));
     this.on(Events.Error, this.onError.bind(this));
@@ -44,7 +48,7 @@ class Bot extends Client {
     await this.login(process.env.TOKEN);
   }
 
-  private async onReady(client: Client) {
+  private async onReady(client: Client): Promise<void> {
     if (!client.user) {
       console.error("User is null, cannot set activity");
       return;
@@ -57,10 +61,28 @@ class Bot extends Client {
   }
 
   private async onInteractionCreate(interaction: Interaction): Promise<void> {
+    if (interaction.isAutocomplete()) {
+      const command = this.commands.get(interaction.commandName);
+      if (command?.autocomplete) {
+        try {
+          await command.autocomplete(interaction as AutocompleteInteraction);
+        } catch (error) {
+          console.error("Autocomplete error:", error);
+        }
+      }
+      return;
+    }
+
     if (!interaction.isChatInputCommand()) return;
 
-    const client = interaction.client as Bot;
-    const command = client.commands.get(interaction.commandName);
+    if (
+      interaction.commandName === "guess" &&
+      has_active_game(interaction.user.id, interaction.channelId)
+    ) {
+      return;
+    }
+
+    const command = this.commands.get(interaction.commandName);
 
     if (!command) {
       console.error(
@@ -73,18 +95,16 @@ class Bot extends Client {
       await command.execute(interaction as ChatInputCommandInteraction);
     } catch (error) {
       console.error(error);
-      if (
-        (interaction as ChatInputCommandInteraction).replied ||
-        (interaction as ChatInputCommandInteraction).deferred
-      ) {
-        await (interaction as ChatInputCommandInteraction).followUp({
+      const typedInteraction = interaction as ChatInputCommandInteraction;
+      if (typedInteraction.replied || typedInteraction.deferred) {
+        await typedInteraction.followUp({
           content: "There was an error while executing this command!",
-          ephemeral: true,
+          flags: 64,
         });
       } else {
-        await (interaction as ChatInputCommandInteraction).reply({
+        await typedInteraction.reply({
           content: "There was an error while executing this command!",
-          ephemeral: true,
+          flags: 64,
         });
       }
     }
@@ -105,25 +125,25 @@ class Bot extends Client {
   private loadCommands(): void {
     const commandsPath = path.join(__dirname, Bot._srcPath);
 
-    const commands = fs
+    const commandFiles = fs
       .readdirSync(commandsPath, { withFileTypes: true })
       .filter((filent) => filent.isFile())
       .map((filent) => filent.name);
 
-    for (const command of commands) {
-      const data = require(`${commandsPath}/${command}`);
+    for (const file of commandFiles) {
+      const data: CommandModule = require(`${commandsPath}/${file}`);
       this.commands.set(data.command.name, data);
     }
   }
 
   private async uploadCommands(): Promise<void> {
     const commands: ApplicationCommandDataResolvable[] = [];
-    this.commands.map((command) => {
+    this.commands.forEach((command) => {
       commands.push(command.command.toJSON());
     });
 
     try {
-      if (process.env.ENVIRONNEMENT === "dev")
+      if (process.env.ENVIRONNEMENT === "dev") {
         await this.rest.put(
           Routes.applicationGuildCommands(
             process.env.APPLICATION_ID || "",
@@ -131,11 +151,12 @@ class Bot extends Client {
           ),
           { body: commands },
         );
-      else
+      } else {
         await this.rest.put(
           Routes.applicationCommands(process.env.APPLICATION_ID || ""),
           { body: commands },
         );
+      }
     } catch (error) {
       console.error(error);
     }

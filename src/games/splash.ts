@@ -2,17 +2,15 @@ import path from "path";
 import sharp from "sharp";
 import champions_data from "../data/champions_data.json";
 import {
-  Message,
   EmbedBuilder,
   AttachmentBuilder,
-  TextChannel,
+  ChatInputCommandInteraction,
   ActionRowBuilder,
   ButtonBuilder,
   ButtonStyle,
-  ChatInputCommandInteraction,
 } from "discord.js";
-
 import { Embed_splash_win } from "../functions/embeds";
+import { startGuessCollector } from "../functions/guess_collector";
 
 const image_width = 1215;
 const image_height = 717;
@@ -84,18 +82,18 @@ async function getAttachments() {
   return { image_path, centerX, centerY, champion_icon, champion_name };
 }
 
-function buildListEmbed(list_champ_name: string[]): EmbedBuilder {
+function buildListEmbed(citedChampionNames: Set<string>): EmbedBuilder {
   const embed = new EmbedBuilder()
     .setColor(0x665fd5)
     .setTitle(":video_game: Loldle of the day")
-    .setDescription("Which champion am i ?")
+    .setDescription("Which champion am I ?")
     .setImage("attachment://guess_splash.jpg")
-    .setFooter({ text: "Send the champion's name to guess." });
+    .setFooter({ text: "Use /guess to submit." });
 
-  if (list_champ_name.length > 0) {
+  if (citedChampionNames.size > 0) {
     embed.addFields({
-      name: "List of champions cited :",
-      value: list_champ_name.map((n) => `- ${n}`).join("\n"),
+      name: "Champions cited :",
+      value: [...citedChampionNames].map((n) => `- ${n}`).join("\n"),
       inline: false,
     });
   }
@@ -125,25 +123,86 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     surrender_button,
   );
 
+  const citedChampionNames = new Set<string>();
+
   const replyMessage = await interaction.followUp({
-    embeds: [buildListEmbed([])],
+    embeds: [buildListEmbed(citedChampionNames)],
     files: [champion_splash],
     components: [row_surrender],
   });
 
-  const channel = interaction.channel as TextChannel;
+  const stopGuessCollector = startGuessCollector(
+    interaction.client,
+    interaction.user.id,
+    interaction.channelId,
+    async (championName: string) => {
+      const input = championName.toLowerCase();
 
-  const author_message = channel.createMessageCollector({
-    filter: (m: Message) => m.author.id === interaction.user.id,
-  });
+      const isValidChamp = champions_data.some(
+        (champ) => champ.name.toLowerCase() === input,
+      );
+
+      if (!isValidChamp || citedChampionNames.has(input)) return;
+
+      citedChampionNames.add(input);
+
+      if (input === champion_name.toLowerCase()) {
+        const fullBuffer = await buildSplash(
+          image_path,
+          maximum_attempts,
+          centerX,
+          centerY,
+        );
+        const fullSplash = new AttachmentBuilder(fullBuffer, {
+          name: "guess_splash.jpg",
+        });
+
+        await replyMessage.edit({
+          embeds: [buildListEmbed(citedChampionNames)],
+          files: [fullSplash],
+          components: [],
+          attachments: [],
+        });
+
+        const channel = interaction.channel;
+        if (channel && "send" in channel) {
+          await channel.send({
+            embeds: [Embed_splash_win(champion_name)],
+            files: [champion_icon],
+          });
+        }
+
+        stopAll();
+        return;
+      }
+
+      error_count = Math.min(error_count + 1, maximum_attempts);
+
+      const newBuffer = await buildSplash(
+        image_path,
+        error_count,
+        centerX,
+        centerY,
+      );
+      const newSplash = new AttachmentBuilder(newBuffer, {
+        name: "guess_splash.jpg",
+      });
+
+      await replyMessage.edit({
+        embeds: [buildListEmbed(citedChampionNames)],
+        files: [newSplash],
+        attachments: [],
+      });
+    },
+  );
 
   const button_collector = replyMessage.createMessageComponentCollector({
     filter: (i) =>
       i.customId === "surrender" && i.user.id === interaction.user.id,
   });
 
-  function stop_all() {
-    author_message.stop();
+  function stopAll(): void {
+    stopGuessCollector();
     button_collector.stop();
   }
 
@@ -151,73 +210,7 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     await i.deferUpdate();
     if (i.customId === "surrender") {
       await replyMessage.edit({ components: [] });
-      stop_all();
+      stopAll();
     }
-  });
-
-  let list_champ_name: string[] = [];
-
-  author_message.on("collect", async (m: Message) => {
-    const m_champ_name = m.content.toLowerCase();
-
-    const isValidChamp = champions_data.some(
-      (champ) => champ.name.toLowerCase() === m_champ_name,
-    );
-    const alreadyCited = list_champ_name.includes(m_champ_name);
-
-    if (!isValidChamp || alreadyCited) {
-      await m.delete().catch(() => null);
-      return;
-    }
-
-    if (m_champ_name === champion_name.toLowerCase()) {
-      list_champ_name.push(m_champ_name);
-
-      const fullBuffer = await buildSplash(
-        image_path,
-        maximum_attempts,
-        centerX,
-        centerY,
-      );
-      const fullSplash = new AttachmentBuilder(fullBuffer, {
-        name: "guess_splash.jpg",
-      });
-
-      await replyMessage.edit({
-        embeds: [buildListEmbed(list_champ_name)],
-        files: [fullSplash],
-        components: [],
-      });
-
-      await m.reply({
-        embeds: [Embed_splash_win(champion_name)],
-        files: [champion_icon],
-      });
-      await m.delete().catch(() => null);
-
-      stop_all();
-      return;
-    }
-
-    list_champ_name.push(m_champ_name);
-    error_count = Math.min(error_count + 1, maximum_attempts);
-
-    const newBuffer = await buildSplash(
-      image_path,
-      error_count,
-      centerX,
-      centerY,
-    );
-    const newSplash = new AttachmentBuilder(newBuffer, {
-      name: "guess_splash.jpg",
-    });
-
-    await replyMessage.edit({
-      embeds: [buildListEmbed(list_champ_name)],
-      files: [newSplash],
-      attachments: [],
-    });
-
-    await m.delete().catch(() => null);
   });
 }

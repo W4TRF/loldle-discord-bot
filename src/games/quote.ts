@@ -3,17 +3,15 @@ import * as fs from "fs";
 import champions_data from "../data/champions_data.json";
 import { execute as ability_execute } from "./ability";
 import {
-  Message,
   EmbedBuilder,
   AttachmentBuilder,
-  TextChannel,
   ActionRowBuilder,
   ButtonBuilder,
   ButtonStyle,
   ChatInputCommandInteraction,
 } from "discord.js";
-
 import { Embed_quote, Embed_quote_win } from "../functions/embeds";
+import { startGuessCollector } from "../functions/guess_collector";
 
 async function getAttachments() {
   const randomIndex_champ = Math.floor(Math.random() * champions_data.length);
@@ -28,6 +26,7 @@ async function getAttachments() {
     path.join(__dirname, `../data/champion_icon/${file_name}.png`),
     { name: "champion_icon.png" },
   );
+
   const champFolder = path.join(
     __dirname,
     `../data/champion_voice_en/${file_name}`,
@@ -36,19 +35,19 @@ async function getAttachments() {
     .readdirSync(champFolder)
     .filter((f) => f.endsWith(".mp3") || f.endsWith(".ogg"));
   const randomFile = files[Math.floor(Math.random() * files.length)];
-  const champion_quote = path.join(champFolder, randomFile);
+  const champion_quote = new AttachmentBuilder(
+    path.join(champFolder, randomFile),
+    { name: "guess_quote.ogg" },
+  );
 
-  const quote = new AttachmentBuilder(champion_quote, {
-    name: "guess_quote.ogg",
-  });
-
-  return { quote, champion_icon, champion_name };
+  return { champion_quote, champion_icon, champion_name };
 }
 
 export async function execute(interaction: ChatInputCommandInteraction) {
   if (!interaction.inGuild()) return;
 
-  const { quote, champion_name, champion_icon } = await getAttachments();
+  const { champion_quote, champion_name, champion_icon } =
+    await getAttachments();
 
   const surrender_button = new ButtonBuilder()
     .setCustomId("surrender")
@@ -61,104 +60,89 @@ export async function execute(interaction: ChatInputCommandInteraction) {
 
   const replyMessage = await interaction.followUp({
     embeds: [Embed_quote()],
-    files: [quote],
+    files: [champion_quote],
     components: [row_surrender],
   });
 
-  const channel = interaction.channel as TextChannel;
+  const citedChampionNames = new Set<string>();
 
-  const author_message = channel.createMessageCollector({
-    filter: (m: Message) => m.author.id === interaction.user.id,
-  });
+  function buildListEmbed(): EmbedBuilder {
+    const embed = new EmbedBuilder()
+      .setColor(0x665fd5)
+      .setTitle(":video_game: Loldle of the day")
+      .setDescription("Which champion am I ?")
+      .setFooter({ text: "Use /guess to submit." });
+
+    if (citedChampionNames.size > 0) {
+      embed.addFields({
+        name: "Champions cited :",
+        value: [...citedChampionNames].map((n) => `- ${n}`).join("\n"),
+        inline: false,
+      });
+    }
+
+    return embed;
+  }
+
+  const stopGuessCollector = startGuessCollector(
+    interaction.client,
+    interaction.user.id,
+    interaction.channelId,
+    async (championName: string) => {
+      const input = championName.toLowerCase();
+
+      const isValidChamp = champions_data.some(
+        (champ) => champ.name.toLowerCase() === input,
+      );
+
+      if (!isValidChamp || citedChampionNames.has(input)) return;
+
+      citedChampionNames.add(input);
+
+      if (input === champion_name.toLowerCase()) {
+        await replyMessage.edit({
+          embeds: [buildListEmbed()],
+          files: [champion_quote],
+          attachments: [],
+        });
+
+        const channel = interaction.channel;
+        if (channel && "send" in channel) {
+          await channel.send({
+            embeds: [Embed_quote_win(champion_name)],
+            files: [champion_icon],
+          });
+        }
+
+        stopAll();
+        await ability_execute(interaction);
+        return;
+      }
+
+      await replyMessage.edit({
+        embeds: [buildListEmbed()],
+        files: [champion_quote],
+        attachments: [],
+      });
+    },
+  );
 
   const button_collector = replyMessage.createMessageComponentCollector({
     filter: (i) =>
       i.customId === "surrender" && i.user.id === interaction.user.id,
   });
 
+  function stopAll(): void {
+    stopGuessCollector();
+    button_collector.stop();
+  }
+
   button_collector.on("collect", async (i) => {
     await i.deferUpdate();
     if (i.customId === "surrender") {
       await replyMessage.edit({ components: [] });
-      author_message.stop();
-      button_collector.stop();
+      stopAll();
       await ability_execute(interaction);
-    }
-  });
-
-  let list_champ_name: string[] = [];
-
-  author_message.on("collect", async (m: Message) => {
-    const m_champ_name: string = m.content.toLowerCase();
-
-    if (m.content.toLowerCase() === champion_name.toLowerCase()) {
-      list_champ_name.push(m_champ_name);
-
-      const embed_list = new EmbedBuilder()
-        .setColor(0x665fd5)
-        .setTitle(":video_game: Loldle of the day")
-        .setDescription("Which champion am i ?")
-        .addFields({
-          name: "List of champions cited :",
-          value: " ",
-          inline: false,
-        })
-        .setFooter({ text: "Send the champion's name to guess." });
-
-      for (const name of list_champ_name) {
-        embed_list.addFields({ name: " ", value: `- ${name}`, inline: false });
-      }
-
-      await replyMessage.edit({
-        embeds: [embed_list],
-        files: [quote],
-        attachments: [],
-      });
-
-      await m.reply({
-        embeds: [Embed_quote_win(champion_name)],
-        files: [champion_icon],
-      });
-      await m.delete().catch(() => null);
-
-      author_message.stop();
-      button_collector.stop();
-      await ability_execute(interaction);
-    } else {
-      if (
-        champions_data.some(
-          (champ) => champ.name.toLowerCase() === m_champ_name,
-        ) &&
-        !list_champ_name.includes(m_champ_name)
-      ) {
-        list_champ_name.push(m_champ_name);
-
-        const embed_list = new EmbedBuilder()
-          .setColor(0x665fd5)
-          .setTitle(":video_game: Loldle of the day")
-          .setDescription("Which champion am i ?")
-          .addFields({
-            name: "List of champions cited :",
-            value: " ",
-            inline: false,
-          })
-          .setFooter({ text: "Send the champion's name to guess." });
-
-        for (const name of list_champ_name) {
-          embed_list.addFields({
-            name: " ",
-            value: `- ${name}`,
-            inline: false,
-          });
-        }
-
-        await replyMessage.edit({
-          embeds: [embed_list],
-          files: [quote],
-          attachments: [],
-        });
-      }
-      await m.delete().catch(() => null);
     }
   });
 }
