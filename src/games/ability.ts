@@ -18,6 +18,10 @@ import {
 } from "../functions/embeds";
 import { startGuessCollector } from "../functions/guess_collector";
 import {
+  register_active_game,
+  unregister_active_game,
+} from "../functions/active_game_registry";
+import {
   register_stop_callback,
   unregister_stop_callback,
 } from "../functions/stop_game_registry";
@@ -184,12 +188,29 @@ export async function execute(interaction: ChatInputCommandInteraction) {
           ].includes(i.customId) && i.user.id === interaction.user.id,
       });
 
+      function stop_spell_phase(): void {
+        spell_collector.stop();
+        unregister_active_game(interaction.user.id, interaction.channelId);
+        unregister_stop_callback(interaction.user.id, interaction.channelId);
+      }
+
+      register_active_game(interaction.user.id, interaction.channelId);
+      register_stop_callback(
+        interaction.user.id,
+        interaction.channelId,
+        async () => {
+          await win_message.edit({ components: [] });
+          stop_spell_phase();
+          await emojis_execute(interaction);
+        },
+      );
+
       spell_collector.on("collect", async (i) => {
         await i.deferUpdate();
 
         if (i.customId === "surrender") {
           await win_message.edit({ components: [] });
-          spell_collector.stop();
+          stop_spell_phase();
           await emojis_execute(interaction);
           return;
         }
@@ -206,7 +227,7 @@ export async function execute(interaction: ChatInputCommandInteraction) {
           });
         }
 
-        spell_collector.stop();
+        stop_spell_phase();
         await emojis_execute(interaction);
       });
     },

@@ -1971,11 +1971,11 @@
     "name": "Zaahen",
     "gender": "male",
     "lane": ["top"],
-    "species": ["darkin"],
+    "species": ["Darkin"],
     "resource": "Mana",
     "attackType": ["melee"],
     "releaseDate": "2025-11-19",
-    "region": ["runeterra", "Ionia"],
+    "region": ["Runeterra", "Ionia"],
     "emojis": ["⚔️", "🌑", "🌀", "💢", "😤", "🔥"],
     "imageCount": 2
   },
