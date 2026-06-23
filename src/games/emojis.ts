@@ -11,6 +11,10 @@ import {
 } from "discord.js";
 import { Embed_emojis_win } from "../functions/embeds";
 import { startGuessCollector } from "../functions/guess_collector";
+import {
+  register_stop_callback,
+  unregister_stop_callback,
+} from "../functions/stop_game_registry";
 
 async function getAttachments() {
   const randomIndex_champ = Math.floor(Math.random() * champions_data.length);
@@ -139,7 +143,17 @@ export async function execute(interaction: ChatInputCommandInteraction) {
   function stopAll(): void {
     stopGuessCollector();
     button_collector.stop();
+    unregister_stop_callback(interaction.user.id, interaction.channelId);
   }
+
+  register_stop_callback(
+    interaction.user.id,
+    interaction.channelId,
+    async () => {
+      await replyMessage.edit({ components: [] });
+      stopAll();
+    },
+  );
 
   button_collector.on("collect", async (i) => {
     await i.deferUpdate();

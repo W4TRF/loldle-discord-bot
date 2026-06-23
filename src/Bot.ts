@@ -75,8 +75,12 @@ class Bot extends Client {
 
     if (!interaction.isChatInputCommand()) return;
 
+    const isGameCommand =
+      interaction.commandName === "guess" ||
+      interaction.commandName === "surrender";
+
     if (
-      interaction.commandName === "guess" &&
+      isGameCommand &&
       has_active_game(interaction.user.id, interaction.channelId)
     ) {
       return;

@@ -12,6 +12,20 @@ import {
 } from "discord.js";
 import { Embed_quote, Embed_quote_win } from "../functions/embeds";
 import { startGuessCollector } from "../functions/guess_collector";
+import {
+  register_stop_callback,
+  unregister_stop_callback,
+} from "../functions/stop_game_registry";
+
+interface QuoteEntry {
+  file: string;
+  quote: string;
+}
+
+function extractSpokenText(rawQuote: string): string {
+  const match = rawQuote.match(/["\u201c]([^"\u201c\u201d]+)["\u201d]/);
+  return (match ? match[1] : rawQuote).trim();
+}
 
 async function getAttachments() {
   const randomIndex_champ = Math.floor(Math.random() * champions_data.length);
@@ -31,22 +45,29 @@ async function getAttachments() {
     __dirname,
     `../data/champion_voice_en/${file_name}`,
   );
-  const files = fs
-    .readdirSync(champFolder)
-    .filter((f) => f.endsWith(".mp3") || f.endsWith(".ogg"));
-  const randomFile = files[Math.floor(Math.random() * files.length)];
+
+  const quotesPath = path.join(champFolder, "quotes.json");
+  const quotes: QuoteEntry[] = JSON.parse(fs.readFileSync(quotesPath, "utf-8"));
+
+  const randomEntry = quotes[Math.floor(Math.random() * quotes.length)];
+
   const champion_quote = new AttachmentBuilder(
-    path.join(champFolder, randomFile),
+    path.join(champFolder, randomEntry.file),
     { name: "guess_quote.ogg" },
   );
 
-  return { champion_quote, champion_icon, champion_name };
+  return {
+    champion_quote,
+    champion_icon,
+    champion_name,
+    champion_quote_text: extractSpokenText(randomEntry.quote),
+  };
 }
 
 export async function execute(interaction: ChatInputCommandInteraction) {
   if (!interaction.inGuild()) return;
 
-  const { champion_quote, champion_name, champion_icon } =
+  const { champion_quote, champion_name, champion_icon, champion_quote_text } =
     await getAttachments();
 
   const surrender_button = new ButtonBuilder()
@@ -59,7 +80,7 @@ export async function execute(interaction: ChatInputCommandInteraction) {
   );
 
   const replyMessage = await interaction.followUp({
-    embeds: [Embed_quote()],
+    embeds: [Embed_quote(champion_quote_text)],
     files: [champion_quote],
     components: [row_surrender],
   });
@@ -71,6 +92,11 @@ export async function execute(interaction: ChatInputCommandInteraction) {
       .setColor(0x665fd5)
       .setTitle(":video_game: Loldle of the day")
       .setDescription("Which champion am I ?")
+      .addFields({
+        name: ":speech_balloon: Quote",
+        value: `"${champion_quote_text}"`,
+        inline: false,
+      })
       .setFooter({ text: "Use /guess to submit." });
 
     if (citedChampionNames.size > 0) {
@@ -135,7 +161,17 @@ export async function execute(interaction: ChatInputCommandInteraction) {
   function stopAll(): void {
     stopGuessCollector();
     button_collector.stop();
+    unregister_stop_callback(interaction.user.id, interaction.channelId);
   }
+
+  register_stop_callback(
+    interaction.user.id,
+    interaction.channelId,
+    async () => {
+      await replyMessage.edit({ components: [] });
+      stopAll();
+    },
+  );
 
   button_collector.on("collect", async (i) => {
     await i.deferUpdate();

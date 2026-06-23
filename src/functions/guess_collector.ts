@@ -1,9 +1,9 @@
 import { Client, Events, Interaction, MessageFlags } from "discord.js";
-import type { ChatInputCommandInteraction } from "discord.js";
 import {
   register_active_game,
   unregister_active_game,
 } from "./active_game_registry";
+import { trigger_stop } from "./stop_game_registry";
 
 export function startGuessCollector(
   client: Client,
@@ -15,9 +15,20 @@ export function startGuessCollector(
 
   async function interactionListener(interaction: Interaction): Promise<void> {
     if (!interaction.isChatInputCommand()) return;
-    if (interaction.commandName !== "guess") return;
     if (interaction.user.id !== userId) return;
     if (interaction.channelId !== channelId) return;
+
+    if (interaction.commandName === "surrender") {
+      try {
+        await interaction.deferReply({ flags: MessageFlags.Ephemeral });
+        await interaction.deleteReply();
+      } catch {}
+
+      trigger_stop(userId, channelId);
+      return;
+    }
+
+    if (interaction.commandName !== "guess") return;
 
     const championName = interaction.options.getString("champion", true);
 

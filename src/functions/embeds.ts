@@ -42,11 +42,16 @@ export function Embed_emojis_win(champion_name: string) {
     .setFooter({ text: "Loldle - Great job!" });
 }
 
-export function Embed_quote() {
+export function Embed_quote(quote: string) {
   return new EmbedBuilder()
     .setColor(0x665fd5)
     .setTitle(":video_game: Loldle of the day")
     .setDescription("Which champion am i ?")
+    .addFields({
+      name: ":speech_balloon: Quote",
+      value: `"${quote}"`,
+      inline: false,
+    })
     .setFooter({ text: "Use /guess to submit your answer." });
 }
 

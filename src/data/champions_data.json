@@ -324,7 +324,7 @@
     "imageCount": 16
   },
   {
-    "name": "Dr. Mundo",
+    "name": "Dr Mundo",
     "gender": "male",
     "lane": ["top"],
     "species": ["Human", "Chemically Altered"],
@@ -1052,7 +1052,7 @@
     "attackType": ["melee"],
     "releaseDate": "2023-07-19",
     "region": ["Shurima"],
-    "emojis": ["🐕", "🌵", "🔪", "🏺", "💀", "🐾"],
+    "emojis": ["🐕‍🦺", "👨‍👨‍👦", "🔪", "👿"],
     "imageCount": 5
   },
   {
@@ -1604,7 +1604,7 @@
     "attackType": ["ranged"],
     "releaseDate": "2016-05-18",
     "region": ["Shurima"],
-    "emojis": ["🪨", "🌊", "🏜️", "💛", "🌍", "⛏️"],
+    "emojis": ["🏄🏻‍♀️ ", "🧗🏻‍♀️", "🪨"],
     "imageCount": 7
   },
   {
@@ -1796,7 +1796,7 @@
     "attackType": ["ranged"],
     "releaseDate": "2021-09-23",
     "region": ["Shadow Isles", "Bandle City"],
-    "emojis": ["👁️‍🗨️", "😒", "👩‍🎤", "👥"],
+    "emojis": ["🗨️", "😒", "👩‍🎤", "👥"],
     "imageCount": 5
   },
   {
