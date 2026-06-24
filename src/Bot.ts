@@ -5,6 +5,7 @@ import {
   Events,
   Collection,
   SlashCommandBuilder,
+  MessageFlags,
 } from "discord.js";
 import type {
   ClientOptions,
@@ -79,10 +80,15 @@ class Bot extends Client {
       interaction.commandName === "guess" ||
       interaction.commandName === "surrender";
 
-    if (
-      isGameCommand &&
-      has_active_game(interaction.user.id, interaction.channelId)
-    ) {
+    if (isGameCommand) {
+      if (has_active_game(interaction.user.id, interaction.channelId)) {
+        return;
+      }
+
+      await interaction.reply({
+        content: "No active game. Use `/loldle` to start one!",
+        flags: MessageFlags.Ephemeral,
+      });
       return;
     }
 

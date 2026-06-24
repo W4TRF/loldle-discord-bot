@@ -138,6 +138,8 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     return embed;
   }
 
+  let spell_phase_active = false;
+
   const stopGuessCollector = startGuessCollector(
     interaction.client,
     interaction.user.id,
@@ -176,6 +178,8 @@ export async function execute(interaction: ChatInputCommandInteraction) {
         components: [row_spells, row_surrender],
       });
 
+      spell_phase_active = true;
+
       const spell_collector = win_message.createMessageComponentCollector({
         filter: (i) =>
           [
@@ -189,6 +193,7 @@ export async function execute(interaction: ChatInputCommandInteraction) {
       });
 
       function stop_spell_phase(): void {
+        spell_phase_active = false;
         spell_collector.stop();
         unregister_active_game(interaction.user.id, interaction.channelId);
         unregister_stop_callback(interaction.user.id, interaction.channelId);
@@ -248,6 +253,7 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     interaction.user.id,
     interaction.channelId,
     async () => {
+      if (spell_phase_active) return;
       await replyMessage.edit({ components: [] });
       stopAll();
     },

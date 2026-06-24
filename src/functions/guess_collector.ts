@@ -5,6 +5,8 @@ import {
 } from "./active_game_registry";
 import { trigger_stop } from "./stop_game_registry";
 
+const GAME_TIMEOUT_MS = 10 * 60 * 1000;
+
 export function startGuessCollector(
   client: Client,
   userId: string,
@@ -42,7 +44,12 @@ export function startGuessCollector(
 
   client.on(Events.InteractionCreate, interactionListener);
 
+  const time_out_handle = setTimeout(() => {
+    trigger_stop(userId, channelId);
+  }, GAME_TIMEOUT_MS);
+
   function stopGuessCollector(): void {
+    clearTimeout(time_out_handle);
     client.off(Events.InteractionCreate, interactionListener);
     unregister_active_game(userId, channelId);
   }
