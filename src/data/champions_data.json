@@ -69,7 +69,7 @@
     "releaseDate": "2024-11-06",
     "region": ["Piltover", "Noxus"],
     "emojis": ["🐆", "⚡", "👊", "🗡️", "💃", "🔥"],
-    "imageCount": 2
+    "imageCount": 3
   },
   {
     "name": "Amumu",
@@ -441,7 +441,7 @@
     "releaseDate": "2010-08-10",
     "region": ["Demacia"],
     "emojis": ["🗿", "🤾🏻", "🆘", "⚖️", "💪🏼"],
-    "imageCount": 11
+    "imageCount": 12
   },
   {
     "name": "Gangplank",
@@ -1017,7 +1017,7 @@
     "releaseDate": "2010-09-08",
     "region": ["Bilgewater"],
     "emojis": ["🔫", "💋", "❤️", "🏴‍☠️", "💃", "🍷"],
-    "imageCount": 23
+    "imageCount": 24
   },
   {
     "name": "Mordekaiser",
@@ -1413,7 +1413,7 @@
     "releaseDate": "2020-10-29",
     "region": ["Piltover", "Zaun"],
     "emojis": ["🎤", "👩🏼‍🦰", "🎶"],
-    "imageCount": 12
+    "imageCount": 13
   },
   {
     "name": "Sett",
@@ -1917,7 +1917,7 @@
     "releaseDate": "2010-07-13",
     "region": ["Demacia", "Ionia", "Noxus"],
     "emojis": ["🏆", "🗡️", "💛", "🐉", "💪", "🌟"],
-    "imageCount": 12
+    "imageCount": 13
   },
   {
     "name": "Yasuo",
@@ -1952,8 +1952,20 @@
     "attackType": ["melee"],
     "releaseDate": "2011-06-22",
     "region": ["Shadow Isles"],
-    "emojis": ["⚰️", "💀", "🪦", "👻", "⛏️", "🌑"],
+    "emojis": ["⚰️", "💀", "🪦", "👻", "⛏️"],
     "imageCount": 10
+  },
+  {
+    "name": "Yunara",
+    "gender": "female",
+    "lane": ["bottom"],
+    "species": ["Human"],
+    "resource": "Mana",
+    "attackType": ["ranged"],
+    "releaseDate": "2025-07-16",
+    "region": ["Ionia"],
+    "emojis": ["⛩️", "🙏", "🏹"],
+    "imageCount": 3
   },
   {
     "name": "Yuumi",
@@ -1964,7 +1976,7 @@
     "attackType": ["ranged"],
     "releaseDate": "2019-05-14",
     "region": ["Bandle City"],
-    "emojis": ["🐱", "📚", "✨", "💛", "🌀", "🎀"],
+    "emojis": ["🐱", "📚", "✨", "🎀"],
     "imageCount": 11
   },
   {
@@ -1988,7 +2000,7 @@
     "attackType": ["melee"],
     "releaseDate": "2013-03-29",
     "region": ["Zaun"],
-    "emojis": ["🟢", "💚", "😊", "⚗️", "🧪", "💦"],
+    "emojis": ["🟢", "⚗️", "🧪", "💦"],
     "imageCount": 8
   },
   {
@@ -2012,7 +2024,7 @@
     "attackType": ["ranged"],
     "releaseDate": "2022-01-20",
     "region": ["Zaun"],
-    "emojis": ["⚡", "🔫", "💛", "🌀", "💥", "🏃"],
+    "emojis": ["⚡", "🔫", "🏃"],
     "imageCount": 7
   },
   {
@@ -2036,7 +2048,7 @@
     "attackType": ["ranged"],
     "releaseDate": "2009-04-18",
     "region": ["Runeterra", "Icathia", "Shurima"],
-    "emojis": ["⏰", "🌀", "💙", "👴", "🔮", "🕰️"],
+    "emojis": ["⏰", "🌀", "👴", "🕰️"],
     "imageCount": 9
   },
   {
@@ -2048,7 +2060,7 @@
     "attackType": ["ranged"],
     "releaseDate": "2017-11-21",
     "region": ["Targon"],
-    "emojis": ["💤", "🫧", "🚀", "👧🏻"],
+    "emojis": ["💤", "🫧", "👧🏻"],
     "imageCount": 10
   },
   {
@@ -2060,7 +2072,7 @@
     "attackType": ["ranged"],
     "releaseDate": "2012-07-24",
     "region": ["Ixtal"],
-    "emojis": ["🌺", "🌿", "🌹", "💀", "🌱", "🔮"],
+    "emojis": ["🌺", "🌿", "🌹", "🌱"],
     "imageCount": 13
   }
 ]
