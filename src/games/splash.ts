@@ -111,7 +111,7 @@ export async function execute(interaction: ChatInputCommandInteraction) {
   const { image_path, centerX, centerY, champion_name, champion_icon } =
     await getAttachments();
 
-  let error_count = 0;
+  let wrong_guess_count = 0;
 
   const initial_buffer = await buildSplash(image_path, 0, centerX, centerY);
   const champion_splash = new AttachmentBuilder(initial_buffer, {
@@ -180,11 +180,11 @@ export async function execute(interaction: ChatInputCommandInteraction) {
         return;
       }
 
-      error_count = Math.min(error_count + 1, maximum_attempts);
+      wrong_guess_count = Math.min(wrong_guess_count + 1, maximum_attempts);
 
       const newBuffer = await buildSplash(
         image_path,
-        error_count,
+        wrong_guess_count,
         centerX,
         centerY,
       );
@@ -215,16 +215,22 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     interaction.user.id,
     interaction.channelId,
     async () => {
-      await replyMessage.edit({ components: [] });
-      stopAll();
+      try {
+        await replyMessage.edit({ components: [] });
+      } finally {
+        stopAll();
+      }
     },
   );
 
   button_collector.on("collect", async (i) => {
     await i.deferUpdate();
     if (i.customId === "surrender") {
-      await replyMessage.edit({ components: [] });
-      stopAll();
+      try {
+        await replyMessage.edit({ components: [] });
+      } finally {
+        stopAll();
+      }
     }
   });
 }

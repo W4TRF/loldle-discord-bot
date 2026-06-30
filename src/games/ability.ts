@@ -170,15 +170,13 @@ export async function execute(interaction: ChatInputCommandInteraction) {
         attachments: [],
       });
 
-      stopAll();
+      spell_phase_active = true;
 
       const win_message = await interaction.followUp({
         embeds: [Embed_ability_win(champion_name)],
         files: [champion_icon],
         components: [row_spells, row_surrender],
       });
-
-      spell_phase_active = true;
 
       const spell_collector = win_message.createMessageComponentCollector({
         filter: (i) =>
@@ -204,18 +202,26 @@ export async function execute(interaction: ChatInputCommandInteraction) {
         interaction.user.id,
         interaction.channelId,
         async () => {
-          await win_message.edit({ components: [] });
-          stop_spell_phase();
+          try {
+            await win_message.edit({ components: [] });
+          } finally {
+            stop_spell_phase();
+          }
           await emojis_execute(interaction);
         },
       );
+
+      stopAll();
 
       spell_collector.on("collect", async (i) => {
         await i.deferUpdate();
 
         if (i.customId === "surrender") {
-          await win_message.edit({ components: [] });
-          stop_spell_phase();
+          try {
+            await win_message.edit({ components: [] });
+          } finally {
+            stop_spell_phase();
+          }
           await emojis_execute(interaction);
           return;
         }
@@ -254,16 +260,22 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     interaction.channelId,
     async () => {
       if (spell_phase_active) return;
-      await replyMessage.edit({ components: [] });
-      stopAll();
+      try {
+        await replyMessage.edit({ components: [] });
+      } finally {
+        stopAll();
+      }
     },
   );
 
   button_collector.on("collect", async (i) => {
     await i.deferUpdate();
     if (i.customId === "surrender") {
-      await replyMessage.edit({ components: [] });
-      stopAll();
+      try {
+        await replyMessage.edit({ components: [] });
+      } finally {
+        stopAll();
+      }
       await emojis_execute(interaction);
     }
   });

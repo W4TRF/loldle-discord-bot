@@ -30,9 +30,7 @@ async function getAttachments() {
     { name: "champion_icon.png" },
   );
 
-  const champions_emojis: string[] = Array.isArray(champion_info.emojis)
-    ? [...champion_info.emojis]
-    : [...champion_info.emojis];
+  const champions_emojis: string[] = [...champion_info.emojis];
 
   return { champions_emojis, champion_icon, champion_name };
 }
@@ -150,16 +148,22 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     interaction.user.id,
     interaction.channelId,
     async () => {
-      await replyMessage.edit({ components: [] });
-      stopAll();
+      try {
+        await replyMessage.edit({ components: [] });
+      } finally {
+        stopAll();
+      }
     },
   );
 
   button_collector.on("collect", async (i) => {
     await i.deferUpdate();
     if (i.customId === "surrender") {
-      await replyMessage.edit({ components: [] });
-      stopAll();
+      try {
+        await replyMessage.edit({ components: [] });
+      } finally {
+        stopAll();
+      }
       await splash_execute(interaction);
     }
   });

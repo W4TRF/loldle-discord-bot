@@ -1,11 +1,5 @@
-import {
-  SlashCommandBuilder,
-  ChatInputCommandInteraction,
-  AutocompleteInteraction,
-  MessageFlags,
-} from "discord.js";
+import { SlashCommandBuilder, AutocompleteInteraction } from "discord.js";
 import champions_data from "../data/champions_data.json";
-import { has_active_game } from "../functions/active_game_registry";
 
 export const command = new SlashCommandBuilder()
   .setName("guess")
@@ -34,20 +28,5 @@ export async function autocomplete(
     await interaction.respond(suggestions);
   } catch {
     await interaction.respond([]).catch(() => null);
-  }
-}
-
-export async function execute(
-  interaction: ChatInputCommandInteraction,
-): Promise<void> {
-  const userId = interaction.user.id;
-  const channelId = interaction.channelId;
-
-  if (!has_active_game(userId, channelId)) {
-    await interaction.reply({
-      content: "No active game. Use `/loldle` to start one!",
-      flags: MessageFlags.Ephemeral,
-    });
-    return;
   }
 }

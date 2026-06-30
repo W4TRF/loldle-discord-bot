@@ -212,7 +212,7 @@
     "attackType": ["ranged"],
     "releaseDate": "2011-04-12",
     "region": ["Freljord", "Runeterra"],
-    "emojis": ["🔥", "💀", "👁️", "🌋", "😈", "⚡"],
+    "emojis": ["🔥 ", "🎃", "☄️"],
     "imageCount": 14
   },
   {
@@ -1436,7 +1436,7 @@
     "attackType": ["melee"],
     "releaseDate": "2009-10-10",
     "region": ["Runeterra"],
-    "emojis": ["🃏", "🔪", "🎭", "🤡"],
+    "emojis": ["🪆", "🔪", " 🔙", "🤡"],
     "imageCount": 17
   },
   {

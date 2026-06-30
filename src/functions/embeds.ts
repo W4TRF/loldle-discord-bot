@@ -1,6 +1,6 @@
 import { EmbedBuilder } from "discord.js";
 
-export function Embed_classic_win(champion_name: string) {
+export function Embed_win(champion_name: string) {
   return new EmbedBuilder()
     .setColor(0x57f287)
     .setTitle("GG WP !!")
@@ -14,39 +14,16 @@ export function Embed_classic_win(champion_name: string) {
     .setFooter({ text: "Loldle - Great job!" });
 }
 
-export function Embed_splash_win(champion_name: string) {
-  return new EmbedBuilder()
-    .setColor(0x57f287)
-    .setTitle("GG WP !!")
-    .setDescription(`You guessed ${champion_name} !:tada:`)
-    .addFields({
-      name: " ",
-      value: "Congratulations for guessing it right!",
-      inline: false,
-    })
-    .setThumbnail("attachment://champion_icon.png")
-    .setFooter({ text: "Loldle - Great job!" });
-}
-
-export function Embed_emojis_win(champion_name: string) {
-  return new EmbedBuilder()
-    .setColor(0x57f287)
-    .setTitle("GG WP !!")
-    .setDescription(`You guessed ${champion_name} !:tada:`)
-    .addFields({
-      name: " ",
-      value: "Congratulations for guessing it right!",
-      inline: false,
-    })
-    .setThumbnail("attachment://champion_icon.png")
-    .setFooter({ text: "Loldle - Great job!" });
-}
+export const Embed_classic_win = Embed_win;
+export const Embed_splash_win = Embed_win;
+export const Embed_emojis_win = Embed_win;
+export const Embed_quote_win = Embed_win;
 
 export function Embed_quote(quote: string) {
   return new EmbedBuilder()
     .setColor(0x665fd5)
     .setTitle(":video_game: Loldle of the day")
-    .setDescription("Which champion am i ?")
+    .setDescription("Which champion am I ?")
     .addFields({
       name: ":speech_balloon: Quote",
       value: `"${quote}"`,
@@ -55,25 +32,11 @@ export function Embed_quote(quote: string) {
     .setFooter({ text: "Use /guess to submit your answer." });
 }
 
-export function Embed_quote_win(champion_name: string) {
-  return new EmbedBuilder()
-    .setColor(0x57f287)
-    .setTitle("GG WP !!")
-    .setDescription(`You guessed ${champion_name} !:tada:`)
-    .addFields({
-      name: " ",
-      value: "Congratulations for guessing it right!",
-      inline: false,
-    })
-    .setThumbnail("attachment://champion_icon.png")
-    .setFooter({ text: "Loldle - Great job!" });
-}
-
 export function Embed_ability() {
   return new EmbedBuilder()
     .setColor(0x665fd5)
     .setTitle(":video_game: Loldle of the day")
-    .setDescription("Which champion am i ?")
+    .setDescription("Which champion am I ?")
     .setThumbnail("attachment://guess_spell.png")
     .setFooter({ text: "Use /guess to submit your answer." });
 }

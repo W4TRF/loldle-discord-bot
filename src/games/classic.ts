@@ -17,6 +17,10 @@ import {
 import { Embed_classic_win } from "../functions/embeds";
 import { startGuessCollector } from "../functions/guess_collector";
 import {
+  register_active_game,
+  has_active_game,
+} from "../functions/active_game_registry";
+import {
   register_stop_callback,
   unregister_stop_callback,
 } from "../functions/stop_game_registry";
@@ -53,7 +57,7 @@ function compareYear(guessDate: string, answerDate: string): CellStatus {
   const guess = extractYear(guessDate);
   const answer = extractYear(answerDate);
   if (guess === answer) return "correct";
-  if (Math.abs(guess - answer) <= 3) return "partial";
+  if (Math.abs(guess - answer) <= 1) return "partial";
   return "wrong";
 }
 
@@ -83,6 +87,16 @@ function buildEmbed(has_results: boolean): EmbedBuilder {
 export async function execute(interaction: ChatInputCommandInteraction) {
   if (!interaction.inGuild()) return;
 
+  if (has_active_game(interaction.user.id, interaction.channelId)) {
+    await interaction.reply({
+      content:
+        "A game is already in progress! Use `/surrender` to end it first.",
+      flags: 64,
+    });
+    return;
+  }
+  register_active_game(interaction.user.id, interaction.channelId);
+
   const random_champion_index = Math.floor(
     Math.random() * champions_data.length,
   );
@@ -99,12 +113,14 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     surrender_button,
   );
 
-  await interaction.reply({
+  const { resource } = await interaction.reply({
     embeds: [buildEmbed(false)],
     components: [row_surrender],
+    withResponse: true,
   });
 
-  const replyMessage = await interaction.fetchReply();
+  const replyMessage = resource?.message;
+  if (!replyMessage) return;
 
   const guesses: ClassicGuess[] = [];
   const citedChampionNames = new Set<string>();
@@ -212,16 +228,22 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     interaction.user.id,
     interaction.channelId,
     async () => {
-      await replyMessage.edit({ components: [] });
-      stopAll();
+      try {
+        await replyMessage.edit({ components: [] });
+      } finally {
+        stopAll();
+      }
     },
   );
 
   button_collector.on("collect", async (button_interaction) => {
     await button_interaction.deferUpdate();
     if (button_interaction.customId === "surrender") {
-      await replyMessage.edit({ components: [] });
-      stopAll();
+      try {
+        await replyMessage.edit({ components: [] });
+      } finally {
+        stopAll();
+      }
       await quote_execute(interaction);
     }
   });

@@ -26,7 +26,7 @@ export function startGuessCollector(
         await interaction.deleteReply();
       } catch {}
 
-      trigger_stop(userId, channelId);
+      await trigger_stop(userId, channelId);
       return;
     }
 
@@ -44,8 +44,8 @@ export function startGuessCollector(
 
   client.on(Events.InteractionCreate, interactionListener);
 
-  const time_out_handle = setTimeout(() => {
-    trigger_stop(userId, channelId);
+  const time_out_handle = setTimeout(async () => {
+    await trigger_stop(userId, channelId);
   }, GAME_TIMEOUT_MS);
 
   function stopGuessCollector(): void {

@@ -195,10 +195,12 @@ export async function execute(interaction: ChatInputCommandInteraction) {
         .setDisabled(true),
     );
 
-    await interaction.editReply({
-      components: [
-        new ActionRowBuilder<ButtonBuilder>().addComponents(disabledNav),
-      ],
-    });
+    try {
+      await interaction.editReply({
+        components: [
+          new ActionRowBuilder<ButtonBuilder>().addComponents(disabledNav),
+        ],
+      });
+    } catch {}
   });
 }

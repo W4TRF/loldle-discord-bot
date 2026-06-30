@@ -23,7 +23,7 @@ dotenv.config();
 
 type CommandModule = {
   command: SlashCommandBuilder;
-  execute: (interaction: ChatInputCommandInteraction) => Promise<void>;
+  execute?: (interaction: ChatInputCommandInteraction) => Promise<void>;
   autocomplete?: (interaction: AutocompleteInteraction) => Promise<void>;
 };
 
@@ -101,6 +101,13 @@ class Bot extends Client {
       return;
     }
 
+    if (!command.execute) {
+      console.error(
+        `Command "${interaction.commandName}" has no execute handler.`,
+      );
+      return;
+    }
+
     try {
       await command.execute(interaction as ChatInputCommandInteraction);
     } catch (error) {
@@ -109,12 +116,12 @@ class Bot extends Client {
       if (typedInteraction.replied || typedInteraction.deferred) {
         await typedInteraction.followUp({
           content: "There was an error while executing this command!",
-          flags: 64,
+          flags: MessageFlags.Ephemeral,
         });
       } else {
         await typedInteraction.reply({
           content: "There was an error while executing this command!",
-          flags: 64,
+          flags: MessageFlags.Ephemeral,
         });
       }
     }

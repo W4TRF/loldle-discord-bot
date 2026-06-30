@@ -47,7 +47,15 @@ async function getAttachments() {
   );
 
   const quotesPath = path.join(champFolder, "quotes.json");
-  const quotes: QuoteEntry[] = JSON.parse(fs.readFileSync(quotesPath, "utf-8"));
+
+  let quotes: QuoteEntry[];
+  try {
+    quotes = JSON.parse(fs.readFileSync(quotesPath, "utf-8"));
+  } catch (err) {
+    throw new Error(
+      `Failed to load quotes for champion "${champion_name}" (${quotesPath}): ${err}`,
+    );
+  }
 
   const randomEntry = quotes[Math.floor(Math.random() * quotes.length)];
 
@@ -168,16 +176,22 @@ export async function execute(interaction: ChatInputCommandInteraction) {
     interaction.user.id,
     interaction.channelId,
     async () => {
-      await replyMessage.edit({ components: [] });
-      stopAll();
+      try {
+        await replyMessage.edit({ components: [] });
+      } finally {
+        stopAll();
+      }
     },
   );
 
   button_collector.on("collect", async (i) => {
     await i.deferUpdate();
     if (i.customId === "surrender") {
-      await replyMessage.edit({ components: [] });
-      stopAll();
+      try {
+        await replyMessage.edit({ components: [] });
+      } finally {
+        stopAll();
+      }
       await ability_execute(interaction);
     }
   });
