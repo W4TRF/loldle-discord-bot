@@ -28,13 +28,13 @@
     "canvas": "^3.2.3",
     "discord.js": "^14.26.4",
     "dotenv": "^17.4.2",
-    "sharp": "^0.34.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.13",
     "@types/node": "^25.6.2",
     "@types/sharp": "^0.31.1",
-    "nodemon": "^3.1.14",
+    "nodemon": "3.1.11",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3"
   }
