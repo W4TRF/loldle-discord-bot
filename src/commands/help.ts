@@ -77,9 +77,9 @@ function buildEmbed(page: HelpPage, avatarUrl?: string) {
         .addFields({
           name: "Gameplay",
           value:
-            "/loldle • Start a new game\n" +
+            "/loldle • Play today's champions, all modes in a row or one of your choice\n" +
             "/guess • Submit a champion guess\n" +
-            "/surrender • End the current game",
+            "/surrender • Give up the current mode and reveal its champion",
           inline: false,
         })
         .setFooter({ text: "Page 2 of 5" });
@@ -88,22 +88,24 @@ function buildEmbed(page: HelpPage, avatarUrl?: string) {
       return builder
         .setTitle("How to Play")
         .setDescription(
-          "Start a game, guess champion names, and use surrender if needed.",
+          "Every player gets the same champions, and they change every day. Only you can see your guesses.",
         )
         .addFields(
           {
             name: "1. Begin",
-            value: "Use /loldle to start a new round.",
+            value:
+              "Use /loldle. Classic, Quote, Ability, Emoji and Splash follow each other.",
             inline: true,
           },
           {
             name: "2. Guess",
-            value: "Type the champion name exactly.",
+            value:
+              "Use /guess and pick a name in the list. In Classic, clues unlock after 6, 12 and 18 tries. In Quote, the voice line unlocks after 6 wrong guesses.",
             inline: true,
           },
           {
             name: "3. Skip",
-            value: "Use /surrender to end the current game.",
+            value: "Use /surrender to see the answer. It ends your streak.",
             inline: true,
           },
         )
@@ -131,6 +133,11 @@ function buildEmbed(page: HelpPage, avatarUrl?: string) {
       return builder
         .setTitle("Support")
         .setDescription("Use the buttons below for support and website access.")
+        .addFields({
+          name: "Credits",
+          value:
+            "Pictures: Riot Games. Quotes: [League of Legends Wiki](https://wiki.leagueoflegends.com), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).",
+        })
         .setFooter({ text: "Page 5 of 5" });
 
     default:

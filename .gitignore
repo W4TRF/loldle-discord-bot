@@ -151,3 +151,8 @@ dist/
 /src/data/champion_splashart/
 /src/data/champion_spells/
 /src/data/champion_icon/
+/src/tests/
+/src/scripts/
+*.sqlite
+*.sqlite-*
+*.db

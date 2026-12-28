@@ -21,7 +21,7 @@
     "releaseDate": "2011-12-14",
     "region": ["Ionia"],
     "emojis": ["🦊", "✨", "💜", "🌸", "💋", "🔮"],
-    "imageCount": 22
+    "imageCount": 23
   },
   {
     "name": "Akali",
@@ -33,7 +33,7 @@
     "releaseDate": "2010-05-11",
     "region": ["Ionia"],
     "emojis": ["😶‍🌫️", "🥷🏻", "🙎🏼‍♀️", "🔪"],
-    "imageCount": 22
+    "imageCount": 24
   },
   {
     "name": "Akshan",
@@ -57,7 +57,7 @@
     "releaseDate": "2009-02-21",
     "region": ["Runeterra"],
     "emojis": ["🔔", "⛓️", "👊", "🐄"],
-    "imageCount": 16
+    "imageCount": 17
   },
   {
     "name": "Ambessa",
@@ -69,7 +69,7 @@
     "releaseDate": "2024-11-06",
     "region": ["Piltover", "Noxus"],
     "emojis": ["🐆", "⚡", "👊", "🗡️", "💃", "🔥"],
-    "imageCount": 3
+    "imageCount": 4
   },
   {
     "name": "Amumu",
@@ -93,7 +93,7 @@
     "releaseDate": "2009-07-10",
     "region": ["Freljord"],
     "emojis": ["❄️", "🚧", "🥚"],
-    "imageCount": 13
+    "imageCount": 14
   },
   {
     "name": "Annie",
@@ -105,7 +105,7 @@
     "releaseDate": "2009-02-21",
     "region": ["Noxus", "Runeterra"],
     "emojis": ["🔥", "🧸", "👧", "🐻‍❄️"],
-    "imageCount": 19
+    "imageCount": 20
   },
   {
     "name": "Aphelios",
@@ -117,7 +117,7 @@
     "releaseDate": "2019-12-11",
     "region": ["Targon"],
     "emojis": ["🌙", "🔫", "👁️", "💙", "🔕", "🌿"],
-    "imageCount": 7
+    "imageCount": 8
   },
   {
     "name": "Ashe",
@@ -189,7 +189,7 @@
     "releaseDate": "2022-06-09",
     "region": ["Void"],
     "emojis": ["🦋", "👁️", "💜", "🌀", "😈", "🕷️"],
-    "imageCount": 4
+    "imageCount": 5
   },
   {
     "name": "Blitzcrank",
@@ -201,7 +201,7 @@
     "releaseDate": "2009-09-02",
     "region": ["Zaun"],
     "emojis": ["🤖", "⚡", "✊", "🔧"],
-    "imageCount": 17
+    "imageCount": 19
   },
   {
     "name": "Brand",
@@ -321,7 +321,7 @@
     "releaseDate": "2012-08-07",
     "region": ["Targon"],
     "emojis": ["🌙", "👩🏻‍🦳", "💫"],
-    "imageCount": 16
+    "imageCount": 17
   },
   {
     "name": "Dr Mundo",
@@ -357,7 +357,7 @@
     "releaseDate": "2015-05-29",
     "region": ["Zaun"],
     "emojis": ["⏱️", "🔙", "🙎🏿‍♂️"],
-    "imageCount": 13
+    "imageCount": 14
   },
   {
     "name": "Elise",
@@ -381,7 +381,7 @@
     "releaseDate": "2009-05-01",
     "region": ["Runeterra"],
     "emojis": ["🫦", "💜", "🫥", "💃🏼"],
-    "imageCount": 17
+    "imageCount": 19
   },
   {
     "name": "Ezreal",
@@ -393,7 +393,7 @@
     "releaseDate": "2010-03-16",
     "region": ["Piltover"],
     "emojis": ["🔮", "💛", "🏹", "🗺️", "😏", "⚡"],
-    "imageCount": 22
+    "imageCount": 23
   },
   {
     "name": "Fiddlesticks",
@@ -513,7 +513,7 @@
     "releaseDate": "2021-04-15",
     "region": ["Shadow Isles", "Camavor"],
     "emojis": ["👧🏻", "🪡", "👗", "✂️"],
-    "imageCount": 6
+    "imageCount": 7
   },
   {
     "name": "Hecarim",
@@ -597,7 +597,7 @@
     "releaseDate": "2009-09-02",
     "region": ["Zaun", "Shurima"],
     "emojis": ["🌪️", "💁🏻‍♀️", "🛡️"],
-    "imageCount": 17
+    "imageCount": 18
   },
   {
     "name": "Jarvan IV",
@@ -620,8 +620,8 @@
     "attackType": ["melee"],
     "releaseDate": "2009-02-21",
     "region": ["Runeterra", "Icathia", "Shurima"],
-    "emojis": ["🪣", "💪", "😤", "🔴", "🏆", "🌟"],
-    "imageCount": 17
+    "emojis": ["🚁", "🏒 ", "🤺"],
+    "imageCount": 18
   },
   {
     "name": "Jayce",
@@ -644,7 +644,7 @@
     "attackType": ["ranged"],
     "releaseDate": "2016-02-01",
     "region": ["Ionia"],
-    "emojis": ["🎭", "🌺", "🔫", "💀", "🎨", "🌸"],
+    "emojis": ["4️⃣ ", "🎭 ", "🪷 ", "🔫"],
     "imageCount": 14
   },
   {
@@ -657,7 +657,7 @@
     "releaseDate": "2013-10-10",
     "region": ["Zaun"],
     "emojis": ["💥", "🔫", "😜", "💙", "🚀", "🌀"],
-    "imageCount": 15
+    "imageCount": 16
   },
   {
     "name": "K'Sante",
@@ -669,7 +669,7 @@
     "releaseDate": "2022-11-02",
     "region": ["Shurima"],
     "emojis": ["🛡️", "🌊", "💪", "🦁", "🏺", "⚔️"],
-    "imageCount": 4
+    "imageCount": 5
   },
   {
     "name": "Kai'Sa",
@@ -681,7 +681,7 @@
     "releaseDate": "2018-03-07",
     "region": ["Shurima", "Void"],
     "emojis": ["🦋", "💜", "👾", "⚡", "🌀", "🕶️"],
-    "imageCount": 16
+    "imageCount": 17
   },
   {
     "name": "Kalista",
@@ -753,7 +753,7 @@
     "releaseDate": "2009-02-21",
     "region": ["Demacia", "Targon"],
     "emojis": ["👼🏻", "🗡️", "🙎🏻‍♀️", "🔥"],
-    "imageCount": 18
+    "imageCount": 19
   },
   {
     "name": "Kayn",
@@ -765,7 +765,7 @@
     "releaseDate": "2017-07-12",
     "region": ["Ionia", "Runeterra", "Noxus", "Shurima"],
     "emojis": ["😈", "🔴", "🔵", "⛏️"],
-    "imageCount": 8
+    "imageCount": 9
   },
   {
     "name": "Kennen",
@@ -825,7 +825,7 @@
     "releaseDate": "2010-06-24",
     "region": ["Void"],
     "emojis": ["🤮", "☠️", "💥", "🦠", "🐛"],
-    "imageCount": 16
+    "imageCount": 17
   },
   {
     "name": "LeBlanc",
@@ -921,7 +921,7 @@
     "releaseDate": "2012-03-20",
     "region": ["Bandle City"],
     "emojis": ["🦋", "🧙‍♀️", "🟣", "🧚🏼‍♀️"],
-    "imageCount": 14
+    "imageCount": 15
   },
   {
     "name": "Lux",
@@ -993,7 +993,7 @@
     "releaseDate": "2025-01-23",
     "region": ["Noxus", "Piltover"],
     "emojis": ["✨", "💛", "👑", "🛡️", "💎", "🌟"],
-    "imageCount": 3
+    "imageCount": 4
   },
   {
     "name": "Milio",
@@ -1065,7 +1065,7 @@
     "releaseDate": "2012-12-07",
     "region": ["Runeterra", "Bilgewater"],
     "emojis": ["🫧", "🌊", "🐠"],
-    "imageCount": 15
+    "imageCount": 16
   },
   {
     "name": "Nasus",
@@ -1101,7 +1101,7 @@
     "releaseDate": "2018-12-05",
     "region": ["Ixtal"],
     "emojis": ["🦎", "🌈", "💚", "🌀", "🌿", "🐍"],
-    "imageCount": 10
+    "imageCount": 11
   },
   {
     "name": "Nidalee",
@@ -1173,7 +1173,7 @@
     "releaseDate": "2011-06-01",
     "region": ["Piltover"],
     "emojis": ["⚙️", "💃", "🤖", "🪩", "♻️"],
-    "imageCount": 13
+    "imageCount": 14
   },
   {
     "name": "Ornn",
@@ -1233,7 +1233,7 @@
     "releaseDate": "2019-06-28",
     "region": ["Ixtal"],
     "emojis": ["💿", "💧", "🔥", "🌿", "👸🏻"],
-    "imageCount": 10
+    "imageCount": 11
   },
   {
     "name": "Quinn",
@@ -1269,7 +1269,7 @@
     "releaseDate": "2009-07-10",
     "region": ["Shurima"],
     "emojis": ["🆗", "🌀", "🐢", "🏎️"],
-    "imageCount": 12
+    "imageCount": 13
   },
   {
     "name": "Rek'Sai",
@@ -1329,7 +1329,7 @@
     "releaseDate": "2012-08-21",
     "region": ["Ixtal", "Shurima"],
     "emojis": ["😾", "🤾🏻", "🔪", "🫥"],
-    "imageCount": 9
+    "imageCount": 10
   },
   {
     "name": "Riven",
@@ -1341,7 +1341,7 @@
     "releaseDate": "2011-09-14",
     "region": ["Ionia", "Noxus"],
     "emojis": ["⚔️", "💚", "🌿", "😔", "✨", "🌸"],
-    "imageCount": 18
+    "imageCount": 19
   },
   {
     "name": "Rumble",
@@ -1401,7 +1401,7 @@
     "releaseDate": "2019-11-10",
     "region": ["Shadow Isles"],
     "emojis": ["🔫", "💀", "⛓️", "🌟", "🌑", "❤️"],
-    "imageCount": 12
+    "imageCount": 13
   },
   {
     "name": "Seraphine",
@@ -1413,7 +1413,7 @@
     "releaseDate": "2020-10-29",
     "region": ["Piltover", "Zaun"],
     "emojis": ["🎤", "👩🏼‍🦰", "🎶"],
-    "imageCount": 13
+    "imageCount": 15
   },
   {
     "name": "Sett",
@@ -1425,7 +1425,7 @@
     "releaseDate": "2020-01-14",
     "region": ["Ionia"],
     "emojis": ["🥊", "💪", "🐗", "💰"],
-    "imageCount": 11
+    "imageCount": 12
   },
   {
     "name": "Shaco",
@@ -1533,7 +1533,7 @@
     "releaseDate": "2010-09-21",
     "region": ["Demacia", "Ionia"],
     "emojis": ["💃", "🙊", "💰", "🎵", "👩"],
-    "imageCount": 17
+    "imageCount": 18
   },
   {
     "name": "Soraka",
@@ -1545,7 +1545,7 @@
     "releaseDate": "2009-02-21",
     "region": ["Targon", "Ionia"],
     "emojis": ["🚑", "🍌", "🐐", "🌙", "🦄"],
-    "imageCount": 18
+    "imageCount": 19
   },
   {
     "name": "Swain",
@@ -1665,7 +1665,7 @@
     "releaseDate": "2009-02-21",
     "region": ["Bandle City"],
     "emojis": ["💣", "🪖", "💥", "🤾🏻‍♀️", "🫡"],
-    "imageCount": 17
+    "imageCount": 19
   },
   {
     "name": "Trundle",
@@ -1737,7 +1737,7 @@
     "releaseDate": "2010-08-24",
     "region": ["Noxus", "Zaun"],
     "emojis": ["🦿", "💀", "⚙️", "😈", "🔫", "💢"],
-    "imageCount": 8
+    "imageCount": 9
   },
   {
     "name": "Varus",
@@ -1773,7 +1773,7 @@
     "releaseDate": "2009-07-24",
     "region": ["Runeterra", "Bandle City", "Shadow Isles"],
     "emojis": ["💀", "🔮", "🟣", "😈", "⚡", "🎩"],
-    "imageCount": 16
+    "imageCount": 17
   },
   {
     "name": "Vel'Koz",
@@ -1785,7 +1785,7 @@
     "releaseDate": "2014-02-27",
     "region": ["Void"],
     "emojis": ["👁️", "🐙", "☄️", "🟣"],
-    "imageCount": 8
+    "imageCount": 9
   },
   {
     "name": "Vex",
@@ -1857,7 +1857,7 @@
     "releaseDate": "2011-11-29",
     "region": ["Freljord"],
     "emojis": ["🐻", "⚡️", "❄️"],
-    "imageCount": 11
+    "imageCount": 12
   },
   {
     "name": "Warwick",
@@ -1929,7 +1929,7 @@
     "releaseDate": "2013-12-13",
     "region": ["Ionia"],
     "emojis": ["🌬️", "⚔️", "🌀", "😤", "🌸", "💨"],
-    "imageCount": 19
+    "imageCount": 20
   },
   {
     "name": "Yone",
@@ -1941,7 +1941,7 @@
     "releaseDate": "2020-08-06",
     "region": ["Ionia"],
     "emojis": ["👺", "⚔️", "🌑", "😔", "🌀", "🖤"],
-    "imageCount": 12
+    "imageCount": 13
   },
   {
     "name": "Yorick",
@@ -1953,7 +1953,7 @@
     "releaseDate": "2011-06-22",
     "region": ["Shadow Isles"],
     "emojis": ["⚰️", "💀", "🪦", "👻", "⛏️"],
-    "imageCount": 10
+    "imageCount": 11
   },
   {
     "name": "Yunara",
@@ -2000,7 +2000,7 @@
     "attackType": ["melee"],
     "releaseDate": "2013-03-29",
     "region": ["Zaun"],
-    "emojis": ["🟢", "⚗️", "🧪", "💦"],
+    "emojis": ["🦠 ", "🤾🏻", "♻️", "🧪"],
     "imageCount": 8
   },
   {
@@ -2061,7 +2061,7 @@
     "releaseDate": "2017-11-21",
     "region": ["Targon"],
     "emojis": ["💤", "🫧", "👧🏻"],
-    "imageCount": 10
+    "imageCount": 11
   },
   {
     "name": "Zyra",

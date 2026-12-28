@@ -17,7 +17,7 @@ import type {
 import dotenv from "dotenv";
 import fs from "node:fs";
 import path from "node:path";
-import { has_active_game } from "./functions/active_game_registry";
+import { BUTTON_PREFIX, on_button } from "./games/session";
 
 dotenv.config();
 
@@ -74,23 +74,19 @@ class Bot extends Client {
       return;
     }
 
-    if (!interaction.isChatInputCommand()) return;
-
-    const isGameCommand =
-      interaction.commandName === "guess" ||
-      interaction.commandName === "surrender";
-
-    if (isGameCommand) {
-      if (has_active_game(interaction.user.id, interaction.channelId)) {
-        return;
+    if (
+      interaction.isButton() &&
+      interaction.customId.startsWith(`${BUTTON_PREFIX}:`)
+    ) {
+      try {
+        await on_button(interaction);
+      } catch (error) {
+        console.error("Button error:", error);
       }
-
-      await interaction.reply({
-        content: "No active game. Use `/loldle` to start one!",
-        flags: MessageFlags.Ephemeral,
-      });
       return;
     }
+
+    if (!interaction.isChatInputCommand()) return;
 
     const command = this.commands.get(interaction.commandName);
 
@@ -113,17 +109,15 @@ class Bot extends Client {
     } catch (error) {
       console.error(error);
       const typedInteraction = interaction as ChatInputCommandInteraction;
-      if (typedInteraction.replied || typedInteraction.deferred) {
-        await typedInteraction.followUp({
-          content: "There was an error while executing this command!",
-          flags: MessageFlags.Ephemeral,
-        });
-      } else {
-        await typedInteraction.reply({
-          content: "There was an error while executing this command!",
-          flags: MessageFlags.Ephemeral,
-        });
-      }
+      const message = {
+        content: "There was an error while executing this command!",
+        flags: MessageFlags.Ephemeral,
+      } as const;
+      await (
+        typedInteraction.replied || typedInteraction.deferred
+          ? typedInteraction.followUp(message)
+          : typedInteraction.reply(message)
+      ).catch((reply_error) => console.error(reply_error));
     }
   }
 

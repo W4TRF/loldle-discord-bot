@@ -1,4 +1,3 @@
-import path from "path";
 import {
   createCanvas,
   loadImage,
@@ -11,7 +10,7 @@ export type ClassicGuess = {
   name: string;
   results: CellStatus[];
   values: string[];
-  file_name: string;
+  icon?: string;
 };
 
 const ICON_SIZE = 60;
@@ -144,12 +143,8 @@ export async function buildClassicImage(
     ctx.fillRect(PADDING, y, width - PADDING * 2, ROW_HEIGHT);
 
     try {
-      const icon = await loadImage(
-        path.join(
-          __dirname,
-          `../data/champion_icon/${guess_row.file_name}.png`,
-        ),
-      );
+      if (!guess_row.icon) throw new Error("No icon for this champion");
+      const icon = await loadImage(guess_row.icon);
       const champion_icon_x = PADDING + (NAME_COL_WIDTH - ICON_SIZE) / 2;
       const champion_icon_y = y + (ROW_HEIGHT - ICON_SIZE) / 2;
       ctx.save();

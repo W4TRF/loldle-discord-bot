@@ -1,12 +1,20 @@
 import { SlashCommandBuilder, ChatInputCommandInteraction } from "discord.js";
-import { execute as quote_guess } from "../games/classic";
+import { MODES, type Mode } from "../database/database";
+import { MODE_LABELS } from "../functions/embeds";
+import { start_game } from "../games/session";
 
 export const command = new SlashCommandBuilder()
   .setName("loldle")
-  .setDescription(
-    "Loldle is an online game inspired by Wordle, where you guess a new LoL champion daily using clues.",
+  .setDescription("Guess the League of Legends champions of the day.")
+  .addStringOption((option) =>
+    option
+      .setName("mode")
+      .setDescription("The mode to play. By default, the next unfinished one.")
+      .addChoices(
+        ...MODES.map((mode) => ({ name: MODE_LABELS[mode], value: mode })),
+      ),
   );
 
 export async function execute(interaction: ChatInputCommandInteraction) {
-  await quote_guess(interaction);
+  await start_game(interaction, interaction.options.getString("mode") as Mode);
 }
