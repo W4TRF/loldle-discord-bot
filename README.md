@@ -32,7 +32,7 @@ Video coming soon.
 Requires [Node.js](https://nodejs.org) 22 or later and a [Discord application](https://discord.com/developers/applications).
 
 ```bash
-git clone https://github.com/W4TRF/loldle-discord-bot.git
+git clone --depth 1 https://github.com/W4TRF/loldle-discord-bot.git
 cd loldle-discord-bot
 npm install
 ```
