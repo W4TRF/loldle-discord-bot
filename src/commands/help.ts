@@ -133,11 +133,6 @@ function buildEmbed(page: HelpPage, avatarUrl?: string) {
       return builder
         .setTitle("Support")
         .setDescription("Use the buttons below for support and website access.")
-        .addFields({
-          name: "Credits",
-          value:
-            "Pictures: Riot Games. Quotes: [League of Legends Wiki](https://wiki.leagueoflegends.com), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).",
-        })
         .setFooter({ text: "Page 5 of 5" });
 
     default:

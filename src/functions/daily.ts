@@ -3,7 +3,7 @@ import {
   available_spells,
   champions,
   playable_quotes,
-  splash_files,
+  playable_splashes,
   type Champion,
 } from "./champions";
 import {
@@ -32,7 +32,7 @@ function draw_spell(champion: Champion): PuzzleDetails["spell"] {
 }
 
 function draw_splash(champion: Champion): PuzzleDetails["splash"] {
-  const file = pick(splash_files(champion));
+  const file = pick(playable_splashes(champion));
   return file ? { file, x: Math.random(), y: Math.random() } : undefined;
 }
 

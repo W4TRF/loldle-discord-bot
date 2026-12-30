@@ -12,6 +12,7 @@ export type Champion = {
   releaseDate: string;
   region: string[];
   emojis: string[];
+  excludedSplashes?: number[];
 };
 
 export const SPELL_SLOTS = ["Passive", "Q", "W", "E", "R"] as const;
@@ -97,6 +98,13 @@ export function splash_files(champion: Champion): string[] {
       .map((key) => splashes.get(key))
       .find(Boolean) ?? []
   ).map((file) => path.basename(file));
+}
+
+export function playable_splashes(champion: Champion): string[] {
+  const excluded = new Set(champion.excludedSplashes);
+  return splash_files(champion).filter(
+    (file) => !excluded.has(Number(file.match(/_(\d+)\./)![1])),
+  );
 }
 
 export function splash_path(file: string): string {
