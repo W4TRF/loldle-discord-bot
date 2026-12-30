@@ -12,11 +12,13 @@ import type {
   ApplicationCommandDataResolvable,
   ChatInputCommandInteraction,
   AutocompleteInteraction,
+  ButtonInteraction,
   Interaction,
 } from "discord.js";
 import dotenv from "dotenv";
 import fs from "node:fs";
 import path from "node:path";
+import { start_backups } from "./database/backup";
 import { BUTTON_PREFIX, on_button } from "./games/session";
 
 dotenv.config();
@@ -26,6 +28,22 @@ type CommandModule = {
   execute?: (interaction: ChatInputCommandInteraction) => Promise<void>;
   autocomplete?: (interaction: AutocompleteInteraction) => Promise<void>;
 };
+
+async function report_error(
+  interaction: ChatInputCommandInteraction | ButtonInteraction,
+  content: string,
+): Promise<void> {
+  const message = { content, flags: MessageFlags.Ephemeral } as const;
+  try {
+    if (interaction.replied || interaction.deferred) {
+      await interaction.followUp(message);
+    } else {
+      await interaction.reply(message);
+    }
+  } catch (error) {
+    console.error("Could not report the error to the player:", error);
+  }
+}
 
 class Bot extends Client {
   private static readonly _srcPath = "./commands";
@@ -57,6 +75,7 @@ class Bot extends Client {
 
     console.log(`Ready! Logged in as ${client.user.tag}`);
 
+    start_backups();
     this.loadCommands();
     await this.uploadCommands();
   }
@@ -82,6 +101,10 @@ class Bot extends Client {
         await on_button(interaction);
       } catch (error) {
         console.error("Button error:", error);
+        await report_error(
+          interaction,
+          "Something went wrong with this button. Use `/loldle` to get back to your game.",
+        );
       }
       return;
     }
@@ -108,16 +131,10 @@ class Bot extends Client {
       await command.execute(interaction as ChatInputCommandInteraction);
     } catch (error) {
       console.error(error);
-      const typedInteraction = interaction as ChatInputCommandInteraction;
-      const message = {
-        content: "There was an error while executing this command!",
-        flags: MessageFlags.Ephemeral,
-      } as const;
-      await (
-        typedInteraction.replied || typedInteraction.deferred
-          ? typedInteraction.followUp(message)
-          : typedInteraction.reply(message)
-      ).catch((reply_error) => console.error(reply_error));
+      await report_error(
+        interaction,
+        "There was an error while executing this command!",
+      );
     }
   }
 
@@ -154,7 +171,7 @@ class Bot extends Client {
     });
 
     try {
-      if (process.env.ENVIRONNEMENT === "dev") {
+      if (process.env.ENVIRONMENT === "dev") {
         await this.rest.put(
           Routes.applicationGuildCommands(
             process.env.APPLICATION_ID || "",

@@ -44,10 +44,11 @@ export type Player = {
   random_rotation: boolean;
 };
 
-const db = new Database(
+export const database_path =
   process.env.LOLDLE_DB ||
-    path.resolve(__dirname, "../../src/database/loldle.sqlite"),
-);
+  path.resolve(__dirname, "../../src/database/loldle.sqlite");
+
+const db = new Database(database_path);
 
 db.exec(`
   CREATE TABLE IF NOT EXISTS puzzle (
@@ -87,6 +88,10 @@ type Row = Record<string, any>;
 const progress_columns = db.pragma("table_info(progress)") as Row[];
 if (!progress_columns.some((column) => column.name === "clues")) {
   db.exec("ALTER TABLE progress ADD COLUMN clues TEXT NOT NULL DEFAULT '[]'");
+}
+
+export async function copy_database(destination: string): Promise<void> {
+  await db.backup(destination);
 }
 
 export function load_puzzle(day: number, mode: Mode): Puzzle | undefined {

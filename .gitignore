@@ -153,6 +153,7 @@ dist/
 /src/data/champion_icon/
 /src/tests/
 /src/scripts/
+/src/database/backups/
 *.sqlite
 *.sqlite-*
 *.db

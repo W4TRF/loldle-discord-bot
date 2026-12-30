@@ -182,10 +182,14 @@ export async function execute(interaction: ChatInputCommandInteraction) {
       nextComponents.push(supportRow);
     }
 
-    await buttonInteraction.update({
-      embeds: [nextEmbed],
-      components: nextComponents,
-    });
+    try {
+      await buttonInteraction.update({
+        embeds: [nextEmbed],
+        components: nextComponents,
+      });
+    } catch (error) {
+      console.error("Help menu error:", error);
+    }
   });
 
   collector.on("end", async () => {
