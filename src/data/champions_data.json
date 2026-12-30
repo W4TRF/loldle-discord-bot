@@ -111,7 +111,7 @@
     "attackType": ["ranged"],
     "releaseDate": "2009-02-21",
     "region": ["Noxus", "Runeterra"],
-    "emojis": ["🔥", "🧸", "👧", "🐻‍❄️"],
+    "emojis": ["👧 ", "🔥", "🧸"],
     "imageCount": 20,
     "excludedSplashes": [4]
   },
