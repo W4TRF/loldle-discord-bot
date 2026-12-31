@@ -126,6 +126,11 @@ function buildEmbed(page: HelpPage, avatarUrl?: string) {
             value: "Check an individual player's record.",
             inline: true,
           },
+          {
+            name: "/privacy",
+            value: "Hide your statistics, or delete all your data.",
+            inline: true,
+          },
         )
         .setFooter({ text: "Page 4 of 5" });
 

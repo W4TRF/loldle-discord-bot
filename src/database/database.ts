@@ -74,7 +74,8 @@ db.exec(`
     active_day INTEGER,
     active_mode TEXT,
     gray_filter INTEGER NOT NULL DEFAULT 1,
-    random_rotation INTEGER NOT NULL DEFAULT 1
+    random_rotation INTEGER NOT NULL DEFAULT 1,
+    private_statistics INTEGER NOT NULL DEFAULT 0
   );
   CREATE TABLE IF NOT EXISTS guild_player (
     guild_id TEXT NOT NULL,
@@ -88,6 +89,13 @@ type Row = Record<string, any>;
 const progress_columns = db.pragma("table_info(progress)") as Row[];
 if (!progress_columns.some((column) => column.name === "clues")) {
   db.exec("ALTER TABLE progress ADD COLUMN clues TEXT NOT NULL DEFAULT '[]'");
+}
+
+const player_columns = db.pragma("table_info(player)") as Row[];
+if (!player_columns.some((column) => column.name === "private_statistics")) {
+  db.exec(
+    "ALTER TABLE player ADD COLUMN private_statistics INTEGER NOT NULL DEFAULT 0",
+  );
 }
 
 export async function copy_database(destination: string): Promise<void> {
@@ -184,10 +192,21 @@ export function count_winners(day: number, mode: Mode): number {
 }
 
 export function load_player(user_id: string): Player {
-  db.prepare("INSERT OR IGNORE INTO player (user_id) VALUES (?)").run(user_id);
   const row = db
-    .prepare("SELECT * FROM player WHERE user_id = ?")
-    .get(user_id) as Row;
+    .prepare(
+      `SELECT user_id, active_day, active_mode, gray_filter, random_rotation
+       FROM player WHERE user_id = ?`,
+    )
+    .get(user_id) as Row | undefined;
+  if (!row) {
+    return {
+      user_id,
+      active_day: null,
+      active_mode: null,
+      gray_filter: true,
+      random_rotation: true,
+    };
+  }
   return {
     ...row,
     gray_filter: Boolean(row.gray_filter),
@@ -197,16 +216,46 @@ export function load_player(user_id: string): Player {
 
 export function save_player(player: Player): void {
   db.prepare(
-    `UPDATE player SET active_day = ?, active_mode = ?, gray_filter = ?,
-       random_rotation = ? WHERE user_id = ?`,
+    `INSERT INTO player
+       (user_id, active_day, active_mode, gray_filter, random_rotation)
+     VALUES (?, ?, ?, ?, ?)
+     ON CONFLICT (user_id) DO UPDATE SET
+       active_day = excluded.active_day,
+       active_mode = excluded.active_mode,
+       gray_filter = excluded.gray_filter,
+       random_rotation = excluded.random_rotation`,
   ).run(
+    player.user_id,
     player.active_day,
     player.active_mode,
     Number(player.gray_filter),
     Number(player.random_rotation),
-    player.user_id,
   );
 }
+
+export function set_private_statistics(
+  user_id: string,
+  is_private: boolean,
+): void {
+  db.prepare(
+    `INSERT INTO player (user_id, private_statistics) VALUES (?, ?)
+     ON CONFLICT (user_id)
+     DO UPDATE SET private_statistics = excluded.private_statistics`,
+  ).run(user_id, Number(is_private));
+}
+
+export function has_private_statistics(user_id: string): boolean {
+  const row = db
+    .prepare("SELECT private_statistics FROM player WHERE user_id = ?")
+    .get(user_id) as Row | undefined;
+  return Boolean(row?.private_statistics);
+}
+
+export const delete_player_data = db.transaction((user_id: string): void => {
+  for (const table of ["progress", "guild_player", "player"]) {
+    db.prepare(`DELETE FROM ${table} WHERE user_id = ?`).run(user_id);
+  }
+});
 
 export function remember_guild(guild_id: string, user_id: string): void {
   db.prepare("INSERT OR IGNORE INTO guild_player VALUES (?, ?)").run(
@@ -236,6 +285,9 @@ export function guild_ranking(guild_id: string, limit: number): RankedPlayer[] {
          AVG(json_array_length(guesses)) AS average
        FROM progress JOIN guild_player USING (user_id)
        WHERE guild_id = ? AND status = 'won'
+         AND user_id NOT IN (
+           SELECT user_id FROM player WHERE private_statistics = 1
+         )
        GROUP BY user_id ORDER BY wins DESC, average ASC LIMIT ?`,
     )
     .all(guild_id, limit) as RankedPlayer[];

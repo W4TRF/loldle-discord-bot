@@ -25,6 +25,8 @@ Video coming soon.
 | `/surrender` | Give up and reveal the champion |
 | `/player_statistic [player]` | Show a player's statistics |
 | `/leaderboard` | Show the top players of the server |
+| `/privacy visibility` | Make your statistics private or public |
+| `/privacy delete` | Delete all your data |
 | `/help` | Open the help menu |
 
 ## Getting started

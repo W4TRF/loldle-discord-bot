@@ -264,6 +264,12 @@ async function show(interaction: GameInteraction, state: GameState) {
   }
 }
 
+export async function close_board(user_id: string): Promise<void> {
+  const board = last_boards.get(user_id);
+  last_boards.delete(user_id);
+  await board?.deleteReply().catch(() => null);
+}
+
 function activate(interaction: GameInteraction, day: number, mode: Mode) {
   const user_id = interaction.user.id;
   if (interaction.guildId) remember_guild(interaction.guildId, user_id);
@@ -350,6 +356,14 @@ export async function on_button(interaction: ButtonInteraction): Promise<void> {
   if (day !== current_day()) {
     await interaction.reply({
       content: "This puzzle is over. Use `/loldle` to play today's!",
+      flags: MessageFlags.Ephemeral,
+    });
+    return;
+  }
+
+  if (load_player(user_id).active_day !== day) {
+    await interaction.reply({
+      content: NO_GAME,
       flags: MessageFlags.Ephemeral,
     });
     return;

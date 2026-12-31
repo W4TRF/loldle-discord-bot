@@ -2,8 +2,9 @@ import {
   SlashCommandBuilder,
   ChatInputCommandInteraction,
   EmbedBuilder,
+  MessageFlags,
 } from "discord.js";
-import { MODES } from "../database/database";
+import { MODES, has_private_statistics } from "../database/database";
 import { MODE_LABELS } from "../functions/embeds";
 import { mode_statistics } from "../functions/statistics";
 
@@ -16,6 +17,15 @@ export const command = new SlashCommandBuilder()
 
 export async function execute(interaction: ChatInputCommandInteraction) {
   const user = interaction.options.getUser("player") ?? interaction.user;
+  const is_private = has_private_statistics(user.id);
+  if (is_private && user.id !== interaction.user.id) {
+    await interaction.reply({
+      content: "This player's statistics are private.",
+      flags: MessageFlags.Ephemeral,
+    });
+    return;
+  }
+
   const embed = new EmbedBuilder()
     .setColor(0x665fd5)
     .setTitle(`Statistics of ${user.displayName}`)
@@ -38,5 +48,8 @@ export async function execute(interaction: ChatInputCommandInteraction) {
       inline: true,
     });
   }
-  await interaction.reply({ embeds: [embed] });
+  await interaction.reply({
+    embeds: [embed],
+    flags: is_private ? MessageFlags.Ephemeral : undefined,
+  });
 }
