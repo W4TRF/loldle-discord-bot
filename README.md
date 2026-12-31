@@ -2,7 +2,7 @@
 
 A Discord bot that brings a daily League of Legends guessing game to your server, inspired by [LoLdle](https://loldle.net).
 
-[Add the bot to your server](https://discord.com/oauth2/authorize?client_id=1326612846787694633)
+[Add the bot to your server](https://discord.com/oauth2/authorize?client_id=1326612846787694633) / [Website](https://loldlebot.com)
 
 ## Demo
 
@@ -18,16 +18,16 @@ Video coming soon.
 
 ## Commands
 
-| Command | Description |
-| --- | --- |
-| `/loldle [mode]` | Play today's puzzles |
-| `/guess <champion>` | Submit a guess |
-| `/surrender` | Give up and reveal the champion |
-| `/player_statistic [player]` | Show a player's statistics |
-| `/leaderboard` | Show the top players of the server |
-| `/privacy visibility` | Make your statistics private or public |
-| `/privacy delete` | Delete all your data |
-| `/help` | Open the help menu |
+| Command                      | Description                            |
+| ---------------------------- | -------------------------------------- |
+| `/loldle [mode]`             | Play today's puzzles                   |
+| `/guess <champion>`          | Submit a guess                         |
+| `/surrender`                 | Give up and reveal the champion        |
+| `/player_statistic [player]` | Show a player's statistics             |
+| `/leaderboard`               | Show the top players of the server     |
+| `/privacy visibility`        | Make your statistics private or public |
+| `/privacy delete`            | Delete all your data                   |
+| `/help`                      | Open the help menu                     |
 
 ## Getting started
 
