@@ -6,7 +6,7 @@ A Discord bot that brings a daily League of Legends guessing game to your server
 
 ## Demo
 
-Video coming soon.
+![A Classic game played in Discord](assets/demo.gif)
 
 ## Features
 
