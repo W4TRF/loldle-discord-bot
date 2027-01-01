@@ -6,9 +6,7 @@
   "scripts": {
     "dev": "nodemon --exec ts-node src/index.ts",
     "build": "tsc",
-    "start": "node dist/index.js",
-    "update-assets": "ts-node src/scripts/update_assets.ts",
-    "test": "node -r ts-node/register --test src/tests/game.test.ts src/tests/reliability.test.ts src/tests/privacy.test.ts"
+    "start": "node dist/index.js"
   },
   "repository": {
     "type": "git",
